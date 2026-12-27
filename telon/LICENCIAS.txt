@@ -1,0 +1,28 @@
+Telón Studio usa estos componentes libres:
+
+- Actores y movimientos 3D: Microsoft Rocketbox Avatar Library. Copyright (c) 2020 Microsoft. Licencia MIT.
+  https://github.com/microsoft/Microsoft-Rocketbox
+- Motor 3D: three.js. Licencia MIT. https://threejs.org
+- mp4-muxer. Licencia MIT. https://github.com/Vanilagy/mp4-muxer
+- Luces de ambiente (HDRI): Poly Haven por medio de @pmndrs/assets. CC0.
+- Dibujos 3D de los documentales: Fluent Emoji. Copyright (c) Microsoft Corporation. Licencia MIT.
+  https://github.com/microsoft/fluentui-emoji
+- Banderas: flag-icons. Copyright (c) 2013 Panayiotis Lipiridis. Licencia MIT. https://github.com/lipis/flag-icons
+- Mapas: world-atlas (licencia ISC, Copyright Michael Bostock), con datos de Natural Earth (dominio público).
+- d3-geo y topojson-client. Copyright Michael Bostock. Licencia ISC.
+- Nombres de países: world-countries, https://github.com/mledoze/countries. Open Database License (ODbL) 1.0.
+- Las fotos que el programa trae de Wikimedia Commons conservan la licencia de su autor: el crédito queda en la
+  descripción de cada video y hay que dejarlo ahí al publicar.
+- Letras: Anton, Bangers, Montserrat, Permanent Marker, Special Elite, Playfair Display, VT323. SIL OFL / Apache 2.0 (Fontsource).
+- FFmpeg (ffmpeg.exe), programa aparte bajo licencia GPL v3. Código fuente: https://ffmpeg.org/download.html
+
+MIT License: Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
+associated documentation files (the "Software"), to deal in the Software without restriction, including without
+limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the
+Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of
+the Software. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+
+ISC License: Permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is
+hereby granted, provided that the above copyright notice and this permission notice appear in all copies. THE SOFTWARE
+IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE.
