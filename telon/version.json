@@ -1,5 +1,5 @@
 {
-"Commit": "9dd162aa03fecafb34491e6010cd1349b3c6c9ce",
+"Commit": "c0b30abfcb5e285d8a9341c34738783fa397cc56",
 "Files": {
 "LICENCIAS.txt": {
 "N": 2353,
@@ -2710,8 +2710,8 @@
 "S": "0edeb33f70949430146a31a0410bae701fcf00e69480aaa7e99ab4ac17ae382b"
 },
 "app/app.js": {
-"N": 1204861,
-"S": "dd8ceceb08303485b40afe4256587b11273b0dbcfbec790f8e1bae71e84f2958"
+"N": 1215344,
+"S": "b5e36030abec763a3b097c313f6718098f3843c714fcde0bfa20901b4d5fa6d2"
 },
 "app/env/apartment.exr": {
 "N": 100399,
@@ -4602,17 +4602,17 @@
 "S": "4d5c24d0f050587ecf3a284c65f6311539e8928ab40f72fc5675f859c325e988"
 },
 "app/ui/ui.css": {
-"N": 11358,
-"S": "b9c6ed537a9a5988e7a747973e12b3293dfa4b8118261576377467daa9c1293f"
+"N": 12403,
+"S": "a97a7f24e3ddc81afe15e5d2c20045b993714dfc434dc15f151b1fb330841a8c"
 },
 "app/version.txt": {
-"N": 6,
-"S": "6cf4e084b47f33c9b02ef79279d157833868f8f70514169a768be353ee328fea"
+"N": 5,
+"S": "59296d23d623ce0adf7675d22156e83b1248c8508135a65dd8a9e38c497e94a8"
 },
 "ffmpeg.exe": {
 "N": 64458752,
 "S": "c8abc49e7be62dde8e12972af373959e0076a7b8dc8040eb45978e0608f8781e"
 }
 },
-"Version": "1.2.1"
+"Version": "1.3.0"
 }
