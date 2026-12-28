@@ -1,5 +1,5 @@
 {
-"Commit": "a771c806dba0b2124555b34826c481629a203cdd",
+"Commit": "f4ecb4c41df40a5e18c6eb58b13b17407b1f0c58",
 "Files": {
 "LICENCIAS.txt": {
 "N": 2665,
@@ -7,7 +7,7 @@
 },
 "TelonStudio.exe": {
 "N": 11794432,
-"S": "933c330d897bad51cb7480aaa0b992e95087d441190589b87c002321f494ca37"
+"S": "34cb22b3b73dd7b84437609a0b63a826fcdb4831f32f302914ff0430557ceea6"
 },
 "app/act/Business_Female_01/a.bin": {
 "N": 313520,
@@ -2710,8 +2710,8 @@
 "S": "0edeb33f70949430146a31a0410bae701fcf00e69480aaa7e99ab4ac17ae382b"
 },
 "app/app.js": {
-"N": 1679842,
-"S": "ce1b0fbc99fc6b214d579af33862cb1eba7ddfda7f474d63bc6867827332edcf"
+"N": 1689129,
+"S": "02fb769fc8501dc68b60a8e6b091899df3eddfb4823fe617656a7f6929ea1492"
 },
 "app/env/apartment.exr": {
 "N": 100399,
@@ -4489,46 +4489,6 @@
 "N": 5084,
 "S": "0d0234b15486a06302564930cd00279a0f1c94419b8074c992dfbddc14e90743"
 },
-"app/ui/est/amb_arena.webp": {
-"N": 20098,
-"S": "b844ab821803954d9a90de6ffd111119b07b25bc430053a2e5b2f6b63810eda5"
-},
-"app/ui/est/amb_color.webp": {
-"N": 21300,
-"S": "ca278438e9366670eee1a1431f4ebbb5c3a97aa68ea031ae35968c4938e2eb6d"
-},
-"app/ui/est/amb_corcho.webp": {
-"N": 31878,
-"S": "f627d1c498d153eb8eb5ca823cb212dee4ca134e18b500cbc2b33e5b46d11867"
-},
-"app/ui/est/amb_galeria.webp": {
-"N": 19436,
-"S": "1647b20ef3badaed7f2f024cefd8f78743a3561ccb971cddb9e8438762131a95"
-},
-"app/ui/est/amb_mesa.webp": {
-"N": 25082,
-"S": "7f9c04221131326be53334bcb05c33a15db9ee8084bb838cac9b2eec6988d87a"
-},
-"app/ui/est/amb_pantalla.webp": {
-"N": 15246,
-"S": "4cea4dbc1554929fa83fb23d20a301b7e5c54bd364eb4893ed68e899e4683caf"
-},
-"app/ui/est/amb_periodico.webp": {
-"N": 35804,
-"S": "b255a7df127558f2ac627fbd7f12cdff57185bd1c4c9023347c0d1a1e7187426"
-},
-"app/ui/est/amb_plano.webp": {
-"N": 14590,
-"S": "e3414ff7d2b1778802782da06a2a91ae20bbb798762ff55cf928265239fc1c1a"
-},
-"app/ui/est/amb_tiza.webp": {
-"N": 18694,
-"S": "3cec6bff0fc2368d201706095259413b2e8a64c7124927057b52040d30819bd4"
-},
-"app/ui/est/amb_viaje.webp": {
-"N": 33028,
-"S": "4bcc807d4cb77cd7cd09ec20355b53ba6947d4401c0fcad010d758de987ac759"
-},
 "app/ui/est/anime.webp": {
 "N": 56446,
 "S": "28fb039398d37c1a74e5eb4df93b9b5a695399d0e8db9ae4e5137026500557c7"
@@ -4703,12 +4663,12 @@
 },
 "app/version.txt": {
 "N": 5,
-"S": "e9533790af776080c96720f9ba85732c4e196ac2f5762b3d12cf941beda489a6"
+"S": "4b1b091ffff266b00ebc8aeaa9365b966cd63bebe15ca3875d7f950e8917a004"
 },
 "ffmpeg.exe": {
 "N": 64458752,
 "S": "c8abc49e7be62dde8e12972af373959e0076a7b8dc8040eb45978e0608f8781e"
 }
 },
-"Version": "1.8.6"
+"Version": "1.8.7"
 }
