@@ -1,13 +1,13 @@
 {
-"Commit": "7e9ee6bbd61eaac043acd77cc44dd6e157e04796",
+"Commit": "04c8e6e2113fae83c7fc95dea35a9b6ef31eefa6",
 "Files": {
 "LICENCIAS.txt": {
-"N": 2353,
-"S": "1f3c12333ab5928b757c4381ad40be5210a59eebb18e76f75a59c7dfc549e1e1"
+"N": 2665,
+"S": "1e707db281a3458e8ab5689ad87a121d296e2cc77f7136cd68a3096a774bed47"
 },
 "TelonStudio.exe": {
-"N": 11792896,
-"S": "a459cce74b0e43882fc953e2ea593497465eb0aa83a82dce8226c6c5e84f8cc0"
+"N": 11794432,
+"S": "2ae01ca98de2a7cb512915543053b5f1c8ec0d6ffc2f95770713c424781bc6e8"
 },
 "app/act/Business_Female_01/a.bin": {
 "N": 313520,
@@ -2710,8 +2710,8 @@
 "S": "0edeb33f70949430146a31a0410bae701fcf00e69480aaa7e99ab4ac17ae382b"
 },
 "app/app.js": {
-"N": 1572407,
-"S": "7c68ba0fe840e06597193fcc2f36c8b354d1848bd212e6ca5adb025c282587a4"
+"N": 1611425,
+"S": "f79a424884c963a803d38dfc2afef9c29bbc3df7740b0ada48e31283977ef741"
 },
 "app/env/apartment.exr": {
 "N": 100399,
@@ -4553,6 +4553,10 @@
 "N": 66070,
 "S": "ea04a578d3a9d12ecafedbc3d58c1c30f2dfbc1b68d32818b63f742d26fbb549"
 },
+"app/ui/est/corto.webp": {
+"N": 50776,
+"S": "da69eda4addfdb97e2a960ee9d3d21cfbc6202197d497f914b293d72d07a9847"
+},
 "app/ui/est/crimen.webp": {
 "N": 39870,
 "S": "c172216ea0dcf35d7df17be745b61e0b4e1ccb2320312ba1d5f82cf045733d2d"
@@ -4695,12 +4699,12 @@
 },
 "app/version.txt": {
 "N": 5,
-"S": "7076f9d717ebef5852cc46a88543baf200137628d19ce6c6f0bae10138347ae9"
+"S": "6ff43122fbf672035ceb986cf032c43e155d9475b21af906f67ee88a49f26ffc"
 },
 "ffmpeg.exe": {
 "N": 64458752,
 "S": "c8abc49e7be62dde8e12972af373959e0076a7b8dc8040eb45978e0608f8781e"
 }
 },
-"Version": "1.8.3"
+"Version": "1.8.4"
 }
