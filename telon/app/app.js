@@ -7638,7 +7638,9 @@ Responde solo los n\xFAmeros que est\xE1n MAL, separados por comas. Si todas est
   \xB7 Cada frase dice qui\xE9n hace qu\xE9. Nada de \xABlo dejaron\xBB, \xABentonces subieron\xBB o \xABeso\xBB sin que se sepa qui\xE9n o qu\xE9. Nada de frases po\xE9ticas o a medias.
   \xB7 Se dice la causa y la consecuencia: \xABcomo apag\xF3 la radio, no oy\xF3 cuando pidieron ayuda\xBB.
   \xB7 Una palabra rara o t\xE9cnica se cambia por una com\xFAn o se explica en tres palabras.
-  \xB7 La pen\xFAltima frase resume en palabras sencillas qu\xE9 pas\xF3 y por qu\xE9 importa.`,r_=(t,e,a)=>`Este es el guion de un video de ${e} segundos. L\xE9elo como una persona de 15 a\xF1os que NUNCA ha o\xEDdo del tema y que lo oye UNA sola vez, sin ver la pantalla.
+  \xB7 La pen\xFAltima frase resume en palabras sencillas qu\xE9 pas\xF3 y por qu\xE9 importa.
+  \xB7 Claro no es aburrido: mant\xE9n la intriga, cuenta lo que hizo la gente y no des clases ni definiciones obvias. M\xE1ximo 3 cifras.
+  \xB7 Si el tema viene simplificado o exagerado (\xABun solo barco\xBB), cu\xE9ntalo como de verdad fue seg\xFAn los datos.`,r_=(t,e,a)=>`Este es el guion de un video de ${e} segundos. L\xE9elo como una persona de 15 a\xF1os que NUNCA ha o\xEDdo del tema y que lo oye UNA sola vez, sin ver la pantalla.
 
 GUION:
 ${t}
