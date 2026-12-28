@@ -1,5 +1,5 @@
 {
-"Commit": "7cb79bf54406a9601466699ed92dd3d1cac4be07",
+"Commit": "21230f75b9f8fe04ab961e5de6f8c14191539a00",
 "Files": {
 "LICENCIAS.txt": {
 "N": 2746,
@@ -7,7 +7,7 @@
 },
 "TelonStudio.exe": {
 "N": 11872768,
-"S": "e833652638ed6f639f59c32459d5a2fe414752828b389dbb5ef809cb0f935039"
+"S": "b0c1e78e71c72a05a61a7e9ba732d41df7418362ccabdd96acbab4be2ee684f9"
 },
 "app/act/Business_Female_01/a.bin": {
 "N": 313520,
@@ -2710,8 +2710,8 @@
 "S": "0edeb33f70949430146a31a0410bae701fcf00e69480aaa7e99ab4ac17ae382b"
 },
 "app/app.js": {
-"N": 1851994,
-"S": "5f235661a3773479606621c2eb5036f41ee00258b48dba44783b2b71a8a86b39"
+"N": 1876394,
+"S": "4c2717d645f6cbe52f0f1c686fad2d122b3278f38f6dcd2d28624cd2823afca5"
 },
 "app/env/apartment.exr": {
 "N": 100399,
@@ -4325,6 +4325,10 @@
 "N": 2244,
 "S": "d6c480ca32c7c098233a6cc1437f76698aad96300c04f26deb87fb6c5538d6b6"
 },
+"app/ico/u_1f0cf.webp": {
+"N": 2640,
+"S": "40964da898b7a079657ff15497e52ed99cfbd7e2128742a331099278d60da733"
+},
 "app/ico/u_1f17f_fe0f.webp": {
 "N": 2610,
 "S": "ab42a8e4e9a0bf8e4ab46ba54d2c11109e7f5e34593e8c3dc84750c5fa959850"
@@ -4340,6 +4344,10 @@
 "app/ico/u_1f300.webp": {
 "N": 8728,
 "S": "2dc9d033ea8a5618f3ca0497685ec9bb4b30321a5c2b32545056a47e82e5251a"
+},
+"app/ico/u_1f304.webp": {
+"N": 3602,
+"S": "2c2b75c98d464fd6c321529c452659bf57a8aefde0b15b49fde8203680b964b5"
 },
 "app/ico/u_1f305.webp": {
 "N": 3564,
@@ -4377,9 +4385,17 @@
 "N": 5206,
 "S": "8085e9a63a08ae7c2f04409b14b0bf0a2efa98194b9a8feacfd5785f628a9fb5"
 },
+"app/ico/u_1f313.webp": {
+"N": 3974,
+"S": "1baf5689424e2e3b99a1da19428d5a4c4eea856831baef978c72918a1929faa2"
+},
 "app/ico/u_1f319.webp": {
 "N": 3700,
 "S": "24420d675d9e0c5ea6609a05e8e3b4b88c7ecf39ea14e6518af607adcd347470"
+},
+"app/ico/u_1f31e.webp": {
+"N": 6334,
+"S": "384ec5d00335831a03ae5caab10bc33acb2c738cb06293eb63717c92e4c6bbb6"
 },
 "app/ico/u_1f327_fe0f.webp": {
 "N": 5198,
@@ -4393,6 +4409,10 @@
 "N": 3914,
 "S": "b456b4f11cf227264cb8fb3e906a04eab2a2457f12de03bdb9c018860aaa7ef7"
 },
+"app/ico/u_1f32a_fe0f.webp": {
+"N": 3598,
+"S": "5ff26bbd216d50c7457318c080b5f5ddd0500797ddc25e44cd4837c6ecb38d15"
+},
 "app/ico/u_1f32b_fe0f.webp": {
 "N": 1708,
 "S": "760438eea5d4d4bfa65f95d0dbf6de76538e0a64559847d4249a672773f726bd"
@@ -4400,6 +4420,14 @@
 "app/ico/u_1f32c_fe0f.webp": {
 "N": 4412,
 "S": "256e0960632adf9797f5d727b28576ce6d65ca6405b3b387ddaefabdd59737fa"
+},
+"app/ico/u_1f32d.webp": {
+"N": 4974,
+"S": "f4994e58b7a69383ec465137961c5735e1b1e4ddf8dd146ad93e6552f24c2352"
+},
+"app/ico/u_1f330.webp": {
+"N": 3240,
+"S": "2ef167951070b5045520bad5577826524c99e1e30bfdffeabd4742d18939f4b8"
 },
 "app/ico/u_1f331.webp": {
 "N": 3494,
@@ -4444,6 +4472,10 @@
 "app/ico/u_1f33f.webp": {
 "N": 6248,
 "S": "5621ff70126da135bf67c9fe00e8e29bb64ea7b89830ddc8094c28c6ddc45e85"
+},
+"app/ico/u_1f340.webp": {
+"N": 5068,
+"S": "185da95105da9aeb47f9fa12b2274d5f5ad1508b44b8ceef0ea3c5aef305571b"
 },
 "app/ico/u_1f342.webp": {
 "N": 5676,
@@ -4493,6 +4525,10 @@
 "N": 4556,
 "S": "8b2bf30fb91df0d9633915377a455d5125e26c3927e64acafd15a3099dd522ea"
 },
+"app/ico/u_1f352.webp": {
+"N": 7344,
+"S": "497624d27efa15c793d52158cd2a39fd65b7b9afb52710e6b7bd7339adb0f103"
+},
 "app/ico/u_1f353.webp": {
 "N": 4078,
 "S": "08094ee1b336fe76cd28f68f8001f92b3add6748a0e4548d3698a41f059d7d0d"
@@ -4513,6 +4549,10 @@
 "N": 3708,
 "S": "0d825d75da5825b2389eca152ede3dfdd4c901a34cb2903191f8bb643548950f"
 },
+"app/ico/u_1f358.webp": {
+"N": 4556,
+"S": "07b8ba36d85a4958c6885238f25b2dccfd2971c096abed1085d113612ab946d8"
+},
 "app/ico/u_1f35a.webp": {
 "N": 4972,
 "S": "ceddea475b91b1f60244fcc64e676cb2e4577f6b634d73afb35bb3ecc1ddf696"
@@ -4532,6 +4572,14 @@
 "app/ico/u_1f35e.webp": {
 "N": 3826,
 "S": "6359cb1c5b6265fa2f044de5537eb14fdd7772c6a5fdd4f66cae2a573939fb5d"
+},
+"app/ico/u_1f35f.webp": {
+"N": 4690,
+"S": "0d604b034b04a879fadf88271c681713c7ec82f278d8ae7b4fe33314d459161e"
+},
+"app/ico/u_1f363.webp": {
+"N": 4084,
+"S": "db6081a764be206f65e111a278eb0651942680841ec13a9bd1d97cde05106b09"
 },
 "app/ico/u_1f366.webp": {
 "N": 3534,
@@ -4597,6 +4645,10 @@
 "N": 3676,
 "S": "01973882685b5b646abb3410569464e59f4270f5ff0e8245c2f2c34024a31ce6"
 },
+"app/ico/u_1f37e.webp": {
+"N": 3962,
+"S": "59e63b6fdd52264afa033ed06a278637ee68ab530a8b3fac8f03003edb46ffbf"
+},
 "app/ico/u_1f381.webp": {
 "N": 3402,
 "S": "0e70523a35e99b14b5b1cdf2ae8c10ea0784021c7efa666bd0d833cb75ff43ea"
@@ -4604,6 +4656,18 @@
 "app/ico/u_1f382.webp": {
 "N": 5794,
 "S": "7e9225c7362bd78468135d1af77ae3a667ae459cef0a36fb77d62ccaf98d30f2"
+},
+"app/ico/u_1f383.webp": {
+"N": 4778,
+"S": "dcd3e9c0097c81b8d98817c1d321e0d3aae4ec0e00f48a2d05a63c83a0fbe7dd"
+},
+"app/ico/u_1f384.webp": {
+"N": 4218,
+"S": "81f994df29670300f691c0a1dfe9aaec7e4861459ebf485e2d4eb22627b5a404"
+},
+"app/ico/u_1f386.webp": {
+"N": 5462,
+"S": "99004bcffbdcf64ac5e600526090e5102f2a12dbf2b486d385ec6d8be46d2677"
 },
 "app/ico/u_1f388.webp": {
 "N": 4302,
@@ -4625,6 +4689,14 @@
 "N": 3830,
 "S": "e70ed84830b43f02e1e5ff0a39fb2c199c60b29f9b132de46f8676ed38867d1c"
 },
+"app/ico/u_1f3a1.webp": {
+"N": 9850,
+"S": "503a7b81235f69d33c80ff3864ec141ab43a2a8f11dc935fde086456f46a7c1c"
+},
+"app/ico/u_1f3a3.webp": {
+"N": 4780,
+"S": "abd32895fc8ed469ca776a40d748d04acf3ff78997f41b5d95fa19a922fa5237"
+},
 "app/ico/u_1f3a4.webp": {
 "N": 3734,
 "S": "868c8e22a3153c8f49f49f5e4422d370feda980102b8b8a54e38dcb73fc55d14"
@@ -4633,9 +4705,25 @@
 "N": 5910,
 "S": "3833f337b70cfabc0b07df0b024f32fa1f960133c28c6c5265d37ee659593e53"
 },
+"app/ico/u_1f3a8.webp": {
+"N": 4936,
+"S": "71a50bfd28a9dbaf9ef2fd9e132b6e5f018b8e78f51e5083baeead17694deb46"
+},
+"app/ico/u_1f3a9.webp": {
+"N": 3236,
+"S": "c104b34eeb8e2fb9292143ccfcd9f70b92e69de9d3ca4a546fdcd4d071729c70"
+},
+"app/ico/u_1f3aa.webp": {
+"N": 4938,
+"S": "fb7529ad2e3df2b051d229c4182d3bab087a68217f19853cf617dcb6e06a105e"
+},
 "app/ico/u_1f3ab.webp": {
 "N": 2854,
 "S": "db6e575734093edef82c6ebac8fcae65f9cfb78f0bf8ca7fd41bf7c803d03e99"
+},
+"app/ico/u_1f3ac.webp": {
+"N": 3782,
+"S": "cd8ada1118077fef6eb1d7ac7bdf173615955f0f49314c66a154a164324e82ee"
 },
 "app/ico/u_1f3ad.webp": {
 "N": 7696,
@@ -4645,6 +4733,10 @@
 "N": 4356,
 "S": "cf4cb8c1b246241df8edc9fb5c606d86985ee350e4074bc84f57ba2db84a2016"
 },
+"app/ico/u_1f3b2.webp": {
+"N": 3916,
+"S": "cba7a11d31bfbf02d2399ea37a22182cdbec602d8bc10d4a005e299a46e0a4cf"
+},
 "app/ico/u_1f3b5.webp": {
 "N": 4092,
 "S": "00da31fc65029706d6f9da2f29244f086db2fc9f482896e092b49d459111c5c6"
@@ -4653,6 +4745,10 @@
 "N": 5366,
 "S": "c49d947b8af7c8e07ad3eb11b998aa752ea01c1e3a300b6da625f99351e3e832"
 },
+"app/ico/u_1f3c0.webp": {
+"N": 7168,
+"S": "46399fa1d5bd0333929a240fc02ed2c8542ba66cadcd82b1400fa95206e4f790"
+},
 "app/ico/u_1f3c1.webp": {
 "N": 1634,
 "S": "324d90a323d05eee669031f378ee88c82a975694c49aceafc6b8a954e052ceee"
@@ -4660,6 +4756,10 @@
 "app/ico/u_1f3c3.webp": {
 "N": 5862,
 "S": "19a3f5ab3998e104ad6a802caa49bd209fc9bfa85ee62fc736d895beb6a2ff82"
+},
+"app/ico/u_1f3c5.webp": {
+"N": 5688,
+"S": "fb2be49911baf43ae660832e1909d01ced5286b0e67abe3a078b838c523352ea"
 },
 "app/ico/u_1f3c6.webp": {
 "N": 4378,
@@ -4717,6 +4817,10 @@
 "N": 3442,
 "S": "3e3b9eaf4486ebf0f6f893f2df82be37ba39def0c1c80f18954b7e911fadda41"
 },
+"app/ico/u_1f3df_fe0f.webp": {
+"N": 5142,
+"S": "c50bbee55bae8a9b6dc7f4c65945db117a02bd129c1e545cc1ebdb54480c4103"
+},
 "app/ico/u_1f3e0.webp": {
 "N": 3930,
 "S": "351e5a61d229d385bf28898a8fd0c2ac9c23b728cf9500d93bc7a02c4bcdf7d2"
@@ -4724,6 +4828,10 @@
 "app/ico/u_1f3e1.webp": {
 "N": 4290,
 "S": "11feee52910515807477a77fcfa2cc962e28297c3b5aa1a92dcb90424c19ea30"
+},
+"app/ico/u_1f3e2.webp": {
+"N": 2690,
+"S": "b72b0016457fabef7d99bd45f7a98857e3158b9dd7617201ae909402d841f3ce"
 },
 "app/ico/u_1f3e5.webp": {
 "N": 2796,
@@ -4749,13 +4857,29 @@
 "N": 3592,
 "S": "4bb32ddb10ac7eeffb7fe2580388ea432a09f488cc262ce5e18f89287e75ff5d"
 },
+"app/ico/u_1f3ec.webp": {
+"N": 3458,
+"S": "65332cb9d3ea71fd6dad3e91847c82d5847ee245036d513d6132e4769b0b0e10"
+},
+"app/ico/u_1f3ed.webp": {
+"N": 3340,
+"S": "8a38ca10f37a681fd89a015d2ad6bbc8d33ae315a3e02f08dd965a1cd23388a0"
+},
 "app/ico/u_1f3f7_fe0f.webp": {
 "N": 4812,
 "S": "2393102d3616e31e33ae7c0c3b8538801b16e69f1ed8a7fa76fd3c9fd2268ea2"
 },
+"app/ico/u_1f3fa.webp": {
+"N": 4616,
+"S": "db2228de26864f8fe05411ea00c00ccae9dc29c1bfbfdb4da3ea3739e0d9c2e6"
+},
 "app/ico/u_1f401.webp": {
 "N": 4596,
 "S": "c2bd9b647d332a9783b0f3f3b71e4b8a633575b3b86039e2c0c383c36489b00f"
+},
+"app/ico/u_1f402.webp": {
+"N": 4694,
+"S": "622ca67a7428b702685693b860d40e4b69e1062a3cff814bfbacd6e2d19245d6"
 },
 "app/ico/u_1f406.webp": {
 "N": 5088,
@@ -4777,6 +4901,10 @@
 "N": 6506,
 "S": "2cc6da1a79a0fd4397af36611948d4019cee1136ed84dc22c50450ff50f4ae2f"
 },
+"app/ico/u_1f410.webp": {
+"N": 4628,
+"S": "c1eda701b1141f317d1f6a583b2f20697aa885fcc4ce62e9cd2c8ce163fbcea8"
+},
 "app/ico/u_1f411.webp": {
 "N": 4356,
 "S": "1eb96ea1f4295f5cd1423604822b61a90bc525b927c7a702f7a1e142892b1b7d"
@@ -4784,6 +4912,10 @@
 "app/ico/u_1f412.webp": {
 "N": 6500,
 "S": "1759f6c33002cd05739bb575dfc469236bfd0a9a0c5240ade0f574602182fceb"
+},
+"app/ico/u_1f413.webp": {
+"N": 5794,
+"S": "a84804d1f16903e20d5b9a96d58e19c7dfee6cf78766f3669be32b1d809c5f5c"
 },
 "app/ico/u_1f414.webp": {
 "N": 4374,
@@ -4816,6 +4948,22 @@
 "app/ico/u_1f422.webp": {
 "N": 3504,
 "S": "2f1a98df413ab6e63e13319ba737ed38863ca8c19decdde352c3b4e23a5d3baf"
+},
+"app/ico/u_1f425.webp": {
+"N": 4014,
+"S": "379a5ed854e1a79928480ae57f8ad560dbb217aecce51a196795347862dd4adc"
+},
+"app/ico/u_1f426_200d_2b1b.webp": {
+"N": 4624,
+"S": "8c1e805e3f08108d65f054726f21b20e3341e8aec2945630c6ac5dbb503d2742"
+},
+"app/ico/u_1f427.webp": {
+"N": 4530,
+"S": "fe68a4db331076f19f2ef16ab051758d41004a95e9c4e6a307dbe3f64dddfd76"
+},
+"app/ico/u_1f42b.webp": {
+"N": 5228,
+"S": "b01d4bd4ecde5f09eb4aacc7f05e200dfde3e68446a25014eaad75f9522dd7d3"
 },
 "app/ico/u_1f42c.webp": {
 "N": 4982,
@@ -4865,6 +5013,10 @@
 "N": 4860,
 "S": "94eb7f22af94d04200aae78db2e2c2a16e034607ad2931b9075859ec1e7a3f10"
 },
+"app/ico/u_1f43e.webp": {
+"N": 5270,
+"S": "7f4e2e362579399f263fdeb5511766c58369cd052631dc94964e1d069218f810"
+},
 "app/ico/u_1f43f_fe0f.webp": {
 "N": 5764,
 "S": "0b8556e45043237200ff478e8cf7912052a4684eab389e43c862c3891293c556"
@@ -4893,6 +5045,10 @@
 "N": 3326,
 "S": "ba937790a5cd469fc858f1622a1d71c50312da397afac3310150d7f1ca2131fc"
 },
+"app/ico/u_1f446.webp": {
+"N": 3964,
+"S": "ddd1761468e7a5ad4ada9d5ce61ebf3f1d6519d4f4a7898c031b452c1030ed2e"
+},
 "app/ico/u_1f44b.webp": {
 "N": 6710,
 "S": "a178590a016c14f2a9cb8d3184bc47b2581e98127d507c4184af6d0a8f4535c0"
@@ -4904,6 +5060,14 @@
 "app/ico/u_1f44d.webp": {
 "N": 3790,
 "S": "932180dc17ab7fcb77318fd26def2986bb9dfd73015d1ea8e07cdcefaefb35a9"
+},
+"app/ico/u_1f44e.webp": {
+"N": 3866,
+"S": "bf8d26e7bbf9d7bff74ea33ce2b06b61c904b8c537b537f547ce20079aa79a30"
+},
+"app/ico/u_1f44f.webp": {
+"N": 5384,
+"S": "b7c72cd89ae57ec70d744a5a3eb0e712b31890ed9686eab6b52f3ca9a66d3b3c"
 },
 "app/ico/u_1f452.webp": {
 "N": 4048,
@@ -4924,6 +5088,10 @@
 "app/ico/u_1f457.webp": {
 "N": 4596,
 "S": "fd7a5ded254222c10f4025728f1ce71cf34cbbe3012d6a98c6ed4f068404e2f6"
+},
+"app/ico/u_1f45a.webp": {
+"N": 3252,
+"S": "c351f5ed71a31a8d6cf2826e9b86ebfe837bb3b9a264c7e312bf70e66ab51b83"
 },
 "app/ico/u_1f45e.webp": {
 "N": 2234,
@@ -4969,13 +5137,29 @@
 "N": 4690,
 "S": "8cac792795d4d45e2cfbf09c4a2b36f56da68d50e4ccb12e36c14faff3b995d9"
 },
+"app/ico/u_1f468_200d_1f527.webp": {
+"N": 5294,
+"S": "fece2aed977c1820348097dc692d1550bb7b77cf81d9af3e1371cb29f1de4d2f"
+},
+"app/ico/u_1f468_200d_1f52c.webp": {
+"N": 5132,
+"S": "db1059cb6fb8ce588d53b5157518908d471a42e2626f44ebaeb21dd3e1f0b3b3"
+},
 "app/ico/u_1f468_200d_1f692.webp": {
 "N": 5414,
 "S": "452308ef21b2781211849901c52567bcfa9364c322c41431ad7c894542d8ed71"
 },
+"app/ico/u_1f468_200d_1f9b2.webp": {
+"N": 4774,
+"S": "a4ad689e61846bb6c52fa980f10114fd163585e354a07e14d757d9f6442a70a1"
+},
 "app/ico/u_1f468_200d_2695_fe0f.webp": {
 "N": 5064,
 "S": "68afc08367c244d22880f5616560e8a5ca965dbdd53b3342455e5122fdbe7c8d"
+},
+"app/ico/u_1f468_200d_2696_fe0f.webp": {
+"N": 5102,
+"S": "bd5d0d0f857cbed7d9072a9728c18328bcecd12c6f169eca2ee4ebc7e4b47931"
 },
 "app/ico/u_1f468_200d_2708_fe0f.webp": {
 "N": 4992,
@@ -4985,13 +5169,29 @@
 "N": 6030,
 "S": "bbd6c518f0c92b10b8e71a6c3314dcb850760289091769ee50d86db157b73f08"
 },
+"app/ico/u_1f469_200d_1f373.webp": {
+"N": 5222,
+"S": "76f5d6f1360d97a63696187be957281803b2f89828f8609168ca7547ce7833eb"
+},
+"app/ico/u_1f469_200d_1f37c.webp": {
+"N": 5984,
+"S": "ec71774d3aaa4351d8e3151bf265e82452fad73924bc73aa1e6541d8f8b80338"
+},
 "app/ico/u_1f469_200d_1f3eb.webp": {
 "N": 5750,
 "S": "bcd4b49bdaf600c50660cce22617eb6d2503e9e45c40fc1902ce12ac31b6c6ab"
 },
+"app/ico/u_1f469_200d_1f4bc.webp": {
+"N": 4766,
+"S": "72a0cdc9e8984f2c47a8bd296b2927f1093384fb042637865ffff0ef7bd72d75"
+},
 "app/ico/u_1f469_200d_2695_fe0f.webp": {
 "N": 5274,
 "S": "b764acd61e980cd6f7c1404e898b01e39534138b9a2ba8429482689db54cd0a2"
+},
+"app/ico/u_1f469_200d_2708_fe0f.webp": {
+"N": 5230,
+"S": "19407416cb1fb84352978d68f62af6a6957d1ba0c424a762f8046a34c037dd5d"
 },
 "app/ico/u_1f46a.webp": {
 "N": 9064,
@@ -5008,6 +5208,10 @@
 "app/ico/u_1f470.webp": {
 "N": 5304,
 "S": "0059cf83f7744748f5f4c97b38468a8cf35bbc95e49f30e082a7904f43948fd3"
+},
+"app/ico/u_1f471.webp": {
+"N": 5368,
+"S": "1571e115354b37340e8f375230e4828f6bed86495fee28f0c06057c24dc552ed"
 },
 "app/ico/u_1f474.webp": {
 "N": 5154,
@@ -5029,6 +5233,10 @@
 "N": 6296,
 "S": "a3dad268c79f795b2975d84accf40cd3e3b716a1ae7947c0e85d95adf359ffdc"
 },
+"app/ico/u_1f479.webp": {
+"N": 6992,
+"S": "8f7f3117b831e16042dd7405ecd9c5aa6bfebd36b3cc19697b31b5981bc48e6e"
+},
 "app/ico/u_1f47d.webp": {
 "N": 5066,
 "S": "5fc9cc6b2fac9c9b59bd641689cacf685b9783320c7f2ce2738519dd842af693"
@@ -5037,17 +5245,37 @@
 "N": 4516,
 "S": "6b69fc3dda282bf0807db511b6970c9157006fd444d7016a2280a7b879d3288b"
 },
+"app/ico/u_1f482.webp": {
+"N": 4794,
+"S": "37896a10b8dc0a8f476bbecb167f51b8da792d79e131a10456ed9635a6b6ec8e"
+},
+"app/ico/u_1f483.webp": {
+"N": 6738,
+"S": "5c33603b1082dc0456ef6fbc4275d92c6a91494c4eec0160e5755b05871d842e"
+},
 "app/ico/u_1f485.webp": {
 "N": 5054,
 "S": "f377bdd9a672696f57b44e38e9a4c4f1073ed728384e3665edc04e98a9d64b5b"
+},
+"app/ico/u_1f487.webp": {
+"N": 6080,
+"S": "b0715bc673959ef612ec0a83d6c19d0d3d5609fa1cfa3c5556be240778097aad"
 },
 "app/ico/u_1f488.webp": {
 "N": 3566,
 "S": "c60747a021aaca7952008b36097162bba5bf21e3aa1d89c4a9cefde2a72d2ff7"
 },
+"app/ico/u_1f489.webp": {
+"N": 3366,
+"S": "3a9aa35ebf9bbd7aff23437858b5517c7538b4301635d601615f8c2a95bd917d"
+},
 "app/ico/u_1f48a.webp": {
 "N": 3484,
 "S": "d33af75ea1ffd1607001c61a2f02f2d803e4c4e691671d9bfc7c4353caa89e0a"
+},
+"app/ico/u_1f48c.webp": {
+"N": 2786,
+"S": "c100654b6aa4a1156b713c41dfef4548141b6c99d9385f1c940e2bb6fdb07943"
 },
 "app/ico/u_1f48d.webp": {
 "N": 5076,
@@ -5101,6 +5329,14 @@
 "N": 9288,
 "S": "d30e9da7dd89665bf254f36276aeb537c7d107b1cf32e46c3ba282a521562182"
 },
+"app/ico/u_1f4b1.webp": {
+"N": 7290,
+"S": "a8128263e3040cb8f9eeac29e9557733aebdffbb074218b2f3525bb704ed713b"
+},
+"app/ico/u_1f4b2.webp": {
+"N": 5262,
+"S": "8029dc986c67e5dd0f113afe655455ba0715c9df6d0e41fa7aa00261e3d8bd71"
+},
 "app/ico/u_1f4b3.webp": {
 "N": 1932,
 "S": "266a5150b3d721a9194ca3063e25a7e6a10627b01e280af35b62ad784cab968f"
@@ -5121,9 +5357,17 @@
 "N": 2630,
 "S": "27f0fd548e20f531f6cd20a282f1f9311f26e2edce7538c05dd91524d9189d6f"
 },
+"app/ico/u_1f4bc.webp": {
+"N": 2100,
+"S": "7e4666ce6cb7a92397d2f7126307ddf29d361b1a0762b7daccd7827461fc4afa"
+},
 "app/ico/u_1f4be.webp": {
 "N": 2338,
 "S": "34da373330743df8bc2a1a968f430eddf803ca42aac798f66ea6987a4edf0c5b"
+},
+"app/ico/u_1f4c1.webp": {
+"N": 1488,
+"S": "f851712bd3031210bc89e33c3666cd46c18e02847175345f6d216661b59c6de1"
 },
 "app/ico/u_1f4c4.webp": {
 "N": 1382,
@@ -5132,6 +5376,10 @@
 "app/ico/u_1f4c5.webp": {
 "N": 2848,
 "S": "4bf55cf2c6c95a505e71b57b997341e98d6200523e6e9b8a0c208b1b24f2c0ce"
+},
+"app/ico/u_1f4c6.webp": {
+"N": 3240,
+"S": "b6dabbd2c7a3ea082111372bf53cc768be0d64d592541f66baa07b26eca0e917"
 },
 "app/ico/u_1f4c8.webp": {
 "N": 3294,
@@ -5149,9 +5397,21 @@
 "N": 1838,
 "S": "87312d375511b5773f6bd01e0f3f0ce26f21123ddc8cd734f9b192aa0fedb6e1"
 },
+"app/ico/u_1f4cc.webp": {
+"N": 3526,
+"S": "daa65773f365a3ee77403fd4b40d137755fc833871637df5ab7e1d4994028eb8"
+},
+"app/ico/u_1f4ce.webp": {
+"N": 8142,
+"S": "1b255ca3dfbbd71b483b149cf425d582ca99324284bd1747506c610f527c2681"
+},
 "app/ico/u_1f4cf.webp": {
 "N": 3976,
 "S": "3183811a7bad70d8230d621da9e87695b97e42eed9d18574fa475b8886d507fb"
+},
+"app/ico/u_1f4d0.webp": {
+"N": 3972,
+"S": "c66208a59156e79e53c2f73f0c0213ea22ec4a48e77452b45661729baa8b1d8d"
 },
 "app/ico/u_1f4d3.webp": {
 "N": 1916,
@@ -5165,6 +5425,10 @@
 "N": 2060,
 "S": "b317b2abf8e64e4281c1a3aa2c560f9796c6d1e2adacd439f05d94ca630f4954"
 },
+"app/ico/u_1f4dc.webp": {
+"N": 2462,
+"S": "0ec8a14327a0614bc9e6d429aecfd4e6e045eeb39b2e6c1cc85381338ec770c8"
+},
 "app/ico/u_1f4dd.webp": {
 "N": 3444,
 "S": "8001570b997ea7cc8c3c4ab4fcbf4c34353557ff2232c0068e6c739b40aaee3d"
@@ -5176,6 +5440,10 @@
 "app/ico/u_1f4e2.webp": {
 "N": 3684,
 "S": "24bddc76d8f5c2ddffb50764311e981995fe3f7b4e4a2730a5f327189fcd43af"
+},
+"app/ico/u_1f4e3.webp": {
+"N": 5348,
+"S": "c95947ed0f080514d6c506f31a367ea3a8a88fe9b5e6c8eb93904f3b281018bd"
 },
 "app/ico/u_1f4e4.webp": {
 "N": 3044,
@@ -5192,6 +5460,10 @@
 "app/ico/u_1f4e7.webp": {
 "N": 3928,
 "S": "d1b89f4e9e5ecbd933658abb504431556a7758fac63489e43c52169669275996"
+},
+"app/ico/u_1f4ec.webp": {
+"N": 3384,
+"S": "3c6b48cefc6e53b484b7be7c0bb9a936f3f2eb2049a684a39a67c79fef939673"
 },
 "app/ico/u_1f4ed.webp": {
 "N": 2818,
@@ -5213,6 +5485,10 @@
 "N": 2284,
 "S": "2d8350552074501f30785391255a443eb1955b1da9f3cf7d47c298a63b178c01"
 },
+"app/ico/u_1f4f8.webp": {
+"N": 3124,
+"S": "7138f9f81fd592dd189189595913b77bea06822f53682f8409bd1cb0d7b954ff"
+},
 "app/ico/u_1f4fa.webp": {
 "N": 3962,
 "S": "229b73d5045984d0a1c4d0005c859ed00979dc9fd276edd531de4ee67e7fd488"
@@ -5229,6 +5505,14 @@
 "N": 2074,
 "S": "dd9dcba5fb502b79e55720f97d7a3581616830e2c117f3ab6858ca82c6842015"
 },
+"app/ico/u_1f50d.webp": {
+"N": 4670,
+"S": "92391d3224f23ca0793e8e365f481b1d179a0aeccce4b38e3c21566e0976a88f"
+},
+"app/ico/u_1f50e.webp": {
+"N": 4790,
+"S": "9f95a1a01784722030fa624c90bdb90d7c45c44d0f3fbea3790e5924d308a20c"
+},
 "app/ico/u_1f511.webp": {
 "N": 3732,
 "S": "849b04dac35aae1b67edb1129c32f13267eb05dcb297c39443a660b966339cea"
@@ -5236,6 +5520,10 @@
 "app/ico/u_1f512.webp": {
 "N": 3208,
 "S": "51772748ffffc9ad873523f10dec912ee17d6e94d8bd517bcab6499ad7ffdd25"
+},
+"app/ico/u_1f513.webp": {
+"N": 3226,
+"S": "d5fa17633c5225dc352baf39631135adb87035830ba829f780de178bb3d6212a"
 },
 "app/ico/u_1f514.webp": {
 "N": 3312,
@@ -5253,6 +5541,10 @@
 "N": 7578,
 "S": "d4a63dfb2966246be74f549d80eea0d80875175b0f80ae2be44e6567dede1f56"
 },
+"app/ico/u_1f51c.webp": {
+"N": 7810,
+"S": "4b946eb23da35e8cb5956ccdad686c1198aaae3757762b499054a6de3d23060e"
+},
 "app/ico/u_1f525.webp": {
 "N": 4148,
 "S": "e8fd5a9d696bd595f99c52b7627ee3d4060f1dcfd7944c52d65539bc13f5892d"
@@ -5269,6 +5561,10 @@
 "N": 2648,
 "S": "f785cd7be61c2bb7d82d757465067bb2ab3bd2fc99d5aeb822d3ceaca621ea2d"
 },
+"app/ico/u_1f529.webp": {
+"N": 4104,
+"S": "6c63d391eab26d4b1b3c81499286cf6819a540da660dc33236aa0ce28b6f8479"
+},
 "app/ico/u_1f52a.webp": {
 "N": 4056,
 "S": "0954d7daa654227c3fa722e4a2249fac4b6be25d8d13607e3a29f5bc68b8f0ad"
@@ -5276,6 +5572,14 @@
 "app/ico/u_1f534.webp": {
 "N": 3672,
 "S": "d961f3b09169bab062083a5b2ee644fdfeea234fd25487b4ab6d5f85aaaa6dd9"
+},
+"app/ico/u_1f535.webp": {
+"N": 3676,
+"S": "e047fa1849f3e9f22ec7c4db31cf4ffd12e5d3bb3235729a3922d0160ada4166"
+},
+"app/ico/u_1f53a.webp": {
+"N": 1736,
+"S": "66c6d53549102da3856d4f9ba4a0ae64f3f906d5942d8ada8c6a52a697169cb6"
 },
 "app/ico/u_1f54a_fe0f.webp": {
 "N": 4498,
@@ -5289,9 +5593,21 @@
 "N": 4564,
 "S": "c67de248849c34dd3bb08e2f0c8f631c0eb14053ca7cfd75d93994b3647bf630"
 },
+"app/ico/u_1f55b.webp": {
+"N": 3690,
+"S": "3837585e124d823561039cc7307fb435d692e765cc4e303e6982d100b45499be"
+},
+"app/ico/u_1f56f_fe0f.webp": {
+"N": 2760,
+"S": "e7ec91f00b108cb4ab30eb215c7a4b0a4e91d153d375f59d81a99485c45dd625"
+},
 "app/ico/u_1f577_fe0f.webp": {
 "N": 7852,
 "S": "3ba4a7e2143d2910c00f8aa9513316b9c1097d50d377373170a1b5825d911033"
+},
+"app/ico/u_1f58c_fe0f.webp": {
+"N": 3692,
+"S": "c7fe5762f23e58f3800b48e696ce0f6e38b771d26eb8e0610e4b87d9bf4565af"
 },
 "app/ico/u_1f5a5_fe0f.webp": {
 "N": 2258,
@@ -5301,6 +5617,10 @@
 "N": 3198,
 "S": "2f12054bf8f152488bfcfc072641c9854fe7d39dfdc7178c8544bb6fd4bb991c"
 },
+"app/ico/u_1f5bc_fe0f.webp": {
+"N": 3090,
+"S": "02c74440d83c02597249bc59f2e6eed65a1c7a09ce698a33f296c8acd807115b"
+},
 "app/ico/u_1f5c4_fe0f.webp": {
 "N": 1748,
 "S": "3cf4ee561456c29c26929d6c0787c091403d6889ba3fd6693f86bd7d210cd7de"
@@ -5309,9 +5629,17 @@
 "N": 7838,
 "S": "5a0c6b531eeb3016435ff75749f2c7447dc49352e0e793c5b507c5ad84e6988c"
 },
+"app/ico/u_1f5d3_fe0f.webp": {
+"N": 4442,
+"S": "5c1195bdb75bdaeba8a70bc3cd9b1c564f94d478d2d7475329faa98faa079b59"
+},
 "app/ico/u_1f5e3_fe0f.webp": {
 "N": 3828,
 "S": "5cf46789c47f778eb0fc835603f866dc40da2f49203ce6695374a9a49ae09551"
+},
+"app/ico/u_1f5ef_fe0f.webp": {
+"N": 2774,
+"S": "c2c74511a78e62a45811087cf7626697a71a1e42f8d3760a46fc8e5da03af7c9"
 },
 "app/ico/u_1f5fa_fe0f.webp": {
 "N": 4020,
@@ -5345,9 +5673,21 @@
 "N": 5316,
 "S": "658e7f3625fd8778a19fb9ba9074a28ff9e6329729fe3c247d2cf4fb85e964c4"
 },
+"app/ico/u_1f60e.webp": {
+"N": 6088,
+"S": "83f3eb70572d7448cf1e5711c11eb4b8fee01ab707ef8e3f8f7400d34b593484"
+},
+"app/ico/u_1f610.webp": {
+"N": 5244,
+"S": "3aab05fe3fcfc43e3a87593f3f22be8cb446e4bf8c31ea561bae67ced08e2b3a"
+},
 "app/ico/u_1f612.webp": {
 "N": 5314,
 "S": "c584e838f0f064b67e3990b58bb583e83224bb305a572d3e0b4b743367e95d1e"
+},
+"app/ico/u_1f613.webp": {
+"N": 5014,
+"S": "ef1e82c454fd7e8ba4273ae9d91863443e6451b8e0d9b264ff987809d681215d"
 },
 "app/ico/u_1f614.webp": {
 "N": 4990,
@@ -5417,6 +5757,10 @@
 "N": 6060,
 "S": "8e990a9ae25ad7186787c2c2908251e9a1b28afd4fd2056fff55be848ce3fc6b"
 },
+"app/ico/u_1f635.webp": {
+"N": 5310,
+"S": "eeb41622ffebd13d173328556cc3bf95e4414f1b6f740a76929595c55dc35c22"
+},
 "app/ico/u_1f635_200d_1f4ab.webp": {
 "N": 6612,
 "S": "a7012d2b6d2ce2e59166bc89d38d25953b4b545daea91b41351232c12c491ff0"
@@ -5436,6 +5780,10 @@
 "app/ico/u_1f64f.webp": {
 "N": 3532,
 "S": "6f0e4297133d00d42e3631182eecfa7877c125a7b24075b29a55c94aca2ce3f8"
+},
+"app/ico/u_1f680.webp": {
+"N": 5336,
+"S": "5800059e61b40bfcf279624f02cc2d76fbbaa008c18982cc143b8b096d7cf686"
 },
 "app/ico/u_1f686.webp": {
 "N": 4602,
@@ -5469,9 +5817,17 @@
 "N": 3402,
 "S": "6901081dfbdff9a0f8a516cecd43b21b9a1d524b3c27f10477b1fcf907c8548d"
 },
+"app/ico/u_1f69a.webp": {
+"N": 4176,
+"S": "fd96658e74d92273e0151d7d3939d76ae315985aadbb157a2447e16e47535d3d"
+},
 "app/ico/u_1f6a2.webp": {
 "N": 3630,
 "S": "449f1b40cc3e7298a8ea0c3aa4c68a9d11ee277b85db56ab98658ef83a72301a"
+},
+"app/ico/u_1f6a4.webp": {
+"N": 4652,
+"S": "d11e1225915c76f5a8b5366ffe80b4929ffcb29cfd27e6dbbae72743d2ef3804"
 },
 "app/ico/u_1f6a6.webp": {
 "N": 2940,
@@ -5481,6 +5837,10 @@
 "N": 1646,
 "S": "06734769d25a4987491340076a61c895f4cf173cc354764a14b3ee4f8bbb1aaf"
 },
+"app/ico/u_1f6ab.webp": {
+"N": 6106,
+"S": "82631f4e8af3c658127db68526227ecab379ded41a4c7e77825e241e029c25a7"
+},
 "app/ico/u_1f6b0.webp": {
 "N": 3124,
 "S": "e3080b4fc150ee14202c58cdc0f0aac1fc8bbef1b6049a2b73d877743f0766dc"
@@ -5488,6 +5848,10 @@
 "app/ico/u_1f6b2.webp": {
 "N": 6556,
 "S": "58efd2db8c84b783ad5f348d0cd880eff15663f3d830ee55ce632b0c68210b08"
+},
+"app/ico/u_1f6b4.webp": {
+"N": 9628,
+"S": "317d7f55159776ea59355dab6f06261b4bcb7c844da73c05186e55c9cf13b43c"
 },
 "app/ico/u_1f6b6.webp": {
 "N": 5156,
@@ -5513,6 +5877,10 @@
 "N": 3560,
 "S": "7dcb8ddd7fceeb459c39b180cba8af3c526372b210d458ce009424ee93c9a8ef"
 },
+"app/ico/u_1f6cb_fe0f.webp": {
+"N": 3534,
+"S": "341ef20ea1fdf39e453e31afbd0a601e63d91186ce68e0c3046bbac9cf7c3755"
+},
 "app/ico/u_1f6cc.webp": {
 "N": 2898,
 "S": "f259b87c61f775a3105e75fa0a875f0b0221b780d231e0fc00cfb16e58a35e65"
@@ -5520,6 +5888,10 @@
 "app/ico/u_1f6cd_fe0f.webp": {
 "N": 3228,
 "S": "acbfda8acaea6548d3f8a37f11b67c58914978e25b32232eeab552cf9b496cc7"
+},
+"app/ico/u_1f6ce_fe0f.webp": {
+"N": 3510,
+"S": "0476e4146f2ef6da461e487e66d7f8d7e380e68aaf55d9fc599e04492572adef"
 },
 "app/ico/u_1f6cf_fe0f.webp": {
 "N": 2120,
@@ -5533,6 +5905,10 @@
 "N": 5926,
 "S": "aa95c1acbcab20baba5c0fd66f1667ce6044f693f3b28a06748f0b932bc5e762"
 },
+"app/ico/u_1f6d7.webp": {
+"N": 4298,
+"S": "e2601eea54f2fedce738a9462c16d1d1acce97b630d3a5ae546d9a6e67715649"
+},
 "app/ico/u_1f6de.webp": {
 "N": 11334,
 "S": "5741e09edcc9d3dd2cb794858cb906a9db252b43e177fafd687e75734d30f4ca"
@@ -5545,9 +5921,41 @@
 "N": 4988,
 "S": "589954a51b842c0db058c598ca2e9e2838286841b6339145c235d36a6e5b328b"
 },
+"app/ico/u_1f6ec.webp": {
+"N": 5264,
+"S": "ef0fe168cba55a593561c6bedd9d0779adbd3d9fb2e4f3933627cffeb7a1e516"
+},
 "app/ico/u_1f6fb.webp": {
 "N": 3760,
 "S": "d897db18edfc3bbecc77256c735a65baaa736d4a30088e758b9138e415e54d27"
+},
+"app/ico/u_1f7e0.webp": {
+"N": 3790,
+"S": "050de6cbb74146ba289323f684014685a209872da128bd73e2e035b438325130"
+},
+"app/ico/u_1f7e1.webp": {
+"N": 3604,
+"S": "dbef4a4ce42baad01d0f7e3c0772fc1e925a3e7d757ba5e078130cefc62861d8"
+},
+"app/ico/u_1f7e2.webp": {
+"N": 3498,
+"S": "8d4a94004ea73f291f26a4b6f3f94c348d32e868009e4354b2ebb0418483aa43"
+},
+"app/ico/u_1f7e3.webp": {
+"N": 3326,
+"S": "9144441d6495366bbe98fb9ea262e52be49827ad5241b71e91cde0c6c30ce44b"
+},
+"app/ico/u_1f7e4.webp": {
+"N": 3192,
+"S": "20b44a02b1daeb4a2111f2779a2a4dae4b635cca291273248b600f6237a8ed92"
+},
+"app/ico/u_1f7e5.webp": {
+"N": 1586,
+"S": "c3a4d99df527b0455019dc97bc064fb889e3b7fd8c732318135e97058d21cc90"
+},
+"app/ico/u_1f7e8.webp": {
+"N": 1704,
+"S": "93d15f8664accea5cc47da4c0ae464f6cb774fe20071a6f65a17bb609c3378a2"
 },
 "app/ico/u_1f90f.webp": {
 "N": 4514,
@@ -5581,6 +5989,10 @@
 "N": 4304,
 "S": "1e0df20662802fd0f9b92524bcf5c1cb2504b971431beb138db02b79b6abf9a4"
 },
+"app/ico/u_1f921.webp": {
+"N": 8098,
+"S": "ef5d423bfd616da7f9e21544aefb24675f75025e3028a93cfac68f787c272e73"
+},
 "app/ico/u_1f922.webp": {
 "N": 5960,
 "S": "9db816c4ce39e8c64a0f259ba496524b17aeb2811b4b9d965f2f896c83149cf0"
@@ -5605,6 +6017,10 @@
 "N": 5954,
 "S": "b2400786f74473fab190d82ebfb3289bb872a9c9b2efe1121d88de646c408a62"
 },
+"app/ico/u_1f92a.webp": {
+"N": 7206,
+"S": "1e111393d9a21530231e5c4fe57dff6dcdf8b052b65f3fddc216081cc8c63bde"
+},
 "app/ico/u_1f92b.webp": {
 "N": 5664,
 "S": "c11f314e078d2d4cbcf9e1a224df62cd30885f8f83c6b9077f6257a93c6e0bac"
@@ -5612,6 +6028,10 @@
 "app/ico/u_1f92c.webp": {
 "N": 6484,
 "S": "aee6ed3e431e5fc23ae2a1282893b7021f25ed9d2fb13f5c3aa3779f4fe36fb9"
+},
+"app/ico/u_1f92e.webp": {
+"N": 5454,
+"S": "1d7c5c5191b4199ab944cf85734e72d012f16918fc8cfc05f9279275e2535d79"
 },
 "app/ico/u_1f930.webp": {
 "N": 4962,
@@ -5633,13 +6053,41 @@
 "N": 4864,
 "S": "8466a8258786bf5993f68f4c222039113b5a6064a70b489cd50c4db451d8dd87"
 },
+"app/ico/u_1f93e.webp": {
+"N": 6040,
+"S": "3b9c0c807f3576fac29d275b488692cd0e44a289ebe134d9ae3bfe3178c68d3b"
+},
+"app/ico/u_1f941.webp": {
+"N": 5650,
+"S": "4b8042048f72f32e478b907f8e3da47ab337c889a241ec97407daf9263892be8"
+},
 "app/ico/u_1f944.webp": {
 "N": 2352,
 "S": "046445746b353de9a8063f5ab9c6c170a45730c34eb9531bbe0b98db1d3551ee"
 },
+"app/ico/u_1f945.webp": {
+"N": 5036,
+"S": "5e41e9b4a9faac7ca407989bf79d1aaa865ff0ed09a4f051c5bec5c9adf6ae2d"
+},
+"app/ico/u_1f947.webp": {
+"N": 5396,
+"S": "693a8279eb9665eaa79ac9e2a2b9d611449fa7a724af38c1d9a1a39027cff52e"
+},
+"app/ico/u_1f948.webp": {
+"N": 4816,
+"S": "2f497318fe1b72993fe201fc852af08b2b056bc0d5a60fb3939f2697649513d7"
+},
+"app/ico/u_1f949.webp": {
+"N": 4964,
+"S": "fc56343254c9af8132da9a6c8e9f664edfc459d03d1692e5ad9f1af7c8a52fc2"
+},
 "app/ico/u_1f94a.webp": {
 "N": 2924,
 "S": "1de7e560dd398a6930b5f40ea8949f64e3a09768e29912de8bc7909d8e88277b"
+},
+"app/ico/u_1f94b.webp": {
+"N": 3260,
+"S": "8710795b752df60894f5e2614b1606a035fc5612ca6920f1971584ab0da5d4bd"
 },
 "app/ico/u_1f951.webp": {
 "N": 5264,
@@ -5697,9 +6145,21 @@
 "N": 2876,
 "S": "cab8c0fd91f78ada694672758361c46162d0666c194d2ca955e5906ea900e108"
 },
+"app/ico/u_1f965.webp": {
+"N": 5592,
+"S": "bd5d4cf318101add8e150e39d25426253021d59eaabd5a29dd2332401a9c8a9f"
+},
+"app/ico/u_1f966.webp": {
+"N": 4986,
+"S": "3e6fc56b123bf1f1d499210d7455b2af76e1dca0a10c7b72a8f30662d6c07dee"
+},
 "app/ico/u_1f967.webp": {
 "N": 4882,
 "S": "3094fbc5c50f0cc0f34d01b47257c448f3342ea74a0acd68de30b225531b13df"
+},
+"app/ico/u_1f968.webp": {
+"N": 6974,
+"S": "c7ca0bbf334adff6393e47a3c86907bb6a169420af38e14e0c952a8c6b89bdf7"
 },
 "app/ico/u_1f969.webp": {
 "N": 5410,
@@ -5713,6 +6173,10 @@
 "N": 5584,
 "S": "a18a821112c76103e5347225c19ec29e0793c668b0cc5849da8892eeff05dab6"
 },
+"app/ico/u_1f970.webp": {
+"N": 6570,
+"S": "03ffaa92b8a617ec644fdb7f190c7dcf0b25c78f69c79882467bd90f673d6d33"
+},
 "app/ico/u_1f971.webp": {
 "N": 5658,
 "S": "9da27e4ef6bbc5d66226f874522d4b735fcf980e60bf4738defa76274f71d201"
@@ -5724,6 +6188,10 @@
 "app/ico/u_1f976.webp": {
 "N": 5900,
 "S": "7d9e37f5333d1d3a683e4e85a891d46bc1f4067595898ce9f2e8285991e8e99d"
+},
+"app/ico/u_1f978.webp": {
+"N": 7198,
+"S": "7f82e8d2b0d19c978681be38852a9f3061e7a8bd2ba26b34cd13e17abe626d19"
 },
 "app/ico/u_1f980.webp": {
 "N": 7492,
@@ -5769,6 +6237,14 @@
 "N": 6200,
 "S": "2da480cf6b2975a0165c9c76e3f18cc0103345272944e03e564c5c303156f85a"
 },
+"app/ico/u_1f98e.webp": {
+"N": 5666,
+"S": "0b2bc36cf23666caf43c0d83e38ba9fb571e95f0e288ee38928a8d6966f836a4"
+},
+"app/ico/u_1f98f.webp": {
+"N": 3514,
+"S": "a8b4c62a4b90940ca02fe5a60fed530cff868f78114093eb20824ddfbd2f9968"
+},
 "app/ico/u_1f990.webp": {
 "N": 7838,
 "S": "afebb236ef282102b87c5dbd294cd3e58229213d00604e67dc8de3d409648fbf"
@@ -5777,17 +6253,57 @@
 "N": 6022,
 "S": "5308658305e865d6238784e992e52a01329ae576653ec3656a47b33d37ce627a"
 },
+"app/ico/u_1f993.webp": {
+"N": 6308,
+"S": "8f4a5d7e130b9e9d03c3604bdf076cbcde8780abc38818cb4a99d31307240c16"
+},
+"app/ico/u_1f994.webp": {
+"N": 4136,
+"S": "f9cbc771b5edfc835ed60549960fdf4376f55085856b5c33ed9d023f2e0f1513"
+},
 "app/ico/u_1f996.webp": {
 "N": 4838,
 "S": "036d04761d3739a3c97d864d01f470f8cf9b7f8f9d881d083b281f699b5522e5"
+},
+"app/ico/u_1f997.webp": {
+"N": 4306,
+"S": "9f7494184b8aad6e6cee35aa3debfea21f618481cfa3dace53efbb6f7ef829ce"
+},
+"app/ico/u_1f998.webp": {
+"N": 5312,
+"S": "9742019e99649160123f97099b727d88a42c13649ae03c99dbd7e6f0804480f9"
 },
 "app/ico/u_1f99b.webp": {
 "N": 3488,
 "S": "2f3d24c459c0cc9838ab401371dc3833dd5ab3762281674f5b76c4867575e3fe"
 },
+"app/ico/u_1f99c.webp": {
+"N": 5076,
+"S": "2b8350b3b7007ce6d4ded59048a1a570c3d7ebb50b75b44121097e2dfe0de55a"
+},
+"app/ico/u_1f99d.webp": {
+"N": 4502,
+"S": "830e8b5c70bdd04fdabdd24e94d4ca2f3b6b2ae1388db6231fb6f163124edfb1"
+},
+"app/ico/u_1f99e.webp": {
+"N": 9164,
+"S": "0ac94b7f3f556c46f6c55129ed1468f5cbe4ed3fa293a4397abe0b36878995f1"
+},
+"app/ico/u_1f99f.webp": {
+"N": 7068,
+"S": "a64a26ddc4718ab5495eb72e05b5fcb16d9b98c14201422b26af196ae2ce5c7d"
+},
+"app/ico/u_1f9a2.webp": {
+"N": 3780,
+"S": "48900da90e057c3ce231408cf53ec6d20bc7d240fe46db301824f37ccc770173"
+},
 "app/ico/u_1f9a5.webp": {
 "N": 6192,
 "S": "60a7481e89b38591e17b21a3ec27836a6e0d5e9dff698d86034366329f9668a4"
+},
+"app/ico/u_1f9a8.webp": {
+"N": 5010,
+"S": "9c367ddcd22a107bcad257ef587073e3939ad13e120aa495b1f4fb50c24c26f3"
 },
 "app/ico/u_1f9ad.webp": {
 "N": 3946,
@@ -5796,6 +6312,10 @@
 "app/ico/u_1f9b4.webp": {
 "N": 3178,
 "S": "6e24047e94e11e14076595feef68142fc28568ca2c77c2c6201e1ba4f7eba732"
+},
+"app/ico/u_1f9b5.webp": {
+"N": 3464,
+"S": "d7582f1ac402ce69daca95b43a73868e935a6dbd85c03bfb68c9c5d1af2981e3"
 },
 "app/ico/u_1f9b6.webp": {
 "N": 2860,
@@ -5813,6 +6333,10 @@
 "N": 6252,
 "S": "62e840792d1c019c9b4ce6b8cb98ae02660839455d487b2f22bf664e63e317cc"
 },
+"app/ico/u_1f9bd.webp": {
+"N": 6038,
+"S": "3df92e3707c5bf165873d86050d9fb1cbafd26e1986d87a444c3347f303ce881"
+},
 "app/ico/u_1f9c0.webp": {
 "N": 4016,
 "S": "e2b9cbac8001129ab7259b4a2b4e73ca3f28e2a06a56701c7213128900e0601c"
@@ -5820,6 +6344,10 @@
 "app/ico/u_1f9c2.webp": {
 "N": 2724,
 "S": "0e1d982c935fa42e99c5e99161dbc6a409f7ee6171240f0421168f1635947480"
+},
+"app/ico/u_1f9c3.webp": {
+"N": 3208,
+"S": "f5d8ad88354a6ff95346ebb791a01b4dfe2a571e873d8130b5e4c9455d394e75"
 },
 "app/ico/u_1f9c4.webp": {
 "N": 3356,
@@ -5844,6 +6372,14 @@
 "app/ico/u_1f9ce.webp": {
 "N": 3878,
 "S": "df9d0d1817932125abaac651d2890d8ce1e561210fe607e5f1468a312f06171e"
+},
+"app/ico/u_1f9d0.webp": {
+"N": 6506,
+"S": "ba984b23e9553a87e0ac433a9d49647e27b830fc6d8ad3b3178b44a6e5f2dec6"
+},
+"app/ico/u_1f9d1.webp": {
+"N": 5614,
+"S": "4293e3b38cb12608fa907dd6657c7284fe3ae66ac523e1d38f679771c4de134e"
 },
 "app/ico/u_1f9d1_200d_1f373.webp": {
 "N": 4958,
@@ -5893,6 +6429,10 @@
 "N": 5676,
 "S": "e7063760793279b0cbbafea45589a85d860280ed74d4e7710232a5e4843935ad"
 },
+"app/ico/u_1f9e9.webp": {
+"N": 6310,
+"S": "95adbe1780b30a7b7959e06447427814a1c56f950b4a446ae7b1b59b487a8034"
+},
 "app/ico/u_1f9ee.webp": {
 "N": 10314,
 "S": "fdbb57dce0b70e41443cdb49b3a0dab8191b95bcf6354b7c67b2abbb8ce62e2f"
@@ -5912,6 +6452,10 @@
 "app/ico/u_1f9f5.webp": {
 "N": 5908,
 "S": "9e526294c8f02e88f074c34ad47ac215bb0e3b23baa9c4dc47448c0c5d91c95d"
+},
+"app/ico/u_1f9f6.webp": {
+"N": 6828,
+"S": "1c96069728b4e8c9fc7b1c636aafdea57d40ad552de4f0fff3a393fb7024ca7e"
 },
 "app/ico/u_1f9f8.webp": {
 "N": 6192,
@@ -5957,9 +6501,29 @@
 "N": 5824,
 "S": "6e45ef56f06afbca2e08b75bd41ac552d24f9aecf6bedff27db6ee71c83707c0"
 },
+"app/ico/u_1fa7b.webp": {
+"N": 4420,
+"S": "448b006e3b3e03067089250ec676e767aec4417864fe251482a0cc904bec209f"
+},
 "app/ico/u_1fa7c.webp": {
 "N": 3610,
 "S": "32ee97d98be69e3a9ee5d873a680d9e38e2b26c517a5353ece642ba2be8bbb56"
+},
+"app/ico/u_1fa81.webp": {
+"N": 6518,
+"S": "542866ce97d775e2285c7b3e2e29b05f41220a61930736364d63c391faea61fe"
+},
+"app/ico/u_1fa84.webp": {
+"N": 5220,
+"S": "1517107f9fbf5e8994e9a2a8d8eac895960a8050861e20f591cdfc3a1b3e02da"
+},
+"app/ico/u_1fa86.webp": {
+"N": 4698,
+"S": "f3e30ea6a7bb619f6d79115102273a4205105ba970192db3e2555febca8e8e02"
+},
+"app/ico/u_1fa88.webp": {
+"N": 4164,
+"S": "515b6ab1c2433e87e947681145df2a67ec62ca0b664124c443360a194ee10747"
 },
 "app/ico/u_1fa91.webp": {
 "N": 4634,
@@ -5973,9 +6537,17 @@
 "N": 2798,
 "S": "b16af0f8365f3a3be511673d63dee6b21d4ad7f3c722bffff98789a2c3461020"
 },
+"app/ico/u_1fa9b.webp": {
+"N": 3094,
+"S": "1484114cb4b37a6126b610ec0c806e5ae11916e3c4d512b4ad0714b680a0c72d"
+},
 "app/ico/u_1fa9c.webp": {
 "N": 5032,
 "S": "bc40c1794d315ab8b650e2f86fcf862c0ddb12330bb5a6214a1a2d112704d3c6"
+},
+"app/ico/u_1fa9d.webp": {
+"N": 3806,
+"S": "bd052143f46a096292839da68032c726c2a4d9933c7af1e8e86978079c4ef929"
 },
 "app/ico/u_1fa9e.webp": {
 "N": 4366,
@@ -6013,6 +6585,14 @@
 "N": 6982,
 "S": "e78cabc8a9b53e0a201be56e3680cc0b7576fcb18dd524a95286967d6f7b1048"
 },
+"app/ico/u_1fab1.webp": {
+"N": 5056,
+"S": "4dde9e9739ddd361a3a778d9e4438e1fa520a378324343880eb1e7c3ea42e01b"
+},
+"app/ico/u_1fab3.webp": {
+"N": 8168,
+"S": "7604a22b8497229058667c02ba3f774224cabfc2f03bc7a102e06764c0cddcc2"
+},
 "app/ico/u_1fab6.webp": {
 "N": 3976,
 "S": "02dfd6836afe5284d8561a2b67110f0da0ebb32df4f794106c769d5b6fb5e1e4"
@@ -6020,6 +6600,22 @@
 "app/ico/u_1faba.webp": {
 "N": 6680,
 "S": "17f6227d2baf2cdbdd0928f3af463459856b5e00fa4308932b6096e44d5a01b4"
+},
+"app/ico/u_1fabc.webp": {
+"N": 6872,
+"S": "55e35199964f0ac1b7e151ca82e5e06a4f80bb500333b26601acb7cc1ac8ff9d"
+},
+"app/ico/u_1fabd.webp": {
+"N": 4394,
+"S": "3c9ed6008af2d9e6771f484db376a3694b3a57c7f350aa444a617b775c461c85"
+},
+"app/ico/u_1fabf.webp": {
+"N": 4152,
+"S": "bc1af229ce9097caa29aab1bb7636b92ea070471ab0b307f5b55aaed98515df1"
+},
+"app/ico/u_1fac0.webp": {
+"N": 5746,
+"S": "6075ed0442a3d90aff20f80ff377168caaaf8d5a58c889c1b9c007e5b25276d8"
 },
 "app/ico/u_1fac1.webp": {
 "N": 5000,
@@ -6029,9 +6625,29 @@
 "N": 5212,
 "S": "a6f6e97a48d914dcf530bd27be8ce7b00b4dc9825aa719f8d96958294456cd1d"
 },
+"app/ico/u_1fad2.webp": {
+"N": 4074,
+"S": "042b4e817914a3a5929e45ddbd9a8e8740f1fe76ddaa38c8c4d21100c8486dc3"
+},
+"app/ico/u_1fad3.webp": {
+"N": 4192,
+"S": "8854d200655414b3576585760ed84859682358efb72fda5ad51f45b8aaf43d84"
+},
+"app/ico/u_1fad6.webp": {
+"N": 4526,
+"S": "18639ff552ebf59dcd5308848d0efc919d5706df6efc6f5c821bfce6fc416e0a"
+},
+"app/ico/u_1fad7.webp": {
+"N": 5044,
+"S": "8e1b88f641417308e816b4ea581f4ba02a1fc35d3fedef66002baa2d83b5f091"
+},
 "app/ico/u_1fad8.webp": {
 "N": 5458,
 "S": "a1edae9e88605c26b57956f3d55d1e6c15cfe32b7352b9b6a74a4e82dc2caab6"
+},
+"app/ico/u_1fae0.webp": {
+"N": 6248,
+"S": "fdf522b903b9054f49da63c9aeacb7ad77871b27cf0a430d81108c1ea5de76c3"
 },
 "app/ico/u_1fae3.webp": {
 "N": 6792,
@@ -6040,6 +6656,10 @@
 "app/ico/u_2194_fe0f.webp": {
 "N": 2808,
 "S": "bac385c8f2c4c1a7f56a52cc52d1847124ecaf6a281ad7a3dd3eeba304374b68"
+},
+"app/ico/u_21a9_fe0f.webp": {
+"N": 2938,
+"S": "719d0207b678ba682a61de05235e84117393974c33f3da2ea69672ee6df84475"
 },
 "app/ico/u_231a.webp": {
 "N": 4604,
@@ -6052,6 +6672,18 @@
 "app/ico/u_23f0.webp": {
 "N": 6022,
 "S": "45293c3fafe07cdaa7f8a8823b9532c0bf6fbf7dafca340bc77dac982beb695c"
+},
+"app/ico/u_23f1_fe0f.webp": {
+"N": 5778,
+"S": "58e48dedcf2d86fa4d50d0f173bf5e74363d08d35b51c1686520557af0e7aa8f"
+},
+"app/ico/u_23f3.webp": {
+"N": 4204,
+"S": "6de4b369be276b618c86778c13fc14a49840f8595939d8a0bbd607043bdc3427"
+},
+"app/ico/u_25b6_fe0f.webp": {
+"N": 2548,
+"S": "6775cb05dbbcff6adb8f2df74681a22ad1af7095ec091d4757d5e8d3fac78b3a"
 },
 "app/ico/u_2600_fe0f.webp": {
 "N": 4584,
@@ -6081,6 +6713,14 @@
 "N": 8298,
 "S": "5e0e32e1a139fe0883c01eddbb233919d1cf96fadefcffc45067187f69fc6c69"
 },
+"app/ico/u_267e_fe0f.webp": {
+"N": 6072,
+"S": "05b3f10fbb7fc6fc795e5c24e61fa6870f4efc8a22650e32c4619f9135d59102"
+},
+"app/ico/u_2693.webp": {
+"N": 6116,
+"S": "51bb5f386f4d47e492e9b7e0253c51efa72b5814c89cff0bd03a19677da96df9"
+},
 "app/ico/u_2696_fe0f.webp": {
 "N": 7272,
 "S": "399a8b99b6c576e7fc8ea6c842fc7c2013ee01cca3d1b9846bb0ba998fb3e388"
@@ -6092,6 +6732,14 @@
 "app/ico/u_26a1.webp": {
 "N": 2472,
 "S": "8bab584c76558fb0d82ea1df4ae12483412002f2cbe3e1bddc1198ba89647b28"
+},
+"app/ico/u_26aa.webp": {
+"N": 2872,
+"S": "d0ad53384fa79db17d30255ae0f931ca87f905beef9f394272324af4b0b07e76"
+},
+"app/ico/u_26ab.webp": {
+"N": 3134,
+"S": "b1e34322f9d14dbb1ac41d642ca5d82325f992706af857647f869c51da2db564"
 },
 "app/ico/u_26bd.webp": {
 "N": 5846,
@@ -6137,6 +6785,10 @@
 "N": 4218,
 "S": "9afe61737c7e13f57af93800da953cb218453d8e7a24d9bb2314874fb726af11"
 },
+"app/ico/u_26f9_fe0f.webp": {
+"N": 8046,
+"S": "3b532a358eaf150329ff4d3a0062ee7f3b04256120d7ddb94151900254f6c1df"
+},
 "app/ico/u_26fd.webp": {
 "N": 2512,
 "S": "9b3ad78833256afc3a36a500058ca2766eb2b8cc3356c7909a1645905ab33245"
@@ -6152,6 +6804,10 @@
 "app/ico/u_2708_fe0f.webp": {
 "N": 5922,
 "S": "92fcef2a3117ec86245c4845b7678e4a509321f615bd8718b2a268f2bdf404bc"
+},
+"app/ico/u_270a.webp": {
+"N": 4320,
+"S": "b9967b5f2186d4e25b51b33ea10014cf559848ae6455a21a933e2aaef87dde9e"
 },
 "app/ico/u_270b.webp": {
 "N": 4192,
@@ -6177,9 +6833,17 @@
 "N": 5124,
 "S": "422f99ff07e35495402f3cb85423475940fab35c6f881a468609d32a51fb8366"
 },
+"app/ico/u_2753.webp": {
+"N": 4598,
+"S": "25bdbf201bd1ef2d605c9c747de5cd46f40a5d060095eba72d458241ae4c47a1"
+},
 "app/ico/u_2764_fe0f.webp": {
 "N": 4102,
 "S": "3f8e6daa210d663ed36d6a4998517031941b8b8580181014fab0460beddde487"
+},
+"app/ico/u_2764_fe0f_200d_1fa79.webp": {
+"N": 4452,
+"S": "cbf2c05992b0182e1e3e8b86d145367e97233999adc5c3cc98f5c40de6542b65"
 },
 "app/ico/u_2795.webp": {
 "N": 2740,
@@ -6204,6 +6868,10 @@
 "app/ico/u_2b50.webp": {
 "N": 3948,
 "S": "99d5d7f51c3fe48d1920939a20862412f1fa8eb8a754d04360601fc6fb806c34"
+},
+"app/ico/u_2b55.webp": {
+"N": 6980,
+"S": "20238f2ac46d3a1eebc1cdb0e825bdad9bf96f3e5a5be70a3b8c109437dc379a"
 },
 "app/ico/urna.webp": {
 "N": 2566,
@@ -6555,12 +7223,12 @@
 },
 "app/version.txt": {
 "N": 5,
-"S": "40c9eabbd9780986bdc82c3b454f21b5de44bd230be6294c8dc5f80d11f4ddc1"
+"S": "07b7164b80b10ee59f56ad6465e3b6c2cf127bfec26fc2b71638020b19d7f5c8"
 },
 "ffmpeg.exe": {
 "N": 64458752,
 "S": "c8abc49e7be62dde8e12972af373959e0076a7b8dc8040eb45978e0608f8781e"
 }
 },
-"Version": "2.3.1"
+"Version": "2.4.0"
 }
