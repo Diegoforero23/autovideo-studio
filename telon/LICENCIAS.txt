@@ -3,6 +3,8 @@ Telón Studio usa estos componentes libres:
 - Actores y movimientos 3D: Microsoft Rocketbox Avatar Library. Copyright (c) 2020 Microsoft. Licencia MIT.
   https://github.com/microsoft/Microsoft-Rocketbox
 - Motor 3D: three.js. Licencia MIT. https://threejs.org
+- Personajes y método del estilo «Caricatura en mundo 3D»: claude-animated-shorts. Copyright (c) 2026 Mr omi y
+  Copyright (c) 2026 Crea con LuisPa. Licencia MIT. https://github.com/luispablovillasenor-afk/shorts-animados-claude
 - mp4-muxer. Licencia MIT. https://github.com/Vanilagy/mp4-muxer
 - Luces de ambiente (HDRI): Poly Haven por medio de @pmndrs/assets. CC0.
 - Dibujos 3D de los documentales: Fluent Emoji. Copyright (c) Microsoft Corporation. Licencia MIT.
@@ -13,7 +15,7 @@ Telón Studio usa estos componentes libres:
 - Nombres de países: world-countries, https://github.com/mledoze/countries. Open Database License (ODbL) 1.0.
 - Las fotos que el programa trae de Wikimedia Commons conservan la licencia de su autor: el crédito queda en la
   descripción de cada video y hay que dejarlo ahí al publicar.
-- Letras: Anton, Bangers, Montserrat, Permanent Marker, Special Elite, Playfair Display, VT323. SIL OFL / Apache 2.0 (Fontsource).
+- Letras: Anton, Bangers, Montserrat, Permanent Marker, Special Elite, Playfair Display, VT323, Bebas Neue, Caveat, Abril Fatface, Cinzel, Archivo Black, Oswald, Patrick Hand. SIL OFL / Apache 2.0 (Fontsource).
 - FFmpeg (ffmpeg.exe), programa aparte bajo licencia GPL v3. Código fuente: https://ffmpeg.org/download.html
 
 MIT License: Permission is hereby granted, free of charge, to any person obtaining a copy of this software and
