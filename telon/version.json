@@ -1,13 +1,13 @@
 {
-"Commit": "12d9782403892998ba67132e50a11253ee2fe9e7",
+"Commit": "0f9105cc87701311be9b3b0cd4f71802c2f1e101",
 "Files": {
 "LICENCIAS.txt": {
-"N": 2665,
-"S": "1e707db281a3458e8ab5689ad87a121d296e2cc77f7136cd68a3096a774bed47"
+"N": 2746,
+"S": "a9fb958eae987cc006c77de869a1d17e48be77a48946f4672c0e5556e00e08cc"
 },
 "TelonStudio.exe": {
-"N": 11821568,
-"S": "bcc7a9d34e7c0abfb3c050d184e7628fd76cee37d3e7655123a55e49332f2535"
+"N": 11871232,
+"S": "6f317b7e36212b2dcf0d7b6d80ff15f29d72cc1782d210c4a3d07ce124857dfd"
 },
 "app/act/Business_Female_01/a.bin": {
 "N": 313520,
@@ -2710,8 +2710,8 @@
 "S": "0edeb33f70949430146a31a0410bae701fcf00e69480aaa7e99ab4ac17ae382b"
 },
 "app/app.js": {
-"N": 1734249,
-"S": "e9606c99dff8087e70e4409c7f48566e80364f20e3af39a849c71884f7697448"
+"N": 1775185,
+"S": "ce0dde5280d1975d5f77cb8180b2023b1354e7512628721f50740a4354da6301"
 },
 "app/env/apartment.exr": {
 "N": 100399,
@@ -3782,8 +3782,8 @@
 "S": "e77530405347aee1dc25aaccb77aab462352beb7dcc944c8a07ae3aaf76db477"
 },
 "app/fonts.css": {
-"N": 6721,
-"S": "4aee7c8ee559637c07ce47f489e09806e721189f679fc37a1041c6e8efdd0319"
+"N": 7037,
+"S": "2393f944258b1643fade62148029e806bfa9dcd6b1ed37f083161d7cc76c2bfb"
 },
 "app/fonts/abril-fatface-latin-400-normal.woff2": {
 "N": 12732,
@@ -3812,6 +3812,10 @@
 "app/fonts/bebas-neue-latin-400-normal.woff2": {
 "N": 12948,
 "S": "fe3f7f59ac6ce8db15ef101f4878837787b57396060f7f2a98300e92c7f2454a"
+},
+"app/fonts/bricolage-grotesque-latin-wght-normal.woff2": {
+"N": 45772,
+"S": "d76a8e27a4f094d9323282fab39d9a7bd73f9e25cca8ea96e7aa06a142318c73"
 },
 "app/fonts/caveat-latin-700-normal.woff2": {
 "N": 50268,
@@ -3856,6 +3860,10 @@
 "app/fonts/montserrat-latin-ext-800-normal.woff2": {
 "N": 30848,
 "S": "afd58b23c7876e50cdf1496f567060ce3cff4dd5f71dce6c893093e49f2fc824"
+},
+"app/fonts/onest-latin-wght-normal.woff2": {
+"N": 36896,
+"S": "68263d3805f0a5b63187355d6294831fcbbc07d9df0b4c0f55400ea7718654ea"
 },
 "app/fonts/oswald-latin-700-normal.woff2": {
 "N": 13080,
@@ -4330,8 +4338,8 @@
 "S": "3813b2b22d5f6c05a385a9f4fc5df7189c8ca0b93f86ac933f98cf091dcf8230"
 },
 "app/index.html": {
-"N": 751,
-"S": "f6052ed11c167f396175c1bceac94b66a4201769f70a0dff6aa2f8848388dd7b"
+"N": 849,
+"S": "a6a23510cda7c32ac897cd5cf754ca941f1a583a99d75b3a8f14fe9f8c54c4d4"
 },
 "app/libre.js": {
 "N": 131599,
@@ -4654,21 +4662,21 @@
 "S": "561dfd313b78b62bfdc01ddf3d3ad715922fdc631c5c1c15c93a6cff9453effa"
 },
 "app/ui/icono.png": {
-"N": 18436,
-"S": "4d5c24d0f050587ecf3a284c65f6311539e8928ab40f72fc5675f859c325e988"
+"N": 3837,
+"S": "e8a2589de9e5087c1dca91d24ffaad0370638434bc61d46a29f7b802fdf0e95b"
 },
 "app/ui/ui.css": {
-"N": 15318,
-"S": "09a46ba80d39c3cc5492b0f3514990c5e15d7dbee703027f43fc89780d1103dd"
+"N": 17768,
+"S": "6f36fa71e56cecd7f3c1b005f775c42a4bf309888aca2765faa10a995b917e9e"
 },
 "app/version.txt": {
 "N": 5,
-"S": "b4272a188df587d46e92063c001ce9cb8726f46bdbe4070473c57d79a849e9b8"
+"S": "f22abd6773ab232869321ad4b1e47ac0c908febf4f3a2bd10c8066140f741261"
 },
 "ffmpeg.exe": {
 "N": 64458752,
 "S": "c8abc49e7be62dde8e12972af373959e0076a7b8dc8040eb45978e0608f8781e"
 }
 },
-"Version": "1.9.9"
+"Version": "2.0.0"
 }
