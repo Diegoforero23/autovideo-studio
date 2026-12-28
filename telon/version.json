@@ -1,13 +1,13 @@
 {
-"Commit": "21230f75b9f8fe04ab961e5de6f8c14191539a00",
+"Commit": "696b92bc58039369a8d045735889c3b2375e49fd",
 "Files": {
 "LICENCIAS.txt": {
 "N": 2746,
 "S": "a9fb958eae987cc006c77de869a1d17e48be77a48946f4672c0e5556e00e08cc"
 },
 "TelonStudio.exe": {
-"N": 11872768,
-"S": "b0c1e78e71c72a05a61a7e9ba732d41df7418362ccabdd96acbab4be2ee684f9"
+"N": 11873280,
+"S": "9ec2ca6a4ee8baebe45f8a61cd622185ca1f24c001ef77ad1ac7b76ba09078c4"
 },
 "app/act/Business_Female_01/a.bin": {
 "N": 313520,
@@ -2710,8 +2710,8 @@
 "S": "0edeb33f70949430146a31a0410bae701fcf00e69480aaa7e99ab4ac17ae382b"
 },
 "app/app.js": {
-"N": 1876394,
-"S": "4c2717d645f6cbe52f0f1c686fad2d122b3278f38f6dcd2d28624cd2823afca5"
+"N": 1879211,
+"S": "0d038bdf53c1890dde176e08dc02a61e56860754c1c5954f63f367bd6a8a6516"
 },
 "app/env/apartment.exr": {
 "N": 100399,
@@ -7223,12 +7223,12 @@
 },
 "app/version.txt": {
 "N": 5,
-"S": "07b7164b80b10ee59f56ad6465e3b6c2cf127bfec26fc2b71638020b19d7f5c8"
+"S": "f0ea2fc99f3b79d332baa91b88d4e4e469cb6b9f2c96669b3b4ec8f0d6f5b863"
 },
 "ffmpeg.exe": {
 "N": 64458752,
 "S": "c8abc49e7be62dde8e12972af373959e0076a7b8dc8040eb45978e0608f8781e"
 }
 },
-"Version": "2.4.0"
+"Version": "2.5.0"
 }
