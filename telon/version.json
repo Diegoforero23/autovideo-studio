@@ -1,13 +1,13 @@
 {
-"Commit": "48c1c69d45d7662fdb53b4abca9235201d9242f4",
+"Commit": "481d2aa05700a69662e7a5a695af3b94747d7217",
 "Files": {
 "LICENCIAS.txt": {
 "N": 2353,
 "S": "1f3c12333ab5928b757c4381ad40be5210a59eebb18e76f75a59c7dfc549e1e1"
 },
 "TelonStudio.exe": {
-"N": 11760128,
-"S": "8bdd274e9a4213cfd0f08ba85e89ef016adf8aa2c5ec3b8776a532ab12ad6123"
+"N": 11772416,
+"S": "fc2b6e88445d53c1649ed5853161e5db5f931021f3789264baeb8104b9712fa9"
 },
 "app/act/Business_Female_01/a.bin": {
 "N": 313520,
@@ -2710,8 +2710,8 @@
 "S": "0edeb33f70949430146a31a0410bae701fcf00e69480aaa7e99ab4ac17ae382b"
 },
 "app/app.js": {
-"N": 1474103,
-"S": "ead6be941464ba6c34aa0d4e5da609e8e0487435091509b2f62e43a81c987f9f"
+"N": 1514666,
+"S": "d9562e8bab3fcae868de508806b5dfdecdc7342649c7ffc611e30ea36f5a3eba"
 },
 "app/env/apartment.exr": {
 "N": 100399,
@@ -3782,8 +3782,12 @@
 "S": "e77530405347aee1dc25aaccb77aab462352beb7dcc944c8a07ae3aaf76db477"
 },
 "app/fonts.css": {
-"N": 5616,
-"S": "8b3b99ab2219b105267251f450dc46432074452fbc356cf9fa5bd3e3dd601433"
+"N": 6721,
+"S": "4aee7c8ee559637c07ce47f489e09806e721189f679fc37a1041c6e8efdd0319"
+},
+"app/fonts/abril-fatface-latin-400-normal.woff2": {
+"N": 12732,
+"S": "f689b22f0b97c80b3d77d7e1eaa141066903af2d87d30b944e8a96aa34de28e4"
 },
 "app/fonts/anton-latin-400-normal.woff2": {
 "N": 19640,
@@ -3793,6 +3797,10 @@
 "N": 28988,
 "S": "93176200b3016201178062107c4d3c56f1098ab129fbde9e533a742bd3fdb42a"
 },
+"app/fonts/archivo-black-latin-400-normal.woff2": {
+"N": 18120,
+"S": "01b6aba2cf7d634ae81c203d7fb94f44743d2c0bedcf8749a84d0f7b796f7537"
+},
 "app/fonts/bangers-latin-400-normal.woff2": {
 "N": 24052,
 "S": "ecf0ca2ea740926193030cf0026bcb84cf63885d020002653509d3b9d739de00"
@@ -3800,6 +3808,18 @@
 "app/fonts/bangers-latin-ext-400-normal.woff2": {
 "N": 15948,
 "S": "4b4b777e7bb7c1bee7a71e4b00ec6631201a1c638bb0e2802c8b2fdd51f6136a"
+},
+"app/fonts/bebas-neue-latin-400-normal.woff2": {
+"N": 12948,
+"S": "fe3f7f59ac6ce8db15ef101f4878837787b57396060f7f2a98300e92c7f2454a"
+},
+"app/fonts/caveat-latin-700-normal.woff2": {
+"N": 50268,
+"S": "08894f4b9504bd4bc81a723ca7c4dff87afc4112629d236612c652cd00c847bf"
+},
+"app/fonts/cinzel-latin-700-normal.woff2": {
+"N": 15220,
+"S": "62c1866b9a65f00698d0bce828612eab8fd7fb3de6be8d3ff431889873d231c1"
 },
 "app/fonts/montserrat-latin-400-normal.woff2": {
 "N": 19684,
@@ -3836,6 +3856,14 @@
 "app/fonts/montserrat-latin-ext-800-normal.woff2": {
 "N": 30848,
 "S": "afd58b23c7876e50cdf1496f567060ce3cff4dd5f71dce6c893093e49f2fc824"
+},
+"app/fonts/oswald-latin-700-normal.woff2": {
+"N": 13080,
+"S": "dc0bbf6674a33993298ae809547f2504eaa8a318070d35cfdd8e10ebc6bcb8af"
+},
+"app/fonts/patrick-hand-latin-400-normal.woff2": {
+"N": 26660,
+"S": "8723fc99da059fa2aef8232e579d16eb57407ac66f4ec29ecbffe2c3aeed3d49"
 },
 "app/fonts/permanent-marker-latin-400-normal.woff2": {
 "N": 27196,
@@ -4457,6 +4485,46 @@
 "N": 5084,
 "S": "0d0234b15486a06302564930cd00279a0f1c94419b8074c992dfbddc14e90743"
 },
+"app/ui/est/amb_arena.webp": {
+"N": 20098,
+"S": "b844ab821803954d9a90de6ffd111119b07b25bc430053a2e5b2f6b63810eda5"
+},
+"app/ui/est/amb_color.webp": {
+"N": 21300,
+"S": "ca278438e9366670eee1a1431f4ebbb5c3a97aa68ea031ae35968c4938e2eb6d"
+},
+"app/ui/est/amb_corcho.webp": {
+"N": 31878,
+"S": "f627d1c498d153eb8eb5ca823cb212dee4ca134e18b500cbc2b33e5b46d11867"
+},
+"app/ui/est/amb_galeria.webp": {
+"N": 19436,
+"S": "1647b20ef3badaed7f2f024cefd8f78743a3561ccb971cddb9e8438762131a95"
+},
+"app/ui/est/amb_mesa.webp": {
+"N": 25082,
+"S": "7f9c04221131326be53334bcb05c33a15db9ee8084bb838cac9b2eec6988d87a"
+},
+"app/ui/est/amb_pantalla.webp": {
+"N": 15246,
+"S": "4cea4dbc1554929fa83fb23d20a301b7e5c54bd364eb4893ed68e899e4683caf"
+},
+"app/ui/est/amb_periodico.webp": {
+"N": 35804,
+"S": "b255a7df127558f2ac627fbd7f12cdff57185bd1c4c9023347c0d1a1e7187426"
+},
+"app/ui/est/amb_plano.webp": {
+"N": 14590,
+"S": "e3414ff7d2b1778802782da06a2a91ae20bbb798762ff55cf928265239fc1c1a"
+},
+"app/ui/est/amb_tiza.webp": {
+"N": 18694,
+"S": "3cec6bff0fc2368d201706095259413b2e8a64c7124927057b52040d30819bd4"
+},
+"app/ui/est/amb_viaje.webp": {
+"N": 33028,
+"S": "4bcc807d4cb77cd7cd09ec20355b53ba6947d4401c0fcad010d758de987ac759"
+},
 "app/ui/est/anime.webp": {
 "N": 56446,
 "S": "28fb039398d37c1a74e5eb4df93b9b5a695399d0e8db9ae4e5137026500557c7"
@@ -4474,8 +4542,8 @@
 "S": "3b7486e67bcfb5be240de27a2edeaa29bb289a02ada8cd9658f67f650fdda435"
 },
 "app/ui/est/caso.webp": {
-"N": 32382,
-"S": "88c76af1466a67e32b9aa45c1e6057f06ffd4c77bc3ab3d047f2d055015de1c2"
+"N": 14590,
+"S": "e3414ff7d2b1778802782da06a2a91ae20bbb798762ff55cf928265239fc1c1a"
 },
 "app/ui/est/comic.webp": {
 "N": 66070,
@@ -4619,12 +4687,12 @@
 },
 "app/version.txt": {
 "N": 5,
-"S": "ac8563e035bf1f9fd867ca68a952d0e7573e8f0d9934742a318ba105bc2b1731"
+"S": "2c1940937d13777dc0f2c5a890921ff13e98b91a9e9d443a42651d8d0d8b448d"
 },
 "ffmpeg.exe": {
 "N": 64458752,
 "S": "c8abc49e7be62dde8e12972af373959e0076a7b8dc8040eb45978e0608f8781e"
 }
 },
-"Version": "1.6.5"
+"Version": "1.7.0"
 }
