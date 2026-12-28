@@ -1,5 +1,5 @@
 {
-"Commit": "d215a91c2b0fa213413f50243d11c69adf089415",
+"Commit": "1c1fb652db3a8a02fc2520ad1da3557710265225",
 "Files": {
 "LICENCIAS.txt": {
 "N": 2746,
@@ -7,7 +7,7 @@
 },
 "TelonStudio.exe": {
 "N": 11872768,
-"S": "04fac0b1642bfa44a16d365ac81d61a967b4fe5bb67f0e7327d72f6b9cbb0d0d"
+"S": "2194532882f6abf9bce7608f77a9b73eb35274424491af42acbab4ff94efbe0f"
 },
 "app/act/Business_Female_01/a.bin": {
 "N": 313520,
@@ -2710,8 +2710,8 @@
 "S": "0edeb33f70949430146a31a0410bae701fcf00e69480aaa7e99ab4ac17ae382b"
 },
 "app/app.js": {
-"N": 1826216,
-"S": "bd64c584d9069667056b5e1add27ce1924c8d5e1adc21744c172052a20d4fdad"
+"N": 1846571,
+"S": "eec9e40179b51814d6c36b720357603d3d7fedf5752356864d138ca58f4a90a0"
 },
 "app/env/apartment.exr": {
 "N": 100399,
@@ -4321,6 +4321,1890 @@
 "N": 4570,
 "S": "21b020b93966c3ca0b1f38f64069812840c6bb96927c100145a760eec5f350ad"
 },
+"app/ico/u_0031_fe0f_20e3.webp": {
+"N": 2244,
+"S": "d6c480ca32c7c098233a6cc1437f76698aad96300c04f26deb87fb6c5538d6b6"
+},
+"app/ico/u_1f17f_fe0f.webp": {
+"N": 2610,
+"S": "ab42a8e4e9a0bf8e4ab46ba54d2c11109e7f5e34593e8c3dc84750c5fa959850"
+},
+"app/ico/u_1f195.webp": {
+"N": 3466,
+"S": "6867b6640a55afe14c9eeffe58f80e91cd60ca9c294600b62cba552b16a5e06c"
+},
+"app/ico/u_1f198.webp": {
+"N": 4224,
+"S": "39d8cba3d562d0787a8d8d9e1c4d6176a312d232837e3f5e45b0f3adb4722f98"
+},
+"app/ico/u_1f300.webp": {
+"N": 8728,
+"S": "2dc9d033ea8a5618f3ca0497685ec9bb4b30321a5c2b32545056a47e82e5251a"
+},
+"app/ico/u_1f305.webp": {
+"N": 3564,
+"S": "4e59d067f66e8c9c5598d3be06bc864f12644c6cda54aefa13f066a2c5555603"
+},
+"app/ico/u_1f307.webp": {
+"N": 3758,
+"S": "0d26de942a64a9593d98b883c1581955bb038aec1bb3e521c65b14e14ca819af"
+},
+"app/ico/u_1f308.webp": {
+"N": 5194,
+"S": "79f77d32a30babe102691ec19b66592a7b01987bbbe295e9ea6e9009cc9f4cad"
+},
+"app/ico/u_1f309.webp": {
+"N": 4368,
+"S": "a9856dfb4f87c3cf8a7e0def65295bb1cb754e0b4ba6120b14da61ae9773d4aa"
+},
+"app/ico/u_1f30a.webp": {
+"N": 4778,
+"S": "90770adb9b7a86d0c5d79eca3b2d44dedc7bc99213c3d3bdb7e3de3fbac9e1c3"
+},
+"app/ico/u_1f30b.webp": {
+"N": 3700,
+"S": "10441c18b42ef180cebb5f36c9d527b1c29930f7b1635049aa365d5c4b431b81"
+},
+"app/ico/u_1f30c.webp": {
+"N": 4184,
+"S": "3982732b880ed449963a992e39567de0f9b485c1ab252ca9beae1b6347436793"
+},
+"app/ico/u_1f30e.webp": {
+"N": 4632,
+"S": "ae86b74dbb481e9dab7a35fdd2516715e25eac86a2e7445cccf7400235ec2a37"
+},
+"app/ico/u_1f311.webp": {
+"N": 5206,
+"S": "8085e9a63a08ae7c2f04409b14b0bf0a2efa98194b9a8feacfd5785f628a9fb5"
+},
+"app/ico/u_1f319.webp": {
+"N": 3700,
+"S": "24420d675d9e0c5ea6609a05e8e3b4b88c7ecf39ea14e6518af607adcd347470"
+},
+"app/ico/u_1f327_fe0f.webp": {
+"N": 5198,
+"S": "a0b4fd8ab30c2e7beb8e5242254e66da8cbd9b03d0ce08a0c4e049fd2626287d"
+},
+"app/ico/u_1f328_fe0f.webp": {
+"N": 4084,
+"S": "b225d911e5978137d3c6c48f5a0301698d65d5f0bfb4c126360e77f8d42b3c58"
+},
+"app/ico/u_1f329_fe0f.webp": {
+"N": 3914,
+"S": "b456b4f11cf227264cb8fb3e906a04eab2a2457f12de03bdb9c018860aaa7ef7"
+},
+"app/ico/u_1f32b_fe0f.webp": {
+"N": 1708,
+"S": "760438eea5d4d4bfa65f95d0dbf6de76538e0a64559847d4249a672773f726bd"
+},
+"app/ico/u_1f32c_fe0f.webp": {
+"N": 4412,
+"S": "256e0960632adf9797f5d727b28576ce6d65ca6405b3b387ddaefabdd59737fa"
+},
+"app/ico/u_1f331.webp": {
+"N": 3494,
+"S": "1e3d2dec725aa764fbe872dc88ea44b38ed405ddbdaf6c41907724db1d5bb091"
+},
+"app/ico/u_1f332.webp": {
+"N": 2964,
+"S": "c40c4d8fc04c8e5aecf2303991b28d70ac41c04e06121a61857b3e572532eacd"
+},
+"app/ico/u_1f333.webp": {
+"N": 3068,
+"S": "b9ef35aaf9a7853042ec2bb0a7c830b498b56a5f5473fed64900dcbdd29f9035"
+},
+"app/ico/u_1f334.webp": {
+"N": 3618,
+"S": "18a11e68e4114cd3973095f8ec17218e6135bc3ee08cfe350fe928c2a757e50d"
+},
+"app/ico/u_1f335.webp": {
+"N": 5116,
+"S": "07dee4a20df6b26311ec7b7df090a1b60f8da6dea785c5021d9bca72a4997b3a"
+},
+"app/ico/u_1f336_fe0f.webp": {
+"N": 4118,
+"S": "5fa90d143dae3510bd6e58a15d67e857e627fd0074a4b6fdde8c574c49b45a5f"
+},
+"app/ico/u_1f338.webp": {
+"N": 5328,
+"S": "fa51331ef996270b7ea69eacae0450ec6494ad869b4fd26139eb5bd1ff473eac"
+},
+"app/ico/u_1f33a.webp": {
+"N": 5636,
+"S": "a2f57ff00c5efb28ca803107ec0e30a95a03dae67ee842147826df5c5819b6c5"
+},
+"app/ico/u_1f33d.webp": {
+"N": 5344,
+"S": "ed45bff315b4e826aece4480f02835d2ea782aeeff453e4a06205f7a06f27af0"
+},
+"app/ico/u_1f33e.webp": {
+"N": 4732,
+"S": "c8993131c53d5a1109129f2ea8cf1cad64bf17dc5921d47640a23119d6ddb95b"
+},
+"app/ico/u_1f33f.webp": {
+"N": 6248,
+"S": "5621ff70126da135bf67c9fe00e8e29bb64ea7b89830ddc8094c28c6ddc45e85"
+},
+"app/ico/u_1f342.webp": {
+"N": 5676,
+"S": "7de1a3b12aec5d3c1075eebe1d3b7ae1630d8d1e17bdb93b358e8a6b5d5a4b70"
+},
+"app/ico/u_1f343.webp": {
+"N": 6398,
+"S": "052710f5ac213f3e281de513eed6cea8d37a503d71b67908ff964dd869ea5922"
+},
+"app/ico/u_1f344.webp": {
+"N": 3850,
+"S": "f4cc65be55ff0c5459e58a01e73f9e43c184fd6482b11736e70d74ee178d8b0a"
+},
+"app/ico/u_1f345.webp": {
+"N": 5064,
+"S": "aac1bdf79306b8d3a25d2773af9fe08093121c35cff4dd89b2a613c918f10480"
+},
+"app/ico/u_1f347.webp": {
+"N": 5174,
+"S": "14aac5ce18a69fa7009a28f822a66176e5d899cc7bf90e18006e324bf4f4ec75"
+},
+"app/ico/u_1f349.webp": {
+"N": 5396,
+"S": "e4a432b3e235d60038190b649d5c627c238c77ac39927dcced6a001915636051"
+},
+"app/ico/u_1f34a.webp": {
+"N": 4102,
+"S": "410a15ec5b548ba2ed514b807b0bf51f818336aa7eb9d009919c4bcc2e7d027a"
+},
+"app/ico/u_1f34b.webp": {
+"N": 4230,
+"S": "9713b1472f51906fd958b49213c9299e9a093b815cc4d5ac4247bcbd29aae2a4"
+},
+"app/ico/u_1f34c.webp": {
+"N": 5230,
+"S": "6ec2e63f4ea6debbe2c4afb79921dc1d5f834a60b3b76b4c178356b9268f8cf8"
+},
+"app/ico/u_1f34d.webp": {
+"N": 4564,
+"S": "83b703b4882e0145af40b8bd00b1aabdf0c9744ab7a8d0396d8cd94c45999a8f"
+},
+"app/ico/u_1f34e.webp": {
+"N": 4340,
+"S": "88148f6ddd4fde65459b6f08c4ab82948a2bc355455f2f323e9fea167ce8c52a"
+},
+"app/ico/u_1f351.webp": {
+"N": 4556,
+"S": "8b2bf30fb91df0d9633915377a455d5125e26c3927e64acafd15a3099dd522ea"
+},
+"app/ico/u_1f353.webp": {
+"N": 4078,
+"S": "08094ee1b336fe76cd28f68f8001f92b3add6748a0e4548d3698a41f059d7d0d"
+},
+"app/ico/u_1f354.webp": {
+"N": 4182,
+"S": "a0fb435eb35afd71e8d77005971e33427e0e87c0e9d0638b29553e1f1ea31dbd"
+},
+"app/ico/u_1f355.webp": {
+"N": 4260,
+"S": "f6713f402afdefc2ebf22667447cd03089266cb518dc97b94e0ebdb9b2ff2425"
+},
+"app/ico/u_1f356.webp": {
+"N": 4266,
+"S": "1ee340fe3eae03a3f0e8aa977ff3e68abd3ba021e1011dfef82dc3afe45454e1"
+},
+"app/ico/u_1f357.webp": {
+"N": 3708,
+"S": "0d825d75da5825b2389eca152ede3dfdd4c901a34cb2903191f8bb643548950f"
+},
+"app/ico/u_1f35a.webp": {
+"N": 4972,
+"S": "ceddea475b91b1f60244fcc64e676cb2e4577f6b634d73afb35bb3ecc1ddf696"
+},
+"app/ico/u_1f35b.webp": {
+"N": 4592,
+"S": "6ea3a74d913336dfb8d40f7eff2b0d1911548881bc30ceaebef0621c55b96e8e"
+},
+"app/ico/u_1f35c.webp": {
+"N": 4882,
+"S": "d0c39f3c68cb35cd33645ca5ea3a570ccec6f36558254ff529470b2bf0402586"
+},
+"app/ico/u_1f35d.webp": {
+"N": 5336,
+"S": "b4ffd90930a5555f5e6a2e7ed47a3c4e81b7165a35458dc426ae3f66c314329b"
+},
+"app/ico/u_1f35e.webp": {
+"N": 3826,
+"S": "6359cb1c5b6265fa2f044de5537eb14fdd7772c6a5fdd4f66cae2a573939fb5d"
+},
+"app/ico/u_1f366.webp": {
+"N": 3534,
+"S": "ea0218b0fcc3ca63fb7fe3b611b80a2e01cb4d4a18b30674e566c62df2d9b518"
+},
+"app/ico/u_1f36a.webp": {
+"N": 5016,
+"S": "cf32338fc43e9140d7c117b74e03fa6400676a9fcf6d4128d80f8d6663cdcd4a"
+},
+"app/ico/u_1f36b.webp": {
+"N": 4000,
+"S": "62e0d8fec2ab7c48abbfff880920feaf1f49fc9796fa88c7746ef1f3a886e401"
+},
+"app/ico/u_1f36c.webp": {
+"N": 6144,
+"S": "bd09c871680c3eeb562dadaa571d43e2b5b47d118be263b20245747227fbbc31"
+},
+"app/ico/u_1f36d.webp": {
+"N": 4966,
+"S": "be9d87558c2461a3d2ebd38cd5eecfc018413b8613d7d20b4e861462cb8cad33"
+},
+"app/ico/u_1f36f.webp": {
+"N": 4086,
+"S": "5fd6bddff7143aa5150780aad90712504908395658f1f1248f59cac7abf5bfa6"
+},
+"app/ico/u_1f370.webp": {
+"N": 5376,
+"S": "d7fdbb1cec941bb057235d276375e45ca78846c1c3a1447a0617e8725c18fee8"
+},
+"app/ico/u_1f371.webp": {
+"N": 4446,
+"S": "12a88b8b59f00cb6d32c641344d9e10485ac44f5282eb93c505605bc987f47a2"
+},
+"app/ico/u_1f372.webp": {
+"N": 5724,
+"S": "f1dd70cf8e2fe4e791c032f4b594170d1f366cbb0d5ef5a641a8c9ab4fd439bb"
+},
+"app/ico/u_1f373.webp": {
+"N": 4370,
+"S": "5d2763f6ed7afccc3b50f072d6150494323018f64969314aa98a406eb309cd84"
+},
+"app/ico/u_1f374.webp": {
+"N": 2448,
+"S": "f1b03ed182edc4c4f01f9b2484e58270a5d02f39cf16ba4e646791e1cfb98eec"
+},
+"app/ico/u_1f375.webp": {
+"N": 3976,
+"S": "44d8ffef1d5a031b2161f5b6f8f5db0693720a75735001bd582ad7438a99b184"
+},
+"app/ico/u_1f377.webp": {
+"N": 3178,
+"S": "4693f4b366c511aaf6fe2f50ab209be2251912e607ab498763b6c63094840eff"
+},
+"app/ico/u_1f37a.webp": {
+"N": 3244,
+"S": "e8578e2459782f5f019d03dcae29403e1fa17f174fdcb1e26f68053702ba21e8"
+},
+"app/ico/u_1f37b.webp": {
+"N": 6120,
+"S": "448ecd321432b4d5c389a5621070b9814f5ce19a7edf99b56435ce21d8599658"
+},
+"app/ico/u_1f37d_fe0f.webp": {
+"N": 3676,
+"S": "01973882685b5b646abb3410569464e59f4270f5ff0e8245c2f2c34024a31ce6"
+},
+"app/ico/u_1f381.webp": {
+"N": 3402,
+"S": "0e70523a35e99b14b5b1cdf2ae8c10ea0784021c7efa666bd0d833cb75ff43ea"
+},
+"app/ico/u_1f382.webp": {
+"N": 5794,
+"S": "7e9225c7362bd78468135d1af77ae3a667ae459cef0a36fb77d62ccaf98d30f2"
+},
+"app/ico/u_1f388.webp": {
+"N": 4302,
+"S": "dfdfda793cc953ec3845b1ba647870e72c9a9320093cfff2915fd8dc2bece978"
+},
+"app/ico/u_1f389.webp": {
+"N": 9184,
+"S": "714503d4daae7f32de7ae1ba3007aef8f64127f8c8d3f576b8406bcdb18f5853"
+},
+"app/ico/u_1f392.webp": {
+"N": 4634,
+"S": "b7b748a498bcd5e82e169fd467bf05c3f932fb325c4a018d9e0f66a25bb91de2"
+},
+"app/ico/u_1f393.webp": {
+"N": 3800,
+"S": "02d8d93c63dbaf12a602a03da12f6bfc0898d5027d05e04623b532df23acdf94"
+},
+"app/ico/u_1f399_fe0f.webp": {
+"N": 3830,
+"S": "e70ed84830b43f02e1e5ff0a39fb2c199c60b29f9b132de46f8676ed38867d1c"
+},
+"app/ico/u_1f3a4.webp": {
+"N": 3734,
+"S": "868c8e22a3153c8f49f49f5e4422d370feda980102b8b8a54e38dcb73fc55d14"
+},
+"app/ico/u_1f3a7.webp": {
+"N": 5910,
+"S": "3833f337b70cfabc0b07df0b024f32fa1f960133c28c6c5265d37ee659593e53"
+},
+"app/ico/u_1f3ab.webp": {
+"N": 2854,
+"S": "db6e575734093edef82c6ebac8fcae65f9cfb78f0bf8ca7fd41bf7c803d03e99"
+},
+"app/ico/u_1f3ad.webp": {
+"N": 7696,
+"S": "4ec6262168ddf20e92c673e11d48b64a32a2f0ff8d0431d651e80dae60c745f5"
+},
+"app/ico/u_1f3b0.webp": {
+"N": 4356,
+"S": "cf4cb8c1b246241df8edc9fb5c606d86985ee350e4074bc84f57ba2db84a2016"
+},
+"app/ico/u_1f3b5.webp": {
+"N": 4092,
+"S": "00da31fc65029706d6f9da2f29244f086db2fc9f482896e092b49d459111c5c6"
+},
+"app/ico/u_1f3b8.webp": {
+"N": 5366,
+"S": "c49d947b8af7c8e07ad3eb11b998aa752ea01c1e3a300b6da625f99351e3e832"
+},
+"app/ico/u_1f3c1.webp": {
+"N": 1634,
+"S": "324d90a323d05eee669031f378ee88c82a975694c49aceafc6b8a954e052ceee"
+},
+"app/ico/u_1f3c3.webp": {
+"N": 5862,
+"S": "19a3f5ab3998e104ad6a802caa49bd209fc9bfa85ee62fc736d895beb6a2ff82"
+},
+"app/ico/u_1f3c6.webp": {
+"N": 4378,
+"S": "63ac3c2fe72c9394032b5552d8fcc08edeab3799e459bcd6e6b7b374e3ecb946"
+},
+"app/ico/u_1f3ca.webp": {
+"N": 4982,
+"S": "8afe174aaa1057c3895bb9a3e912f038a0967092a94affd3120199f410880c83"
+},
+"app/ico/u_1f3cb_fe0f.webp": {
+"N": 6926,
+"S": "e1abef619a9c9abdb826ad6b9aa301238f17ed3d14dd28cc87aaf5866e58ba3a"
+},
+"app/ico/u_1f3cd_fe0f.webp": {
+"N": 5068,
+"S": "71b9f99799840ebd66d05baefa59f478e04817b9694755a835c13eb9e3a1a56a"
+},
+"app/ico/u_1f3ce_fe0f.webp": {
+"N": 3486,
+"S": "dbdabfba146a965810217145aee366b76daabd671d9c59d4779c617b2aaf8d75"
+},
+"app/ico/u_1f3d6_fe0f.webp": {
+"N": 5482,
+"S": "fb4794e40a5b059938bfb1e051591d6f696111ff9189817039c5cc45cf342954"
+},
+"app/ico/u_1f3d7_fe0f.webp": {
+"N": 6790,
+"S": "56023eee697d839daaf2c2ead4d04fe788ba5348a6297a07dc74d49df3b8247d"
+},
+"app/ico/u_1f3d8_fe0f.webp": {
+"N": 4828,
+"S": "83f2fcdb0b701c577024d3eac895fbf2722c602176026b9a3a2a11419db06504"
+},
+"app/ico/u_1f3d9_fe0f.webp": {
+"N": 3740,
+"S": "ef232cda64c06e796c2be6206cf3d5ae90473be401800c742ded100c57e91593"
+},
+"app/ico/u_1f3da_fe0f.webp": {
+"N": 5110,
+"S": "a2ce2974b015b5f9305213bd3eb78c7b03e1ca5f15bf163a4cb331ae09fd1a72"
+},
+"app/ico/u_1f3db_fe0f.webp": {
+"N": 2656,
+"S": "45a647b635e4d4552153a13cd3fea32d85b4dd99cc44ef5e29ff5bfc5788bbfd"
+},
+"app/ico/u_1f3dc_fe0f.webp": {
+"N": 3994,
+"S": "97be4c1b052afd4f354cc37c3f7da8a31cfd5a25a6af2be2b2d02ba3ea941f38"
+},
+"app/ico/u_1f3dd_fe0f.webp": {
+"N": 4830,
+"S": "089489f7a8b1264a9c2e92c0dc479f4a566bdf906ef5f0993b5ff769a6ba1abf"
+},
+"app/ico/u_1f3de_fe0f.webp": {
+"N": 3442,
+"S": "3e3b9eaf4486ebf0f6f893f2df82be37ba39def0c1c80f18954b7e911fadda41"
+},
+"app/ico/u_1f3e0.webp": {
+"N": 3930,
+"S": "351e5a61d229d385bf28898a8fd0c2ac9c23b728cf9500d93bc7a02c4bcdf7d2"
+},
+"app/ico/u_1f3e1.webp": {
+"N": 4290,
+"S": "11feee52910515807477a77fcfa2cc962e28297c3b5aa1a92dcb90424c19ea30"
+},
+"app/ico/u_1f3e5.webp": {
+"N": 2796,
+"S": "6b98bf1a728f8747a3aa3e1d424529f62161692498870d87ec056330ef7d80dd"
+},
+"app/ico/u_1f3e6.webp": {
+"N": 3536,
+"S": "d8b387af5fd2bc4e42d5bdf5b6cd15160b5606dcff86c7965cd9b072d59ee5bb"
+},
+"app/ico/u_1f3e7.webp": {
+"N": 2932,
+"S": "845337645cba8639b910717d963500b01a2887b7caabdb1d8ea63aefa714edb8"
+},
+"app/ico/u_1f3e8.webp": {
+"N": 4172,
+"S": "67fb803c5af18d136efa00c37b42ac4dbfb32d6df71b0b6c719791f6e160a096"
+},
+"app/ico/u_1f3ea.webp": {
+"N": 3056,
+"S": "41cd7c129c307d39caff66745d74ca79cda1b36eb9d02ebf3b8d5f176b657fef"
+},
+"app/ico/u_1f3eb.webp": {
+"N": 3592,
+"S": "4bb32ddb10ac7eeffb7fe2580388ea432a09f488cc262ce5e18f89287e75ff5d"
+},
+"app/ico/u_1f3f7_fe0f.webp": {
+"N": 4812,
+"S": "2393102d3616e31e33ae7c0c3b8538801b16e69f1ed8a7fa76fd3c9fd2268ea2"
+},
+"app/ico/u_1f401.webp": {
+"N": 4596,
+"S": "c2bd9b647d332a9783b0f3f3b71e4b8a633575b3b86039e2c0c383c36489b00f"
+},
+"app/ico/u_1f406.webp": {
+"N": 5088,
+"S": "1fca41745b7370b3db677366bd719618191b9679c222b640476c632f8c0ab7b0"
+},
+"app/ico/u_1f40a.webp": {
+"N": 6456,
+"S": "32386b8c466937d3180e77c1820d677dfa28b7e956e25a8f286508e744eba939"
+},
+"app/ico/u_1f40b.webp": {
+"N": 5336,
+"S": "372d672467921b808cdc486fa87514cc9d8d7a8405008b582493ba2caadb779b"
+},
+"app/ico/u_1f40c.webp": {
+"N": 4848,
+"S": "c6c8ae76248189dfb3a0bcca1db078a25b851745d73ce5119aeedd268da6998d"
+},
+"app/ico/u_1f40d.webp": {
+"N": 6506,
+"S": "2cc6da1a79a0fd4397af36611948d4019cee1136ed84dc22c50450ff50f4ae2f"
+},
+"app/ico/u_1f411.webp": {
+"N": 4356,
+"S": "1eb96ea1f4295f5cd1423604822b61a90bc525b927c7a702f7a1e142892b1b7d"
+},
+"app/ico/u_1f412.webp": {
+"N": 6500,
+"S": "1759f6c33002cd05739bb575dfc469236bfd0a9a0c5240ade0f574602182fceb"
+},
+"app/ico/u_1f414.webp": {
+"N": 4374,
+"S": "a65b13c08b047a21e1df13e1ef38118d9b0012d7ba98d44d913d2bfe0da90af7"
+},
+"app/ico/u_1f418.webp": {
+"N": 3732,
+"S": "2b75c3d22fa44fbe9feddc4c2f30f8178ea2a024af75d0ca405d2c473be9b946"
+},
+"app/ico/u_1f419.webp": {
+"N": 5042,
+"S": "524e01c4ac01229b026fa80ff5b5ca512e6509216730c590a076c041913383fb"
+},
+"app/ico/u_1f41a.webp": {
+"N": 3482,
+"S": "43a0d7b4f708580c12b093c11709a924e66f1a05a05937c10fdca66506480784"
+},
+"app/ico/u_1f41c.webp": {
+"N": 5926,
+"S": "02ae2797d966e7dd7b8c3cf6635b7ae27329881bbd7837bd164d450958fe24bc"
+},
+"app/ico/u_1f41d.webp": {
+"N": 5066,
+"S": "ef40a7b949d5614248d6442af03cedcb35b726d1bd10177c0936383ca5f88366"
+},
+"app/ico/u_1f41f.webp": {
+"N": 5114,
+"S": "32c15edb0c3d450e5ed48886257d35e16e8f5983b60f4a8630e053c5763c1174"
+},
+"app/ico/u_1f422.webp": {
+"N": 3504,
+"S": "2f1a98df413ab6e63e13319ba737ed38863ca8c19decdde352c3b4e23a5d3baf"
+},
+"app/ico/u_1f42c.webp": {
+"N": 4982,
+"S": "93251dcb392def9391f5566d345504226c65d6fd0ebed28433b461a00968af06"
+},
+"app/ico/u_1f42d.webp": {
+"N": 4638,
+"S": "cc0dc7110d89802328be1ddfc2b0b223b91f92096cb6c50bb883f6fa12163392"
+},
+"app/ico/u_1f42e.webp": {
+"N": 4252,
+"S": "20b8c3190fe10b1b7614cdbaaed811954da1fdb17fa81c34caa890044c7a471b"
+},
+"app/ico/u_1f42f.webp": {
+"N": 6020,
+"S": "d1deabc16e320ae34d611f6b1bac2d4c1002cc6b084bb2a544d70e76080b29ea"
+},
+"app/ico/u_1f430.webp": {
+"N": 4508,
+"S": "942995ecdb90dcb750939d6d7859e428c9ad8ccc8b5b418bbb1c3cf7b50238f7"
+},
+"app/ico/u_1f431.webp": {
+"N": 5058,
+"S": "79637fefff1ed3a974a8d4292d0bb04a647b2a23c17b663b76c8a1c9f9bd5556"
+},
+"app/ico/u_1f434.webp": {
+"N": 4316,
+"S": "24ed242201d022cdba451a44da046fccd8e9b1deaee5d153be88014325c56f7d"
+},
+"app/ico/u_1f436.webp": {
+"N": 4156,
+"S": "36072d0163456871a79475ed6e310a1d5e7afc920ebe961bcf4b132151ee27a5"
+},
+"app/ico/u_1f437.webp": {
+"N": 4406,
+"S": "5675b9ab414fa6a9f92cd6e637bffb022f8aaac7f0b9b6b061753f2b4bd8c446"
+},
+"app/ico/u_1f438.webp": {
+"N": 5588,
+"S": "a28600e0e9562601b4c250e5293a235a1fd80f3a167e8b5cc8d81708ebec6bab"
+},
+"app/ico/u_1f43a.webp": {
+"N": 4766,
+"S": "1be3cb3d2505a1e79ff379413ee58c07f3c20062f2c2880ec51d22bca15344fb"
+},
+"app/ico/u_1f43b.webp": {
+"N": 4860,
+"S": "94eb7f22af94d04200aae78db2e2c2a16e034607ad2931b9075859ec1e7a3f10"
+},
+"app/ico/u_1f43f_fe0f.webp": {
+"N": 5764,
+"S": "0b8556e45043237200ff478e8cf7912052a4684eab389e43c862c3891293c556"
+},
+"app/ico/u_1f440.webp": {
+"N": 3622,
+"S": "43174c295d2dd6d68cba1e0bc283a82b34a421d46ec0b17f329d7564842dc121"
+},
+"app/ico/u_1f441_fe0f.webp": {
+"N": 4488,
+"S": "ec5eec4030eadd57895f647e547d23dbc1899f49e9af8ef99aa39f747e48c387"
+},
+"app/ico/u_1f442.webp": {
+"N": 3764,
+"S": "36c92f235c246f4f5b988209ed60e7c450b958ac91f6208b1537b842ef9e3c92"
+},
+"app/ico/u_1f443.webp": {
+"N": 3128,
+"S": "177034ecd8c679c7c5300583202369ab43848e19634ff0dd5d06458682718e59"
+},
+"app/ico/u_1f444.webp": {
+"N": 4178,
+"S": "4e3dbd20a36f7641f88ab8f8a57a581513a8f27e1593e9e8d202c6759fff5c32"
+},
+"app/ico/u_1f445.webp": {
+"N": 3326,
+"S": "ba937790a5cd469fc858f1622a1d71c50312da397afac3310150d7f1ca2131fc"
+},
+"app/ico/u_1f44b.webp": {
+"N": 6710,
+"S": "a178590a016c14f2a9cb8d3184bc47b2581e98127d507c4184af6d0a8f4535c0"
+},
+"app/ico/u_1f44c.webp": {
+"N": 5264,
+"S": "17e2c7375006bcfbe0c9cea6b8e8137827ffd02defbb48a8517da0529b0e92c6"
+},
+"app/ico/u_1f44d.webp": {
+"N": 3790,
+"S": "932180dc17ab7fcb77318fd26def2986bb9dfd73015d1ea8e07cdcefaefb35a9"
+},
+"app/ico/u_1f452.webp": {
+"N": 4048,
+"S": "5e23fa546e48d13f056d85982b439eb21ed745938b2ef9c07a4aacecbcbd8d15"
+},
+"app/ico/u_1f454.webp": {
+"N": 3888,
+"S": "806908c3aeadc3ecdf37a8e1589e59d3e11b3ab9cf6bc053cbeda257cc65744d"
+},
+"app/ico/u_1f455.webp": {
+"N": 3862,
+"S": "3ae3cea68d777d2002ca9899f9a712d6b64d9749cfb333cf46b73e7c097029dd"
+},
+"app/ico/u_1f456.webp": {
+"N": 4686,
+"S": "0bcd3407a4b8c580aa8d19d59219cc8e21961927a4da6585c9228ab5958fb5d8"
+},
+"app/ico/u_1f457.webp": {
+"N": 4596,
+"S": "fd7a5ded254222c10f4025728f1ce71cf34cbbe3012d6a98c6ed4f068404e2f6"
+},
+"app/ico/u_1f45e.webp": {
+"N": 2234,
+"S": "b393fca947e84b8f591c61ae432ba6be0e085692faabe651da59125659fd97df"
+},
+"app/ico/u_1f462.webp": {
+"N": 3298,
+"S": "c37109ffa59a02f4f9d157caffb70f3f1721e6e3bbc52b91f9b3fdab49387347"
+},
+"app/ico/u_1f465.webp": {
+"N": 5068,
+"S": "0c2fa62e8e94934a89ad83584fc5a16847f134cf79356692bae015cf55774752"
+},
+"app/ico/u_1f466.webp": {
+"N": 5746,
+"S": "979ac76525b96b2ac5dcf04163d885615fc29a9f187f613e927efec711932c25"
+},
+"app/ico/u_1f467.webp": {
+"N": 6446,
+"S": "b9d034b39c13e8540cbe59924548bdd4ae6fe51079eba0f89dbee97c7fb3a40a"
+},
+"app/ico/u_1f468.webp": {
+"N": 5522,
+"S": "0e78bbb17289f65543aa0d90dadc1a9b7a0962e47f50b9e22b4d5192aac5c2ac"
+},
+"app/ico/u_1f468_200d_1f33e.webp": {
+"N": 5834,
+"S": "274c80deb381d58f8aa76c2def78f3f6c2c95d6c1e7fc09f41470c0e13be9383"
+},
+"app/ico/u_1f468_200d_1f373.webp": {
+"N": 4882,
+"S": "abc96d3aaf0acb1e8d2c8cdb13f569ab9d955dd60044ac82f60154a03dc91943"
+},
+"app/ico/u_1f468_200d_1f3eb.webp": {
+"N": 5530,
+"S": "63f60aaaa3e4571a43fa58ccbc48caa66180f72a969c91c472df370fa9330ede"
+},
+"app/ico/u_1f468_200d_1f466.webp": {
+"N": 6382,
+"S": "b5c4b5d646d3e79bea8a9b815792604ec19919247c66a1a4fd00126510a38cbe"
+},
+"app/ico/u_1f468_200d_1f4bc.webp": {
+"N": 4690,
+"S": "8cac792795d4d45e2cfbf09c4a2b36f56da68d50e4ccb12e36c14faff3b995d9"
+},
+"app/ico/u_1f468_200d_1f692.webp": {
+"N": 5414,
+"S": "452308ef21b2781211849901c52567bcfa9364c322c41431ad7c894542d8ed71"
+},
+"app/ico/u_1f468_200d_2695_fe0f.webp": {
+"N": 5064,
+"S": "68afc08367c244d22880f5616560e8a5ca965dbdd53b3342455e5122fdbe7c8d"
+},
+"app/ico/u_1f468_200d_2708_fe0f.webp": {
+"N": 4992,
+"S": "4c818141c9e01011567dc8aaee95353ac1a30ca9642c84f8eb98660b4042186a"
+},
+"app/ico/u_1f469.webp": {
+"N": 6030,
+"S": "bbd6c518f0c92b10b8e71a6c3314dcb850760289091769ee50d86db157b73f08"
+},
+"app/ico/u_1f469_200d_1f3eb.webp": {
+"N": 5750,
+"S": "bcd4b49bdaf600c50660cce22617eb6d2503e9e45c40fc1902ce12ac31b6c6ab"
+},
+"app/ico/u_1f469_200d_2695_fe0f.webp": {
+"N": 5274,
+"S": "b764acd61e980cd6f7c1404e898b01e39534138b9a2ba8429482689db54cd0a2"
+},
+"app/ico/u_1f46a.webp": {
+"N": 9064,
+"S": "9013ff19c4eb51c6d394056059bff850591fda4f2b665350cd6a74aec144f0dd"
+},
+"app/ico/u_1f46e.webp": {
+"N": 5692,
+"S": "3ccc47731e3bfbe8da025f911c058146c809beaa0e3f717d895d2f56067c722f"
+},
+"app/ico/u_1f46f.webp": {
+"N": 9056,
+"S": "c5ca65fb6717e019e339971463e17f39b3dcab3c51a53a6e6395236c99596cfc"
+},
+"app/ico/u_1f470.webp": {
+"N": 5304,
+"S": "0059cf83f7744748f5f4c97b38468a8cf35bbc95e49f30e082a7904f43948fd3"
+},
+"app/ico/u_1f474.webp": {
+"N": 5154,
+"S": "16c56acc352cf981d664f723c31f393455437edeeb6abad8529404929b478b8b"
+},
+"app/ico/u_1f475.webp": {
+"N": 5328,
+"S": "e63f57472120e184648fcc82b6012d5d55f526c0a2aa919aeec745ef5cb62edd"
+},
+"app/ico/u_1f476.webp": {
+"N": 5330,
+"S": "4042fe17a06800ea3b61f507c78f35e0c79cf5849fe3c6c641c68933a171a19b"
+},
+"app/ico/u_1f477.webp": {
+"N": 4374,
+"S": "afb65d86ae03ebdd0e13f663871d50a08312040e09ac5116bcd6cfe8fa146539"
+},
+"app/ico/u_1f478.webp": {
+"N": 6296,
+"S": "a3dad268c79f795b2975d84accf40cd3e3b716a1ae7947c0e85d95adf359ffdc"
+},
+"app/ico/u_1f47d.webp": {
+"N": 5066,
+"S": "5fc9cc6b2fac9c9b59bd641689cacf685b9783320c7f2ce2738519dd842af693"
+},
+"app/ico/u_1f47e.webp": {
+"N": 4516,
+"S": "6b69fc3dda282bf0807db511b6970c9157006fd444d7016a2280a7b879d3288b"
+},
+"app/ico/u_1f485.webp": {
+"N": 5054,
+"S": "f377bdd9a672696f57b44e38e9a4c4f1073ed728384e3665edc04e98a9d64b5b"
+},
+"app/ico/u_1f488.webp": {
+"N": 3566,
+"S": "c60747a021aaca7952008b36097162bba5bf21e3aa1d89c4a9cefde2a72d2ff7"
+},
+"app/ico/u_1f48a.webp": {
+"N": 3484,
+"S": "d33af75ea1ffd1607001c61a2f02f2d803e4c4e691671d9bfc7c4353caa89e0a"
+},
+"app/ico/u_1f48d.webp": {
+"N": 5076,
+"S": "8ce317b34fd839856d0851dff345b04ff774fc8eee96814d366f331a898df073"
+},
+"app/ico/u_1f48e.webp": {
+"N": 3744,
+"S": "dfc53e05a3a7b7ada45a3f64929343220b0334f54c70eb9646d2033954597053"
+},
+"app/ico/u_1f491.webp": {
+"N": 8188,
+"S": "98dc2d1f365f5b5785b8d396115a9cc4041312f7cb3fb090713db2c2189155d8"
+},
+"app/ico/u_1f492.webp": {
+"N": 4196,
+"S": "627ef087abeb798cd20e0747a5ada1ca9849198ac1a50115da5f2fedd7733ebd"
+},
+"app/ico/u_1f494.webp": {
+"N": 5912,
+"S": "0b78011bb2330fedfa0606c285188d860d13126c07e9f6484cfa4bdb6c9f91f2"
+},
+"app/ico/u_1f4a1.webp": {
+"N": 3898,
+"S": "b02379ba2a8272aca3831aa5371646ec45198d37debb88d178d6d30220fb26c3"
+},
+"app/ico/u_1f4a5.webp": {
+"N": 6320,
+"S": "bb007cd6e8376dde4ace2f7d19b73556e9a21da5c8d24c50814b24b35ee66a26"
+},
+"app/ico/u_1f4a6.webp": {
+"N": 6144,
+"S": "9057427061babb630829971afc4b2afa008bff6e5933e2b4121a1d3005e2b2ff"
+},
+"app/ico/u_1f4a7.webp": {
+"N": 3200,
+"S": "e0ca366f2ffd186844b8569263c2bf9146e045f593141498287cfb8e81a78056"
+},
+"app/ico/u_1f4a8.webp": {
+"N": 5336,
+"S": "addf8c2eb71d4e60c506a8d2a5e6544c9b28b71f365daad7c404785d5f6e9f9e"
+},
+"app/ico/u_1f4aa.webp": {
+"N": 4180,
+"S": "8ddb63f25ebe1596b34e7532aeb1bb0b1c09aa9cfec9744bc3c9945b6d60e51f"
+},
+"app/ico/u_1f4ad.webp": {
+"N": 3340,
+"S": "0fcb4f27949d3aac60f10970cb9ad17451359f692e2b0c09b64aa47a16a21ad3"
+},
+"app/ico/u_1f4af.webp": {
+"N": 9288,
+"S": "d30e9da7dd89665bf254f36276aeb537c7d107b1cf32e46c3ba282a521562182"
+},
+"app/ico/u_1f4b3.webp": {
+"N": 1932,
+"S": "266a5150b3d721a9194ca3063e25a7e6a10627b01e280af35b62ad784cab968f"
+},
+"app/ico/u_1f4b5.webp": {
+"N": 2842,
+"S": "b76dbc9a36f2458f84df0efb5e0609d4e5e459fad24fdcb76cc3c70472c14c57"
+},
+"app/ico/u_1f4b8.webp": {
+"N": 5168,
+"S": "1501ce2a40bba4183a7d45eacf21f0aa6ab54c79761f1dff652bb133e6ee392b"
+},
+"app/ico/u_1f4ba.webp": {
+"N": 4242,
+"S": "0c4f437ee52403128592bd5b4279aef8e0d94880d7a9cc1c1ff0e8803d768aa9"
+},
+"app/ico/u_1f4bb.webp": {
+"N": 2630,
+"S": "27f0fd548e20f531f6cd20a282f1f9311f26e2edce7538c05dd91524d9189d6f"
+},
+"app/ico/u_1f4be.webp": {
+"N": 2338,
+"S": "34da373330743df8bc2a1a968f430eddf803ca42aac798f66ea6987a4edf0c5b"
+},
+"app/ico/u_1f4c4.webp": {
+"N": 1382,
+"S": "248a9398a812758ad28ad6e33b6ab7c1a4bddeb1b0e56d09a01925c2c5b52b9f"
+},
+"app/ico/u_1f4c5.webp": {
+"N": 2848,
+"S": "4bf55cf2c6c95a505e71b57b997341e98d6200523e6e9b8a0c208b1b24f2c0ce"
+},
+"app/ico/u_1f4c8.webp": {
+"N": 3294,
+"S": "34ad226a5ec4ef6e5a9b1e2f9632823a33062ad47830f5365c306b4a2aaa649a"
+},
+"app/ico/u_1f4c9.webp": {
+"N": 2934,
+"S": "a63b33a2ffa06a37d667c25027a8d8163109eeff4b1ac80746ed7e1542543f5c"
+},
+"app/ico/u_1f4ca.webp": {
+"N": 2540,
+"S": "31bd4ac06f3fe0de669b08d1f27cd9b52a7628c066e165ddeb73d5d3d6895b1b"
+},
+"app/ico/u_1f4cb.webp": {
+"N": 1838,
+"S": "87312d375511b5773f6bd01e0f3f0ce26f21123ddc8cd734f9b192aa0fedb6e1"
+},
+"app/ico/u_1f4cf.webp": {
+"N": 3976,
+"S": "3183811a7bad70d8230d621da9e87695b97e42eed9d18574fa475b8886d507fb"
+},
+"app/ico/u_1f4d3.webp": {
+"N": 1916,
+"S": "05525356f219727e621c7c20d9e487243445d4bdef1f23865c2cab63fd1740d9"
+},
+"app/ico/u_1f4d6.webp": {
+"N": 2122,
+"S": "ce83b1d6c92d35a11654a03ccdbe9172c0b2d5955d359d581c893f03767c4e79"
+},
+"app/ico/u_1f4da.webp": {
+"N": 2060,
+"S": "b317b2abf8e64e4281c1a3aa2c560f9796c6d1e2adacd439f05d94ca630f4954"
+},
+"app/ico/u_1f4dd.webp": {
+"N": 3444,
+"S": "8001570b997ea7cc8c3c4ab4fcbf4c34353557ff2232c0068e6c739b40aaee3d"
+},
+"app/ico/u_1f4de.webp": {
+"N": 4472,
+"S": "93a12875810d2e3fc835976e277bd3a6e8e89a4d60996fa98ab9b5be3a4ded0c"
+},
+"app/ico/u_1f4e2.webp": {
+"N": 3684,
+"S": "24bddc76d8f5c2ddffb50764311e981995fe3f7b4e4a2730a5f327189fcd43af"
+},
+"app/ico/u_1f4e4.webp": {
+"N": 3044,
+"S": "3e938408a36b0329f0be2207572cf33bd64ac04b60c0c32d11e29f06ab067dc0"
+},
+"app/ico/u_1f4e5.webp": {
+"N": 2708,
+"S": "f1ccacf717945a2d7114f2b32e91ebce86ed1d5b8dbc65e664b98e8243de5870"
+},
+"app/ico/u_1f4e6.webp": {
+"N": 3824,
+"S": "ff5fb0b7adab35da7e2069619025757302f37cb53da04dbd5a0fda693b0958ab"
+},
+"app/ico/u_1f4e7.webp": {
+"N": 3928,
+"S": "d1b89f4e9e5ecbd933658abb504431556a7758fac63489e43c52169669275996"
+},
+"app/ico/u_1f4ed.webp": {
+"N": 2818,
+"S": "b9bbf204a5f3d649c4e42dfedff392799a42be02f5dccd1c6907fe96e4627f35"
+},
+"app/ico/u_1f4f1.webp": {
+"N": 2948,
+"S": "55238c42ada2ba99bd474fd0aae419c6d4fa33678c4f52df5b1e5be868a6e70c"
+},
+"app/ico/u_1f4f4.webp": {
+"N": 3270,
+"S": "e31b6241b2345106c03da79182277b5d3c1e4c7f3017a1e52673a31d8b59cc55"
+},
+"app/ico/u_1f4f5.webp": {
+"N": 6038,
+"S": "7312d5b17ea45165e9332415e78aa64f98df1ff8fab911003dbf652e00c30047"
+},
+"app/ico/u_1f4f7.webp": {
+"N": 2284,
+"S": "2d8350552074501f30785391255a443eb1955b1da9f3cf7d47c298a63b178c01"
+},
+"app/ico/u_1f4fa.webp": {
+"N": 3962,
+"S": "229b73d5045984d0a1c4d0005c859ed00979dc9fd276edd531de4ee67e7fd488"
+},
+"app/ico/u_1f4ff.webp": {
+"N": 5922,
+"S": "d54faff7025e7914a5c6b063d636d8c629d6868b7cd3053a448d62a3895ca9c7"
+},
+"app/ico/u_1f501.webp": {
+"N": 3302,
+"S": "03f539f923fc11c3eeb7d39737cd527365a644388f28aef22ed8df2ae59dd06a"
+},
+"app/ico/u_1f50c.webp": {
+"N": 2074,
+"S": "dd9dcba5fb502b79e55720f97d7a3581616830e2c117f3ab6858ca82c6842015"
+},
+"app/ico/u_1f511.webp": {
+"N": 3732,
+"S": "849b04dac35aae1b67edb1129c32f13267eb05dcb297c39443a660b966339cea"
+},
+"app/ico/u_1f512.webp": {
+"N": 3208,
+"S": "51772748ffffc9ad873523f10dec912ee17d6e94d8bd517bcab6499ad7ffdd25"
+},
+"app/ico/u_1f514.webp": {
+"N": 3312,
+"S": "aebec7e028117fcb548510fb2b9b5b209a11d8c3beb2c215bab142017c56018a"
+},
+"app/ico/u_1f517.webp": {
+"N": 5410,
+"S": "b18d4e21c21b01a981ed4283c4c0a992b76a89e6007985465148dbb2e90ab4f9"
+},
+"app/ico/u_1f518.webp": {
+"N": 4094,
+"S": "c6d8bc03963be3f418027a8140c6290394628a4b170ffb53b984a5b425e9e583"
+},
+"app/ico/u_1f519.webp": {
+"N": 7578,
+"S": "d4a63dfb2966246be74f549d80eea0d80875175b0f80ae2be44e6567dede1f56"
+},
+"app/ico/u_1f525.webp": {
+"N": 4148,
+"S": "e8fd5a9d696bd595f99c52b7627ee3d4060f1dcfd7944c52d65539bc13f5892d"
+},
+"app/ico/u_1f526.webp": {
+"N": 3764,
+"S": "c86fa1bc5219ee8a293585d1c227d8d376ceebfce0b06a733d21acbaf2426114"
+},
+"app/ico/u_1f527.webp": {
+"N": 2742,
+"S": "6046812d878d8091ed80b49ff6fbaa2a0e3228d5d6ee5662887156341c5fd7fa"
+},
+"app/ico/u_1f528.webp": {
+"N": 2648,
+"S": "f785cd7be61c2bb7d82d757465067bb2ab3bd2fc99d5aeb822d3ceaca621ea2d"
+},
+"app/ico/u_1f52a.webp": {
+"N": 4056,
+"S": "0954d7daa654227c3fa722e4a2249fac4b6be25d8d13607e3a29f5bc68b8f0ad"
+},
+"app/ico/u_1f534.webp": {
+"N": 3672,
+"S": "d961f3b09169bab062083a5b2ee644fdfeea234fd25487b4ab6d5f85aaaa6dd9"
+},
+"app/ico/u_1f54a_fe0f.webp": {
+"N": 4498,
+"S": "ab6c3f1f411cffcd3c2707e961dab79ddfcb96314dd9540eaa0c06ec8366be9e"
+},
+"app/ico/u_1f550.webp": {
+"N": 3868,
+"S": "956d81f585721f3321589b30e60224953e094d15b2acfe34e4711d4338f65180"
+},
+"app/ico/u_1f559.webp": {
+"N": 4564,
+"S": "c67de248849c34dd3bb08e2f0c8f631c0eb14053ca7cfd75d93994b3647bf630"
+},
+"app/ico/u_1f577_fe0f.webp": {
+"N": 7852,
+"S": "3ba4a7e2143d2910c00f8aa9513316b9c1097d50d377373170a1b5825d911033"
+},
+"app/ico/u_1f5a5_fe0f.webp": {
+"N": 2258,
+"S": "8b3cb426acb93b56645866783f965f0602eeba38270d1f0989f1f1b9fcd900c2"
+},
+"app/ico/u_1f5a8_fe0f.webp": {
+"N": 3198,
+"S": "2f12054bf8f152488bfcfc072641c9854fe7d39dfdc7178c8544bb6fd4bb991c"
+},
+"app/ico/u_1f5c4_fe0f.webp": {
+"N": 1748,
+"S": "3cf4ee561456c29c26929d6c0787c091403d6889ba3fd6693f86bd7d210cd7de"
+},
+"app/ico/u_1f5d1_fe0f.webp": {
+"N": 7838,
+"S": "5a0c6b531eeb3016435ff75749f2c7447dc49352e0e793c5b507c5ad84e6988c"
+},
+"app/ico/u_1f5e3_fe0f.webp": {
+"N": 3828,
+"S": "5cf46789c47f778eb0fc835603f866dc40da2f49203ce6695374a9a49ae09551"
+},
+"app/ico/u_1f5fa_fe0f.webp": {
+"N": 4020,
+"S": "ae3ad81f869ee37401cc54008bb021b15167a69dc3693f6bf001b32bddd29453"
+},
+"app/ico/u_1f602.webp": {
+"N": 5882,
+"S": "d8c52c2518d763cfc191c34afd2c7e911ddcff6ed00e8e41ead459da0f3adacf"
+},
+"app/ico/u_1f604.webp": {
+"N": 4994,
+"S": "7534e9e735f5d329333bda295e8e1bed2e5a62bff1cd4c57c04627faf000d016"
+},
+"app/ico/u_1f608.webp": {
+"N": 5950,
+"S": "9832057534fee792635f91db1bd9b75ed6c044817d12c170d71a4cc29525da82"
+},
+"app/ico/u_1f60a.webp": {
+"N": 4974,
+"S": "b90a80c46360f663c9db3cbe4e17d45d889878a4ab455c31498278a31046cdcb"
+},
+"app/ico/u_1f60b.webp": {
+"N": 5204,
+"S": "b2d875a5996deef3b69f56a7ff8d27f8e84b6d906591d2b9fc32fe8e4d7e86b7"
+},
+"app/ico/u_1f60c.webp": {
+"N": 5460,
+"S": "55b9e3bd7e07db316ef86806350e653c8e2223f3cd78122d7c650524690d4df5"
+},
+"app/ico/u_1f60d.webp": {
+"N": 5316,
+"S": "658e7f3625fd8778a19fb9ba9074a28ff9e6329729fe3c247d2cf4fb85e964c4"
+},
+"app/ico/u_1f612.webp": {
+"N": 5314,
+"S": "c584e838f0f064b67e3990b58bb583e83224bb305a572d3e0b4b743367e95d1e"
+},
+"app/ico/u_1f614.webp": {
+"N": 4990,
+"S": "0653c115aba4b6ebab0ca21b0d47257f5a6694ac15b973ce7efa5168520abc93"
+},
+"app/ico/u_1f615.webp": {
+"N": 5540,
+"S": "0e0d351fe513a9777485c43567c6c5c9c7819dac8f538a998f0e55faf95a9033"
+},
+"app/ico/u_1f61e.webp": {
+"N": 4742,
+"S": "710fd2edc3a41689da87d96ed86ff8ca5cc18a01fc7f9e8353428ef6d4a80107"
+},
+"app/ico/u_1f61f.webp": {
+"N": 5956,
+"S": "e893e35e1fa9ea77caf1979b9092c78ceac322cb167cdc457b10586ba96723d1"
+},
+"app/ico/u_1f620.webp": {
+"N": 5882,
+"S": "68ca166e9dc8dbd2ed826061a9c1c0800e0ad3e2499ebdeba7577fc644c830f2"
+},
+"app/ico/u_1f622.webp": {
+"N": 6194,
+"S": "c10a5cf868787d95ddc3197c98086a5f3f334b406f150a2fc22dcd0f105aa038"
+},
+"app/ico/u_1f623.webp": {
+"N": 5402,
+"S": "104acfc65fc6be631dbb2da94497fa51e84ebda7f31cbcefa41cd79fa79dc35a"
+},
+"app/ico/u_1f624.webp": {
+"N": 6078,
+"S": "5c80d5959230b2ac2d1f05abe0a5c83eb6c38925ad19d4603aedeb5526bca1f9"
+},
+"app/ico/u_1f628.webp": {
+"N": 5856,
+"S": "fe0ba2baaf5029801e452036c9112d6859b1e6ee4a088377bdf729e27d2228fe"
+},
+"app/ico/u_1f62b.webp": {
+"N": 5628,
+"S": "a8e0c213cc5cc3661f92cb436b302f2cf7cebece2c5ee9822004146e25228742"
+},
+"app/ico/u_1f62d.webp": {
+"N": 5080,
+"S": "d9161c4a9aefc8b424bf0d12937a2ab411599f71da8b41fe9477d19a59a75016"
+},
+"app/ico/u_1f62e.webp": {
+"N": 5334,
+"S": "ad7d322dfaa247c5b8d98d0a8358358c2559f976ca0a17551cba394a04233430"
+},
+"app/ico/u_1f630.webp": {
+"N": 6058,
+"S": "6a8aed18a9cb6d8fc76747e94771fcde5bf77869782132fdb1a69588fc58c674"
+},
+"app/ico/u_1f631.webp": {
+"N": 5778,
+"S": "56dac029340cc524964b46bc079a8b980fcaf9abc0072ccee73204256afbe473"
+},
+"app/ico/u_1f632.webp": {
+"N": 5758,
+"S": "521056466a4e0090c8979ad272443308733530260f1687bfad8c4fd5a3cdfa0d"
+},
+"app/ico/u_1f633.webp": {
+"N": 5586,
+"S": "8fc9583f22aa6677d444b5d2d9d4432c8070c315f7033030456f263c3a40a87f"
+},
+"app/ico/u_1f634.webp": {
+"N": 6060,
+"S": "8e990a9ae25ad7186787c2c2908251e9a1b28afd4fd2056fff55be848ce3fc6b"
+},
+"app/ico/u_1f635_200d_1f4ab.webp": {
+"N": 6612,
+"S": "a7012d2b6d2ce2e59166bc89d38d25953b4b545daea91b41351232c12c491ff0"
+},
+"app/ico/u_1f637.webp": {
+"N": 5780,
+"S": "3efaabb10465ca9e3aff623fbf3f1da592f692595c78ab581de645c304e4dd98"
+},
+"app/ico/u_1f642.webp": {
+"N": 5556,
+"S": "cf4a1c4ab311f028dc9ecf3939114324fcd3467306ee7db58e19fd4f2f6fc8c2"
+},
+"app/ico/u_1f64b.webp": {
+"N": 6568,
+"S": "8066f12f246781a6b518a4555a2c711393571b80c46836b75f183e6473301558"
+},
+"app/ico/u_1f64f.webp": {
+"N": 3532,
+"S": "6f0e4297133d00d42e3631182eecfa7877c125a7b24075b29a55c94aca2ce3f8"
+},
+"app/ico/u_1f686.webp": {
+"N": 4602,
+"S": "ce16f64e5ae78b9e6bbd0410d22d1e0167667819f5f862a4cc9f44a62fe1ddf4"
+},
+"app/ico/u_1f687.webp": {
+"N": 4432,
+"S": "0179b17108cd438629f4a74e861f3544af86d16b20ff748165022432ab0e8215"
+},
+"app/ico/u_1f68c.webp": {
+"N": 3856,
+"S": "ed9e4aca4dd1cfa1113d93407b2df736c73c1e97a64e26993cfd2197172930c0"
+},
+"app/ico/u_1f68f.webp": {
+"N": 3072,
+"S": "de3471e71e10408259516c4d352c0bc3773d31db35027a86392a2bc26e510489"
+},
+"app/ico/u_1f691.webp": {
+"N": 4170,
+"S": "702e384c2dbd5af22060b0189463addb2b3386fe1892560c5b81f542a6c5dbd5"
+},
+"app/ico/u_1f695.webp": {
+"N": 4998,
+"S": "7a2b508e08ae7a1b930abc05c72f12b4007f6081d881574506718f6d59842d1b"
+},
+"app/ico/u_1f697.webp": {
+"N": 4056,
+"S": "db6d488853a9e3accf2e1b8cefb146eedb76277e990f532388624421ef3e662c"
+},
+"app/ico/u_1f698.webp": {
+"N": 3402,
+"S": "6901081dfbdff9a0f8a516cecd43b21b9a1d524b3c27f10477b1fcf907c8548d"
+},
+"app/ico/u_1f6a2.webp": {
+"N": 3630,
+"S": "449f1b40cc3e7298a8ea0c3aa4c68a9d11ee277b85db56ab98658ef83a72301a"
+},
+"app/ico/u_1f6a6.webp": {
+"N": 2940,
+"S": "54eccba7e1f878da7c04f6314385a4d0738bd8780e3f31e4ba372836efa16a2a"
+},
+"app/ico/u_1f6aa.webp": {
+"N": 1646,
+"S": "06734769d25a4987491340076a61c895f4cf173cc354764a14b3ee4f8bbb1aaf"
+},
+"app/ico/u_1f6b0.webp": {
+"N": 3124,
+"S": "e3080b4fc150ee14202c58cdc0f0aac1fc8bbef1b6049a2b73d877743f0766dc"
+},
+"app/ico/u_1f6b2.webp": {
+"N": 6556,
+"S": "58efd2db8c84b783ad5f348d0cd880eff15663f3d830ee55ce632b0c68210b08"
+},
+"app/ico/u_1f6b6.webp": {
+"N": 5156,
+"S": "4e939e4c7ebc49daa09f0f3f4b3cf16b807311ef920b14691f26947a3be91e58"
+},
+"app/ico/u_1f6b8.webp": {
+"N": 4956,
+"S": "f5a1584cf5465c66d8963827a72cbf9764a5fd2fbb352facd2154bccb88015a2"
+},
+"app/ico/u_1f6bd.webp": {
+"N": 2386,
+"S": "22f7642993fff0956f6af5b873861483dfe47f3ab2c057b11463f1e36601d785"
+},
+"app/ico/u_1f6bf.webp": {
+"N": 4458,
+"S": "3d5bcb9ef661f21ab3bb5eb5f0b6c5b6f59ea3b4d328e4f10c0c198ac6fb3a17"
+},
+"app/ico/u_1f6c1.webp": {
+"N": 4050,
+"S": "a50d9915642db468a5fcfff63b8e0aefd3e1096bf65b251dadbdce377568f15b"
+},
+"app/ico/u_1f6c2.webp": {
+"N": 3560,
+"S": "7dcb8ddd7fceeb459c39b180cba8af3c526372b210d458ce009424ee93c9a8ef"
+},
+"app/ico/u_1f6cc.webp": {
+"N": 2898,
+"S": "f259b87c61f775a3105e75fa0a875f0b0221b780d231e0fc00cfb16e58a35e65"
+},
+"app/ico/u_1f6cd_fe0f.webp": {
+"N": 3228,
+"S": "acbfda8acaea6548d3f8a37f11b67c58914978e25b32232eeab552cf9b496cc7"
+},
+"app/ico/u_1f6cf_fe0f.webp": {
+"N": 2120,
+"S": "efad1f61be96db46c4aacd5fb9b9c9b38d38b042f8aad7f8ebea072f95c103d2"
+},
+"app/ico/u_1f6d1.webp": {
+"N": 3438,
+"S": "a2a28e5e559e112f59e8f211947c4365716e3ae4f09d5c5e815bd2231e17fd5d"
+},
+"app/ico/u_1f6d2.webp": {
+"N": 5926,
+"S": "aa95c1acbcab20baba5c0fd66f1667ce6044f693f3b28a06748f0b932bc5e762"
+},
+"app/ico/u_1f6de.webp": {
+"N": 11334,
+"S": "5741e09edcc9d3dd2cb794858cb906a9db252b43e177fafd687e75734d30f4ca"
+},
+"app/ico/u_1f6e3_fe0f.webp": {
+"N": 4052,
+"S": "de3c2aca7846839fb22588e4f8828c723522f5eb3a4e0ae951f37cda21229067"
+},
+"app/ico/u_1f6eb.webp": {
+"N": 4988,
+"S": "589954a51b842c0db058c598ca2e9e2838286841b6339145c235d36a6e5b328b"
+},
+"app/ico/u_1f6fb.webp": {
+"N": 3760,
+"S": "d897db18edfc3bbecc77256c735a65baaa736d4a30088e758b9138e415e54d27"
+},
+"app/ico/u_1f90f.webp": {
+"N": 4514,
+"S": "a649fb5724ce49deed2d6188df89291aa1ee5adb3b1a31d31685a7322ac2f612"
+},
+"app/ico/u_1f911.webp": {
+"N": 6406,
+"S": "c2461e3be773bdbd525de1e8d9587bd0e0b97ffb536e6c81a44d2a912e230d10"
+},
+"app/ico/u_1f912.webp": {
+"N": 6712,
+"S": "420bbc279fcfff2c3d59c37cfede482904c3dbe69241836b7c2c9902f9c4e057"
+},
+"app/ico/u_1f914.webp": {
+"N": 6476,
+"S": "e113ed19dbd5745ce370c95329484cbd72eced09dc0f6d89214571227a42dba0"
+},
+"app/ico/u_1f915.webp": {
+"N": 5908,
+"S": "897ba7132819637c40e0791cffe3df25f0d456a8e59d548200f17e0247cc5ad9"
+},
+"app/ico/u_1f917.webp": {
+"N": 6400,
+"S": "116462ca54cf035e53c141a37211147643002841d28c76694d799b230ab96b4e"
+},
+"app/ico/u_1f91d.webp": {
+"N": 4516,
+"S": "34a063baa17773b33c1d0e29711a4dfc70ec755446f8ad563eabe18e7fde60ad"
+},
+"app/ico/u_1f91e.webp": {
+"N": 4304,
+"S": "1e0df20662802fd0f9b92524bcf5c1cb2504b971431beb138db02b79b6abf9a4"
+},
+"app/ico/u_1f922.webp": {
+"N": 5960,
+"S": "9db816c4ce39e8c64a0f259ba496524b17aeb2811b4b9d965f2f896c83149cf0"
+},
+"app/ico/u_1f925.webp": {
+"N": 5726,
+"S": "e498c0b35df94d250f42c5fec8e8a9aadab27fc5c236c049d59b08ae6005bf78"
+},
+"app/ico/u_1f926.webp": {
+"N": 4606,
+"S": "5b76e3cec5a7526a171d80caf5f74264c5fab50fd291174ddd892ded97745a1d"
+},
+"app/ico/u_1f927.webp": {
+"N": 5580,
+"S": "93e0105ddd56bbbcb47aa8c342ee8154884fe6bbf2f211c4475d15a4cc8d7143"
+},
+"app/ico/u_1f928.webp": {
+"N": 5602,
+"S": "f334039cb8563f51043fa4da75c83bb6349f515ab247862977c32b544c83f7c2"
+},
+"app/ico/u_1f929.webp": {
+"N": 5954,
+"S": "b2400786f74473fab190d82ebfb3289bb872a9c9b2efe1121d88de646c408a62"
+},
+"app/ico/u_1f92b.webp": {
+"N": 5664,
+"S": "c11f314e078d2d4cbcf9e1a224df62cd30885f8f83c6b9077f6257a93c6e0bac"
+},
+"app/ico/u_1f92c.webp": {
+"N": 6484,
+"S": "aee6ed3e431e5fc23ae2a1282893b7021f25ed9d2fb13f5c3aa3779f4fe36fb9"
+},
+"app/ico/u_1f930.webp": {
+"N": 4962,
+"S": "dfe943f76eb819d2c2c1227d50c1e3dc26c28124108901e0df23f0e2ad130fab"
+},
+"app/ico/u_1f934.webp": {
+"N": 6118,
+"S": "7981d88c04e1a9649f30337cd804a66988cc5613566a7c896218bb834ef99989"
+},
+"app/ico/u_1f935.webp": {
+"N": 5096,
+"S": "f6126eb8427c51823106882878d3f762937b55ad029e660e8a85967073ebf4f2"
+},
+"app/ico/u_1f937.webp": {
+"N": 6214,
+"S": "3bb902059384115d75833b91cad5fbdddd037fddb901c074a566d9136a025411"
+},
+"app/ico/u_1f938.webp": {
+"N": 4864,
+"S": "8466a8258786bf5993f68f4c222039113b5a6064a70b489cd50c4db451d8dd87"
+},
+"app/ico/u_1f944.webp": {
+"N": 2352,
+"S": "046445746b353de9a8063f5ab9c6c170a45730c34eb9531bbe0b98db1d3551ee"
+},
+"app/ico/u_1f94a.webp": {
+"N": 2924,
+"S": "1de7e560dd398a6930b5f40ea8949f64e3a09768e29912de8bc7909d8e88277b"
+},
+"app/ico/u_1f951.webp": {
+"N": 5264,
+"S": "c40905f554a6a008185bf8b619f739ebb897701eaa562e89c1a476fbd516a5ee"
+},
+"app/ico/u_1f952.webp": {
+"N": 3748,
+"S": "11482aeff5344ceb734c1124392da96ac25c5d8da90c51666125b7b90e91e753"
+},
+"app/ico/u_1f953.webp": {
+"N": 6272,
+"S": "ed25d596342324327e84159e9b259fa76503ab332fd658a8ea8f0ab523fc2be3"
+},
+"app/ico/u_1f954.webp": {
+"N": 3654,
+"S": "4ba0ee72630b4ddeaea4aed2899c1a3aabfa4a2df29ea1e2a0838cb6ba11d31a"
+},
+"app/ico/u_1f955.webp": {
+"N": 5286,
+"S": "77841a8d5cbfa94c25ea782e6723ffe8be4ad189f29e4abb71431a4a4bdc88c8"
+},
+"app/ico/u_1f956.webp": {
+"N": 3602,
+"S": "6d56f4e25e8b4ef4eac0d874a34207f9981627a0bb9febb5aad788a8cafe07c2"
+},
+"app/ico/u_1f957.webp": {
+"N": 4866,
+"S": "b2be780f4978357cfdcc7aed025d486d69bb69b545de012563ccc5dcd1a57bc9"
+},
+"app/ico/u_1f95a.webp": {
+"N": 2804,
+"S": "e2125a1b52dfac1b649a026ebcb02c45726c394ca5cd464c7c20eaa59220bb10"
+},
+"app/ico/u_1f95b.webp": {
+"N": 2954,
+"S": "aa0d6e305bf7b828f87329d1e20dc9849808311a970d03968e21a67ed36e7a8d"
+},
+"app/ico/u_1f95c.webp": {
+"N": 4358,
+"S": "12da13b8b8e309fcc66ac9d2627584c1333d4307b57dd1b563c1d3536e79d018"
+},
+"app/ico/u_1f95e.webp": {
+"N": 4766,
+"S": "2e0f5bb14b5aea905b99f789f8a6a96557ff086292f4e72ddbbddbabd5b27a98"
+},
+"app/ico/u_1f961.webp": {
+"N": 3396,
+"S": "08a4b451a1a42eb6018ba05ef7cad925a99613b10a547ce1cf73c621894b439f"
+},
+"app/ico/u_1f963.webp": {
+"N": 5246,
+"S": "081899f61032b7389ff580eff8500d00eff2150ff3dd3846dee9ae723e91cea5"
+},
+"app/ico/u_1f964.webp": {
+"N": 2876,
+"S": "cab8c0fd91f78ada694672758361c46162d0666c194d2ca955e5906ea900e108"
+},
+"app/ico/u_1f967.webp": {
+"N": 4882,
+"S": "3094fbc5c50f0cc0f34d01b47257c448f3342ea74a0acd68de30b225531b13df"
+},
+"app/ico/u_1f969.webp": {
+"N": 5410,
+"S": "2b6aeebccb532449475e84e0565ee89efe8dbb663db52df64735f6dfbf346513"
+},
+"app/ico/u_1f96b.webp": {
+"N": 2638,
+"S": "6d7df49c879f90dfa4d5b365ef8f2f9227f972de024fe119db0b77b17f6a54a7"
+},
+"app/ico/u_1f96c.webp": {
+"N": 5584,
+"S": "a18a821112c76103e5347225c19ec29e0793c668b0cc5849da8892eeff05dab6"
+},
+"app/ico/u_1f971.webp": {
+"N": 5658,
+"S": "9da27e4ef6bbc5d66226f874522d4b735fcf980e60bf4738defa76274f71d201"
+},
+"app/ico/u_1f975.webp": {
+"N": 6478,
+"S": "715b6666fced8f0c2d8760e9490c97ba02a85417bf16c9c7ce424bb5c155e97e"
+},
+"app/ico/u_1f976.webp": {
+"N": 5900,
+"S": "7d9e37f5333d1d3a683e4e85a891d46bc1f4067595898ce9f2e8285991e8e99d"
+},
+"app/ico/u_1f980.webp": {
+"N": 7492,
+"S": "6bf5efe25c9a4d1c95caa2f4b2292080651f15fb84bb30ed59b79971eeb25f92"
+},
+"app/ico/u_1f981.webp": {
+"N": 5684,
+"S": "03fa2e12b2c36b90a9ef9f5ba1fc9fd67a6f8d396cf180636de3ab45b446b2e9"
+},
+"app/ico/u_1f983.webp": {
+"N": 5054,
+"S": "200be810e609c8d7f238aa9a96614da930c5f4f2b325d42709ec9eaac92b6493"
+},
+"app/ico/u_1f985.webp": {
+"N": 3436,
+"S": "8fa8a946f9fecbf93632057c8a72b06f3dee15dbb455537e600aa0e2d506ff82"
+},
+"app/ico/u_1f986.webp": {
+"N": 4016,
+"S": "29cc63a05dc23da386f12af1ac754a98cac53bd666449bcf6831b1ec5d5ea581"
+},
+"app/ico/u_1f987.webp": {
+"N": 4748,
+"S": "f0f8994e5dfcc436a3bd34d9824604673657be3562a6880f4131699205eca5d5"
+},
+"app/ico/u_1f988.webp": {
+"N": 4746,
+"S": "f0a63c1ddbf5e41b1b47381a7952e68a729e2cac6922c04743e14683b0b68a0e"
+},
+"app/ico/u_1f989.webp": {
+"N": 5966,
+"S": "5e738ea74fd83dad3277391c6c4639f0e08eff469f5c7c3c230f94df6613bdac"
+},
+"app/ico/u_1f98a.webp": {
+"N": 5128,
+"S": "d8278492904a8c58a2584eca7badab8dd0d74c9100f530cff04934b943e34d16"
+},
+"app/ico/u_1f98b.webp": {
+"N": 9164,
+"S": "cebdb8df8a1be5df0e5e3872df96d1788e40b67a04b4ee695d1133b792e32538"
+},
+"app/ico/u_1f98c.webp": {
+"N": 6200,
+"S": "2da480cf6b2975a0165c9c76e3f18cc0103345272944e03e564c5c303156f85a"
+},
+"app/ico/u_1f990.webp": {
+"N": 7838,
+"S": "afebb236ef282102b87c5dbd294cd3e58229213d00604e67dc8de3d409648fbf"
+},
+"app/ico/u_1f992.webp": {
+"N": 6022,
+"S": "5308658305e865d6238784e992e52a01329ae576653ec3656a47b33d37ce627a"
+},
+"app/ico/u_1f996.webp": {
+"N": 4838,
+"S": "036d04761d3739a3c97d864d01f470f8cf9b7f8f9d881d083b281f699b5522e5"
+},
+"app/ico/u_1f99b.webp": {
+"N": 3488,
+"S": "2f3d24c459c0cc9838ab401371dc3833dd5ab3762281674f5b76c4867575e3fe"
+},
+"app/ico/u_1f9a5.webp": {
+"N": 6192,
+"S": "60a7481e89b38591e17b21a3ec27836a6e0d5e9dff698d86034366329f9668a4"
+},
+"app/ico/u_1f9ad.webp": {
+"N": 3946,
+"S": "60f7ce581924a1ae478e60bbe26359e8df7fa4fe5943840ab12c677686753fd0"
+},
+"app/ico/u_1f9b4.webp": {
+"N": 3178,
+"S": "6e24047e94e11e14076595feef68142fc28568ca2c77c2c6201e1ba4f7eba732"
+},
+"app/ico/u_1f9b6.webp": {
+"N": 2860,
+"S": "750370785113a2d01485d00a443ee162ea2c7e34a85a6448ea15a2e0c70c8d69"
+},
+"app/ico/u_1f9b7.webp": {
+"N": 3674,
+"S": "5cfa7c612052adf4fb7e33db885539a95cec9c5ee53fa4ec44fcf56a9ecad181"
+},
+"app/ico/u_1f9b8.webp": {
+"N": 5964,
+"S": "d1c4475b2acf8ac1b8b83a9eeacd3d76c19860c1568573c6f5c36994b1c0b1a9"
+},
+"app/ico/u_1f9b9.webp": {
+"N": 6252,
+"S": "62e840792d1c019c9b4ce6b8cb98ae02660839455d487b2f22bf664e63e317cc"
+},
+"app/ico/u_1f9c0.webp": {
+"N": 4016,
+"S": "e2b9cbac8001129ab7259b4a2b4e73ca3f28e2a06a56701c7213128900e0601c"
+},
+"app/ico/u_1f9c2.webp": {
+"N": 2724,
+"S": "0e1d982c935fa42e99c5e99161dbc6a409f7ee6171240f0421168f1635947480"
+},
+"app/ico/u_1f9c4.webp": {
+"N": 3356,
+"S": "dcd190d6387540e04ebeb88b32c8639b399a02c2903445664fe3bc2805e7d594"
+},
+"app/ico/u_1f9c5.webp": {
+"N": 3592,
+"S": "3c7d089a7409de6c3b63ff0851582f47576f36662f725349abd23fde05222117"
+},
+"app/ico/u_1f9c8.webp": {
+"N": 3450,
+"S": "0bce8b57e6eb47fa51bfb3f8cc2ec58a79f72c18fc9ea7afca3ff447af60fa67"
+},
+"app/ico/u_1f9ca.webp": {
+"N": 3760,
+"S": "8ea6283cadfb924becf70d3d713b11f0ae566ac1a927e5c4a83362d21b75406d"
+},
+"app/ico/u_1f9cd.webp": {
+"N": 4056,
+"S": "07a3234975b63ad07847dda6e8d55ab53e17a777b801b7148bc2d687ecbc77a4"
+},
+"app/ico/u_1f9ce.webp": {
+"N": 3878,
+"S": "df9d0d1817932125abaac651d2890d8ce1e561210fe607e5f1468a312f06171e"
+},
+"app/ico/u_1f9d1_200d_1f373.webp": {
+"N": 4958,
+"S": "ae17060ad5e00faa121b9216fecb97c0ede475df067f592e896b22cfe0bebc8c"
+},
+"app/ico/u_1f9d1_200d_1f393.webp": {
+"N": 5036,
+"S": "584285be53e7abeb09e6f3f1692020399a058344a0ade43c5be78eb982611163"
+},
+"app/ico/u_1f9d1_200d_1f4bc.webp": {
+"N": 4714,
+"S": "452d4f14181c81cded5f5e6e417dea864c3f9ff6bc85b851e4349eddb0755239"
+},
+"app/ico/u_1f9d2.webp": {
+"N": 5690,
+"S": "e6ccecb838926f4479cd811af5bebb117c40f559fe540bb71cc4efa8bb2448ad"
+},
+"app/ico/u_1f9d4.webp": {
+"N": 6100,
+"S": "bd5f2bbec305a4b64207f44115f7bb1ab2840723883ef268a222365e46da1d46"
+},
+"app/ico/u_1f9d7.webp": {
+"N": 7572,
+"S": "4c212530856c770f8cc1bde041bd4a105ff95c4caefd65dc9d7bd31279760967"
+},
+"app/ico/u_1f9e0.webp": {
+"N": 4028,
+"S": "fa4f2a9c1c55f87da55bbe6ac594cb0125c50bc713b2dee688ed2ea1729c9a8c"
+},
+"app/ico/u_1f9e2.webp": {
+"N": 4254,
+"S": "f4f856964a725da1e862c5572e3895eabdc7350185e41336282f5be45f994095"
+},
+"app/ico/u_1f9e3.webp": {
+"N": 5580,
+"S": "715a552dcc31741c925aee5c95f40de7199525d8fc93e96e275f895f9c2bf758"
+},
+"app/ico/u_1f9e4.webp": {
+"N": 4674,
+"S": "c8b798cfa852c16ec79fd480d7a0c4c5cf1619468d92cfdc7cfcfe9aceb648a7"
+},
+"app/ico/u_1f9e5.webp": {
+"N": 4184,
+"S": "cfc8756f7c545c5876f7a5f49aec8023643853864f058172df61c919972d5b76"
+},
+"app/ico/u_1f9e6.webp": {
+"N": 5676,
+"S": "e7063760793279b0cbbafea45589a85d860280ed74d4e7710232a5e4843935ad"
+},
+"app/ico/u_1f9ee.webp": {
+"N": 10314,
+"S": "fdbb57dce0b70e41443cdb49b3a0dab8191b95bcf6354b7c67b2abbb8ce62e2f"
+},
+"app/ico/u_1f9f1.webp": {
+"N": 2970,
+"S": "9d79f1ba364a51707b3fad7abe759a09fadf87955c38578ad22543a85036f365"
+},
+"app/ico/u_1f9f3.webp": {
+"N": 2760,
+"S": "656f5c533c34aad8134c2565ed4dcfde0c57e3ad3a55b1368d3a402bac6788d9"
+},
+"app/ico/u_1f9f4.webp": {
+"N": 2348,
+"S": "73ad6402627f12ec31246dc03aed1006702908475eb3984d93b3582af0585057"
+},
+"app/ico/u_1f9f5.webp": {
+"N": 5908,
+"S": "9e526294c8f02e88f074c34ad47ac215bb0e3b23baa9c4dc47448c0c5d91c95d"
+},
+"app/ico/u_1f9f8.webp": {
+"N": 6192,
+"S": "44e30d3195cd700633cd832ea924e9f146390570d8d5b0382616567d56f625a5"
+},
+"app/ico/u_1f9f9.webp": {
+"N": 3838,
+"S": "67bf4e91a7e425133020c8e7f2465dac85097cf9c6f2a02f487c3e916aea9171"
+},
+"app/ico/u_1f9fb.webp": {
+"N": 2560,
+"S": "1b2fd70d03bd22433e11c9166d7b37b7ad73b54240cc81e0dd1ac5fbff4fda61"
+},
+"app/ico/u_1f9fc.webp": {
+"N": 4532,
+"S": "331a74b55c352734cd98c75a310f214c19fe48a1a52f87e8494cafbbeacca124"
+},
+"app/ico/u_1f9fd.webp": {
+"N": 4250,
+"S": "324a638054a6c3cd5ee8c421d1ab2f0b2a0c783a48f9dde6cf9201168f86d329"
+},
+"app/ico/u_1f9fe.webp": {
+"N": 2778,
+"S": "133dce9b8def66a66b214598f8d5e256d6326f12f35b7c40f1f81a3458b5010f"
+},
+"app/ico/u_1fa71.webp": {
+"N": 3260,
+"S": "12c6b1d8ba1cc33b58776637fe9a14a4e6d449efe25c6c44acb5fa76faae317c"
+},
+"app/ico/u_1fa72.webp": {
+"N": 3654,
+"S": "55e95898fa4b00c5c88fa88c9d6b81c73c57bf945389d1ec5f18eab65c470f5c"
+},
+"app/ico/u_1fa78.webp": {
+"N": 3674,
+"S": "0ab09c1286c6efff78a5e24bd3b9b4e5353983611eb7dfb96df3f60be3fe7b5a"
+},
+"app/ico/u_1fa79.webp": {
+"N": 4356,
+"S": "378665d2ce4d4c18b2e5f7b2b45ba384b742a453bfa996f7bdcfc871cb9572e3"
+},
+"app/ico/u_1fa7a.webp": {
+"N": 5824,
+"S": "6e45ef56f06afbca2e08b75bd41ac552d24f9aecf6bedff27db6ee71c83707c0"
+},
+"app/ico/u_1fa7c.webp": {
+"N": 3610,
+"S": "32ee97d98be69e3a9ee5d873a680d9e38e2b26c517a5353ece642ba2be8bbb56"
+},
+"app/ico/u_1fa91.webp": {
+"N": 4634,
+"S": "508d13065b47c407fd8ecc787211afa08124303c118191cd72a138616a619e6a"
+},
+"app/ico/u_1fa99.webp": {
+"N": 4904,
+"S": "1013e32462f108ebbf2869a4119cef95b306827a37745ad4052871e9a540eae9"
+},
+"app/ico/u_1fa9a.webp": {
+"N": 2798,
+"S": "b16af0f8365f3a3be511673d63dee6b21d4ad7f3c722bffff98789a2c3461020"
+},
+"app/ico/u_1fa9c.webp": {
+"N": 5032,
+"S": "bc40c1794d315ab8b650e2f86fcf862c0ddb12330bb5a6214a1a2d112704d3c6"
+},
+"app/ico/u_1fa9e.webp": {
+"N": 4366,
+"S": "a5ce4b8480052f9c1635338f33c34c164ff3e5116d9e4e9348b83cd3ab770b30"
+},
+"app/ico/u_1fa9f.webp": {
+"N": 2404,
+"S": "8f9883972ca76a5bbaddfd75bb66d2cc492d0cf58bf6dba0eba42b222ea130d8"
+},
+"app/ico/u_1faa2.webp": {
+"N": 8918,
+"S": "5d0ab8222fc179006a897f2a4e093133dcaa6c91a31b60d6f8c54dd4912181db"
+},
+"app/ico/u_1faa3.webp": {
+"N": 4150,
+"S": "3258598cf19903b5b0be2f4119d84232e12e58fafcb1ebd6d81771138aacbd2e"
+},
+"app/ico/u_1faa5.webp": {
+"N": 3322,
+"S": "d0feeebe21ad96b1fb49b3e1706e0a33a71a05dc6e7cc5bb714b1919b0e017d4"
+},
+"app/ico/u_1faa8.webp": {
+"N": 3136,
+"S": "376fe4fe64f1746bae9c172d7cec1b3d1d4aeed9b7e058e198bc7f0bc6cf7cbb"
+},
+"app/ico/u_1faaa.webp": {
+"N": 2240,
+"S": "776737e0ecae3c5cb0cb62ac293071ee0571ab0094150eaba5a361c67d81b9a0"
+},
+"app/ico/u_1faab.webp": {
+"N": 1696,
+"S": "b9552ffa63bf32aa7466505efc06cfa15b6119be5c5dfae0b40f702e5b120cad"
+},
+"app/ico/u_1fab0.webp": {
+"N": 6982,
+"S": "e78cabc8a9b53e0a201be56e3680cc0b7576fcb18dd524a95286967d6f7b1048"
+},
+"app/ico/u_1fab6.webp": {
+"N": 3976,
+"S": "02dfd6836afe5284d8561a2b67110f0da0ebb32df4f794106c769d5b6fb5e1e4"
+},
+"app/ico/u_1faba.webp": {
+"N": 6680,
+"S": "17f6227d2baf2cdbdd0928f3af463459856b5e00fa4308932b6096e44d5a01b4"
+},
+"app/ico/u_1fac1.webp": {
+"N": 5000,
+"S": "4ebe612e0ece1f67586012cb64203ace1a9438d40cd1c9671f06c37143a7b86c"
+},
+"app/ico/u_1facf.webp": {
+"N": 5212,
+"S": "a6f6e97a48d914dcf530bd27be8ce7b00b4dc9825aa719f8d96958294456cd1d"
+},
+"app/ico/u_1fad8.webp": {
+"N": 5458,
+"S": "a1edae9e88605c26b57956f3d55d1e6c15cfe32b7352b9b6a74a4e82dc2caab6"
+},
+"app/ico/u_1fae3.webp": {
+"N": 6792,
+"S": "baebfa86f18c4cb6493ede67b3d3822b84fc5815d8704a54731a6345ee5b366d"
+},
+"app/ico/u_2194_fe0f.webp": {
+"N": 2808,
+"S": "bac385c8f2c4c1a7f56a52cc52d1847124ecaf6a281ad7a3dd3eeba304374b68"
+},
+"app/ico/u_231a.webp": {
+"N": 4604,
+"S": "e71b4451f0e9a4ece8a4bf82f1ccc5a68725fb021c6478afe69f63e394dd4d7a"
+},
+"app/ico/u_2328_fe0f.webp": {
+"N": 2142,
+"S": "517e0932600b3132f8a0a8b432daaafeee59794febc7163abac1a1a0bfea2e95"
+},
+"app/ico/u_23f0.webp": {
+"N": 6022,
+"S": "45293c3fafe07cdaa7f8a8823b9532c0bf6fbf7dafca340bc77dac982beb695c"
+},
+"app/ico/u_2600_fe0f.webp": {
+"N": 4584,
+"S": "f2a04dd695ba645c2a89dc599052008480999a26af079c127c7a07cbd11a3764"
+},
+"app/ico/u_2601_fe0f.webp": {
+"N": 2262,
+"S": "29e6ab276325be38052456caf48fa99bf7e470186de2470e59e8c8d204cff2de"
+},
+"app/ico/u_2602_fe0f.webp": {
+"N": 3950,
+"S": "835b512d3ea6c5e7b8cd1411e6724b26f908cd2029f91263fc148f27a1735375"
+},
+"app/ico/u_2615.webp": {
+"N": 4470,
+"S": "bad529edc821f1ded582b4f9cf4c14faf3a97b12a0dffe4184050aba0f4e45f3"
+},
+"app/ico/u_261d_fe0f.webp": {
+"N": 4044,
+"S": "29f67b6dc5e76d2db65abe1bee52081217f1e2c2bcb429aeeaadeafa0529d7a3"
+},
+"app/ico/u_2620_fe0f.webp": {
+"N": 5696,
+"S": "a3a2521de18eb3638ed124f856939b4b821a2bb6082e0b5a4452fc31d92f17c9"
+},
+"app/ico/u_2668_fe0f.webp": {
+"N": 8298,
+"S": "5e0e32e1a139fe0883c01eddbb233919d1cf96fadefcffc45067187f69fc6c69"
+},
+"app/ico/u_2696_fe0f.webp": {
+"N": 7272,
+"S": "399a8b99b6c576e7fc8ea6c842fc7c2013ee01cca3d1b9846bb0ba998fb3e388"
+},
+"app/ico/u_2699_fe0f.webp": {
+"N": 5172,
+"S": "e61cdefa272a23ad397e400ff6770e7561a4daed97381976faaa3c66a4b86cf2"
+},
+"app/ico/u_26a1.webp": {
+"N": 2472,
+"S": "8bab584c76558fb0d82ea1df4ae12483412002f2cbe3e1bddc1198ba89647b28"
+},
+"app/ico/u_26bd.webp": {
+"N": 5846,
+"S": "d0d24cdce403d0a71a96dc867346f057a36523ac95f1d4257de5f0f7d8e9530c"
+},
+"app/ico/u_26c4.webp": {
+"N": 4888,
+"S": "6353533619e5403fdd862767d2e31e7ae59332f3e9c9c364e790c1533510f811"
+},
+"app/ico/u_26c5.webp": {
+"N": 4204,
+"S": "19d9d807d8ff0c820e4e410ba52bcac349ed2c291ac1ccda3db64224fb31989c"
+},
+"app/ico/u_26c8_fe0f.webp": {
+"N": 6844,
+"S": "c8ad44d87efbc779244aa1ea742967c204b6e002cd6db259efe9d6fca0794880"
+},
+"app/ico/u_26cf_fe0f.webp": {
+"N": 3512,
+"S": "f1e7280fdc74bd4e971d6a7c3a797f985dda7d2cfb4c27f897ca595129e3181c"
+},
+"app/ico/u_26d1_fe0f.webp": {
+"N": 5010,
+"S": "6ce8bd9aed6e78a43da823da16540a50ca8b05b79eec27cc2cd2c3a437e159b5"
+},
+"app/ico/u_26d3_fe0f.webp": {
+"N": 6838,
+"S": "dc85eed96f6347d920b41bb86e8a8aa9b4a000175e8f29a415ddb27b4296517e"
+},
+"app/ico/u_26ea.webp": {
+"N": 4380,
+"S": "6ab36fc1b28c0d9fc3e470b0cf28736ff821b25e4a93cce09cb8cb8a95aa88ce"
+},
+"app/ico/u_26f0_fe0f.webp": {
+"N": 2664,
+"S": "79b7fcc4b63c2b5e1ab1b4dc82a509085578c171c4a39e1cad8112dc5c9d5703"
+},
+"app/ico/u_26f1_fe0f.webp": {
+"N": 5320,
+"S": "24042d11881456d88622834aef09f7708a63e3335d5075e254d41ffb64e0b806"
+},
+"app/ico/u_26f2.webp": {
+"N": 4218,
+"S": "9afe61737c7e13f57af93800da953cb218453d8e7a24d9bb2314874fb726af11"
+},
+"app/ico/u_26fd.webp": {
+"N": 2512,
+"S": "9b3ad78833256afc3a36a500058ca2766eb2b8cc3356c7909a1645905ab33245"
+},
+"app/ico/u_2702_fe0f.webp": {
+"N": 7642,
+"S": "5ed27a203d71737cd898c9eb6ff0d2557e281282627e5a984aa6f42fcdc3a76b"
+},
+"app/ico/u_2705.webp": {
+"N": 2832,
+"S": "17cbe20add1aa9cc17afc78ad604867606e1c73ebcd955c5ccdcf10e04e8c717"
+},
+"app/ico/u_2708_fe0f.webp": {
+"N": 5922,
+"S": "92fcef2a3117ec86245c4845b7678e4a509321f615bd8718b2a268f2bdf404bc"
+},
+"app/ico/u_270b.webp": {
+"N": 4192,
+"S": "a913601b0cae3cc0f930eab04c96d62f7df2a246e4db288c270da98900ac89d0"
+},
+"app/ico/u_270d_fe0f.webp": {
+"N": 5494,
+"S": "ebf36a6a038a31a054b3a05beda9597eda36eda0485f3c8bfb42d9e500aec06d"
+},
+"app/ico/u_270f_fe0f.webp": {
+"N": 3958,
+"S": "8487051317bab1a413e0736218a8e6b4cbff882c90d9fa6ac5846e51b8f640e9"
+},
+"app/ico/u_2728.webp": {
+"N": 6066,
+"S": "d03807407b60a6a970ad5fd1fcb93c826ed30f4a52749a9d384e6ce43afadaa2"
+},
+"app/ico/u_2744_fe0f.webp": {
+"N": 9416,
+"S": "db67ccba882e303648075debd1466595397e7ac9f8f819d44c8c702220e4e530"
+},
+"app/ico/u_274c.webp": {
+"N": 5124,
+"S": "422f99ff07e35495402f3cb85423475940fab35c6f881a468609d32a51fb8366"
+},
+"app/ico/u_2764_fe0f.webp": {
+"N": 4102,
+"S": "3f8e6daa210d663ed36d6a4998517031941b8b8580181014fab0460beddde487"
+},
+"app/ico/u_2795.webp": {
+"N": 2740,
+"S": "984b609b3770168e62e1aff6107725ca3c7b0fe3a2acfb7b561b944d0d5b63bc"
+},
+"app/ico/u_2796.webp": {
+"N": 1186,
+"S": "bc52a6bda4f6e58583a461adf337ed1416b43f1a7105c2e66bfc9308dab2367f"
+},
+"app/ico/u_27a1_fe0f.webp": {
+"N": 2506,
+"S": "54704f0d455930d53aa15214fa32a7abba2fa247604c0c5c27f52e86ce575aa5"
+},
+"app/ico/u_2b05_fe0f.webp": {
+"N": 2480,
+"S": "cb79c469ca04a83c6e0e8a75f9c31654e0fc797112de8e2f961dbae715e8a417"
+},
+"app/ico/u_2b06_fe0f.webp": {
+"N": 2522,
+"S": "ef538da6b08bc8c0141451b135ad1b99e8349652a377cbfd8fa3530266037bda"
+},
+"app/ico/u_2b50.webp": {
+"N": 3948,
+"S": "99d5d7f51c3fe48d1920939a20862412f1fa8eb8a754d04360601fc6fb806c34"
+},
 "app/ico/urna.webp": {
 "N": 2566,
 "S": "ba4c82080cc7a46704c602efe460298e167d70ffc4e403dd0a575a6aec79d072"
@@ -4671,12 +6555,12 @@
 },
 "app/version.txt": {
 "N": 5,
-"S": "06e19dead69dcc16bc573cc9f24b68b69907f4cfd4afb9d70372cc6b462a9862"
+"S": "edc8e395a5182e3b231816e191b303407d511f70c1d9cb6d532927cc559c507c"
 },
 "ffmpeg.exe": {
 "N": 64458752,
 "S": "c8abc49e7be62dde8e12972af373959e0076a7b8dc8040eb45978e0608f8781e"
 }
 },
-"Version": "2.1.3"
+"Version": "2.2.0"
 }
