@@ -1,5 +1,5 @@
 {
-"Commit": "20d63417babbe55d7bcc98292ec245b80b42482d",
+"Commit": "4e08dbef9282a012c3a5240c61767a26a3ae7552",
 "Files": {
 "LICENCIAS.txt": {
 "N": 2665,
@@ -7,7 +7,7 @@
 },
 "TelonStudio.exe": {
 "N": 11794432,
-"S": "3e29bc7d524b77a49e7387548463aa84617309fed39435ad9ddeb27d07eb6112"
+"S": "3660dd4c97c14648d83289061663288e6f4114a941a7167b972bfd34a20ed6ce"
 },
 "app/act/Business_Female_01/a.bin": {
 "N": 313520,
@@ -2710,8 +2710,8 @@
 "S": "0edeb33f70949430146a31a0410bae701fcf00e69480aaa7e99ab4ac17ae382b"
 },
 "app/app.js": {
-"N": 1690446,
-"S": "e8d408fa6281e779bcd5380a1283d8264da0e49b8f925db020562bd81b9161e3"
+"N": 1690547,
+"S": "ede54e909892290041a7e55c912f9b4d9ac806ddd1f92dc1b161b8287d74fa69"
 },
 "app/env/apartment.exr": {
 "N": 100399,
@@ -4506,8 +4506,8 @@
 "S": "3b7486e67bcfb5be240de27a2edeaa29bb289a02ada8cd9658f67f650fdda435"
 },
 "app/ui/est/caso.webp": {
-"N": 14590,
-"S": "e3414ff7d2b1778802782da06a2a91ae20bbb798762ff55cf928265239fc1c1a"
+"N": 41496,
+"S": "2acae525219f661f517f92a6b57def8b57f8e5248de7931d87c857cb8cbea36d"
 },
 "app/ui/est/comic.webp": {
 "N": 66070,
@@ -4663,12 +4663,12 @@
 },
 "app/version.txt": {
 "N": 5,
-"S": "df2c82e1b599f199a91a4ead6cbc5b44e5453983b2ebf7b969497d3cabfa1300"
+"S": "397b98314838406ba2e8c79b65003e13aeb4940ecd76f1caa1ef365968d0f0bf"
 },
 "ffmpeg.exe": {
 "N": 64458752,
 "S": "c8abc49e7be62dde8e12972af373959e0076a7b8dc8040eb45978e0608f8781e"
 }
 },
-"Version": "1.8.8"
+"Version": "1.8.9"
 }
