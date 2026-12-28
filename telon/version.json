@@ -1,5 +1,5 @@
 {
-"Commit": "da48597087a2d13feed77073564481da516a0978",
+"Commit": "f068e5a4d8b7ada73276ff056d6de25fadf82f01",
 "Files": {
 "LICENCIAS.txt": {
 "N": 2353,
@@ -4586,8 +4586,8 @@
 "S": "2c760134cfd109c8694173dc31e7e623fd6b7fffc34bd54cb900409df2ce30d4"
 },
 "app/ui/est/regla.webp": {
-"N": 19166,
-"S": "cd1ac157d08ebfd32118e916a2c26d59931ce4c6b42a4ddc38a49250ea5a6e8a"
+"N": 16408,
+"S": "b29fd19dc85269b2f898007eae21f1a121095a4d63f768318aca629c43c92c88"
 },
 "app/ui/est/seguridad.webp": {
 "N": 84230,
