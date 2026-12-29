@@ -1,5 +1,5 @@
 {
-"Commit": "06fa486ec0a4c3d0cd5fd664575f29cdf279acc5",
+"Commit": "b0b224ecdb6c0ed149289a8b363295c3366edfa1",
 "Files": {
 "LICENCIAS.txt": {
 "N": 2746,
@@ -7,7 +7,7 @@
 },
 "TelonStudio.exe": {
 "N": 11888640,
-"S": "b6edb1b5fde933a95be8adc46768a79e181085dc76cb7438cf53023a0e86bf3c"
+"S": "1b6e3260df9e64d224b5e9a3afc988b53580d44daa3d1b3c2fd18390a49bf2a4"
 },
 "app/act/Business_Female_01/a.bin": {
 "N": 313520,
@@ -2710,8 +2710,8 @@
 "S": "0edeb33f70949430146a31a0410bae701fcf00e69480aaa7e99ab4ac17ae382b"
 },
 "app/app.js": {
-"N": 2115069,
-"S": "b051ad553803c2a2df9f900f56507c4dbeee0666d0eaf9443122022cd14fc0f4"
+"N": 2180808,
+"S": "3cc6bcdac92e2d8d39494385982064577f7bbb675488816c89bb1c82f42f9406"
 },
 "app/env/apartment.exr": {
 "N": 100399,
@@ -3908,6 +3908,10 @@
 "app/geo/globe.json": {
 "N": 107761,
 "S": "2516c915867c7baf18ddec727aec46c315541a07cfb3d79a6559b05d5e94eee8"
+},
+"app/geo/tierra.jpg": {
+"N": 1461877,
+"S": "228deba2e4b600146bdcb6cfa359b8ead6aacc2b1c13550a29cd82824cfa1c01"
 },
 "app/geo/world.json": {
 "N": 756420,
@@ -7221,6 +7225,10 @@
 "N": 96768,
 "S": "561dfd313b78b62bfdc01ddf3d3ad715922fdc631c5c1c15c93a6cff9453effa"
 },
+"app/ui/est/vivo.webp": {
+"N": 21566,
+"S": "69a0226a8804985ade8e8ad19e90be755fcae1fc891b4767345bd3e920691b36"
+},
 "app/ui/icono.png": {
 "N": 3837,
 "S": "e8a2589de9e5087c1dca91d24ffaad0370638434bc61d46a29f7b802fdf0e95b"
@@ -7231,12 +7239,12 @@
 },
 "app/version.txt": {
 "N": 5,
-"S": "f5db3363072095a4f8ca61a6ec08b71f800d0ec1e05703f38369a714ba44a60e"
+"S": "6184643630b8a8075b0c62de6daf273239a389336ecdd5b7e41070668f0c81e0"
 },
 "ffmpeg.exe": {
 "N": 64458752,
 "S": "c8abc49e7be62dde8e12972af373959e0076a7b8dc8040eb45978e0608f8781e"
 }
 },
-"Version": "2.8.2"
+"Version": "2.9.0"
 }
