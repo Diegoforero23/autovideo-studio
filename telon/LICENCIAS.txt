@@ -30,3 +30,5 @@ hereby granted, provided that the above copyright notice and this permission not
 IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE.
 
 Letras de la interfaz: Bricolage Grotesque y Onest (SIL Open Font License 1.1).
+
+Imagen de la Tierra (geo/tierra.jpg): Blue Marble, NASA, dominio publico.
