@@ -1,13 +1,13 @@
 {
-"Commit": "17f57ca550273947691fbf219dc8ead4c14fd7f8",
+"Commit": "d6d9bf7c1be6e9c73956c20094a4034f05f76169",
 "Files": {
 "LICENCIAS.txt": {
 "N": 2746,
 "S": "a9fb958eae987cc006c77de869a1d17e48be77a48946f4672c0e5556e00e08cc"
 },
 "TelonStudio.exe": {
-"N": 11873280,
-"S": "24009f7570f27f93ec3011d05a2815dc20f3ed9cefb8cfcb1b449944f4e05c85"
+"N": 11877376,
+"S": "ff4b37b67d32ad4968ff7a67062dcb2feff8761d5d516cdac47729fe54f2d9cb"
 },
 "app/act/Business_Female_01/a.bin": {
 "N": 313520,
@@ -7223,12 +7223,12 @@
 },
 "app/version.txt": {
 "N": 5,
-"S": "d9dfad11d924947ee4b564ef5499b37b7388e28fa59f97610dda6ca0f464f1f8"
+"S": "c9e035f234c864dc7338950b6a956c70f788abf921d5919706a07407b30ccf6f"
 },
 "ffmpeg.exe": {
 "N": 64458752,
 "S": "c8abc49e7be62dde8e12972af373959e0076a7b8dc8040eb45978e0608f8781e"
 }
 },
-"Version": "2.5.2"
+"Version": "2.5.3"
 }
