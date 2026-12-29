@@ -1,13 +1,13 @@
 {
-"Commit": "b0b224ecdb6c0ed149289a8b363295c3366edfa1",
+"Commit": "af7b727c3a5271927570034ced0f9199ed0bf923",
 "Files": {
 "LICENCIAS.txt": {
-"N": 2746,
-"S": "a9fb958eae987cc006c77de869a1d17e48be77a48946f4672c0e5556e00e08cc"
+"N": 2821,
+"S": "92dd1fe597b1d5b96c61f90b7a05630af60f5a65b54d02776239352d73b8a99f"
 },
 "TelonStudio.exe": {
-"N": 11888640,
-"S": "1b6e3260df9e64d224b5e9a3afc988b53580d44daa3d1b3c2fd18390a49bf2a4"
+"N": 11891712,
+"S": "7cfb9feeb48851dff7f78ab2eb97bd94bf989b485dcd39c185150dc35678bd12"
 },
 "app/act/Business_Female_01/a.bin": {
 "N": 313520,
@@ -2710,8 +2710,8 @@
 "S": "0edeb33f70949430146a31a0410bae701fcf00e69480aaa7e99ab4ac17ae382b"
 },
 "app/app.js": {
-"N": 2180808,
-"S": "3cc6bcdac92e2d8d39494385982064577f7bbb675488816c89bb1c82f42f9406"
+"N": 2205695,
+"S": "e3e327378ad5b80e3a4ff69360b0857f05542be4a2fee616521a8164cb91398f"
 },
 "app/env/apartment.exr": {
 "N": 100399,
@@ -7226,8 +7226,8 @@
 "S": "561dfd313b78b62bfdc01ddf3d3ad715922fdc631c5c1c15c93a6cff9453effa"
 },
 "app/ui/est/vivo.webp": {
-"N": 21566,
-"S": "69a0226a8804985ade8e8ad19e90be755fcae1fc891b4767345bd3e920691b36"
+"N": 18248,
+"S": "a4a4c9c176a207c3123bc5f72c117e1e8f25adc395a3f718ad9e82385c9f85ec"
 },
 "app/ui/icono.png": {
 "N": 3837,
@@ -7239,12 +7239,16 @@
 },
 "app/version.txt": {
 "N": 5,
-"S": "6184643630b8a8075b0c62de6daf273239a389336ecdd5b7e41070668f0c81e0"
+"S": "fc7bc538a356a216a1f4876d8f032c55e7f83a0a3b6740cac42af629f02bbf57"
+},
+"app/vivo3.js": {
+"N": 797858,
+"S": "a16523a9fb9383628d9dcea459942d6102c8fda04fcd5b98c8ca3d953effb119"
 },
 "ffmpeg.exe": {
 "N": 64458752,
 "S": "c8abc49e7be62dde8e12972af373959e0076a7b8dc8040eb45978e0608f8781e"
 }
 },
-"Version": "2.9.0"
+"Version": "2.9.1"
 }
