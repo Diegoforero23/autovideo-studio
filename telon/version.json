@@ -1,13 +1,13 @@
 {
-"Commit": "2d67a54d2cc33111d7e4625803967d35e09d13c4",
+"Commit": "c8ad814f3043ca83dba16bd2ccdf74b97e632370",
 "Files": {
 "LICENCIAS.txt": {
 "N": 2821,
 "S": "92dd1fe597b1d5b96c61f90b7a05630af60f5a65b54d02776239352d73b8a99f"
 },
 "TelonStudio.exe": {
-"N": 11926016,
-"S": "3714dedc94f7a4f3bbc3b062ec7264a395da37532f579f3f92572db7ee94ba8b"
+"N": 11926528,
+"S": "ed3475a4df7dd861c505256e3b770e295d999bfcda77d5fb69feb5a28bf9db1e"
 },
 "app/act/Business_Female_01/a.bin": {
 "N": 313520,
@@ -2710,8 +2710,8 @@
 "S": "0edeb33f70949430146a31a0410bae701fcf00e69480aaa7e99ab4ac17ae382b"
 },
 "app/app.js": {
-"N": 2720993,
-"S": "5b80743a71c159f03f0acb4545ab324b7900e7db1663a19521048f35493d9b7a"
+"N": 2726663,
+"S": "1c082200a98f3881fe7d997821b48e3c7508510f63ebe9107d1c69be5d5fc9b1"
 },
 "app/env/apartment.exr": {
 "N": 100399,
@@ -7239,7 +7239,7 @@
 },
 "app/version.txt": {
 "N": 6,
-"S": "5a6de52371c760d50b5862e3c7ec27bee4ca35d68941355c9031fd218d2336c3"
+"S": "3d42d73857952845e7902a2c70d39e8bde005884280d17716c37a03b66c494eb"
 },
 "app/vivo3.js": {
 "N": 797858,
@@ -7250,5 +7250,5 @@
 "S": "c8abc49e7be62dde8e12972af373959e0076a7b8dc8040eb45978e0608f8781e"
 }
 },
-"Version": "2.15.0"
+"Version": "2.16.0"
 }
