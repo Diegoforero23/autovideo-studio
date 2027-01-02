@@ -1,5 +1,5 @@
 {
-"Commit": "51b37b4be14893b1514e7f566ee319bb4d1e4cf2",
+"Commit": "f40a18ecf9444a7a2f1d08f19c989197dc566cf4",
 "Files": {
 "LICENCIAS.txt": {
 "N": 2821,
@@ -7,7 +7,7 @@
 },
 "TelonStudio.exe": {
 "N": 11929600,
-"S": "83972b247f800db0f5c16663aa8ec27010616da009b1af36870efddfcc23ac91"
+"S": "dffb8691dc71b4411f1d346e274eeb3346715a62f805feda06ee88dcff4408c8"
 },
 "app/act/Business_Female_01/a.bin": {
 "N": 313520,
@@ -2710,8 +2710,8 @@
 "S": "0edeb33f70949430146a31a0410bae701fcf00e69480aaa7e99ab4ac17ae382b"
 },
 "app/app.js": {
-"N": 2781354,
-"S": "b71de8b67daa4efc70afa17755562b76f1eebd3319a428c3394807298e8ede05"
+"N": 2847566,
+"S": "d353905c654295cf27c3e31c8ad20bd934fbe7538f04b23e405f6be7eb19daf5"
 },
 "app/env/apartment.exr": {
 "N": 100399,
@@ -6909,6 +6909,10 @@
 "N": 649737,
 "S": "a6442a67fbc9e28a7e26e7acb2cb62f27c401b56b194c317f615ea57a0f75319"
 },
+"app/monimundo.js": {
+"N": 945542,
+"S": "fe8c034fa50b6753f5b072e5866921248126a73d6c7efb27612ba21bafd59e60"
+},
 "app/ui/act/Business_Female_01.webp": {
 "N": 4688,
 "S": "27492a2b8d4c624ab2715db09f01d2ef0bfc22d1932f98e71eeb20d824aa34cc"
@@ -7251,7 +7255,7 @@
 },
 "app/version.txt": {
 "N": 6,
-"S": "e70c972c90f3effb0f7cb427500c4b6c959a3b5d83e492853f7dce5f5fdeaa8f"
+"S": "375f907122becdcfde3c4246b5ea0d65edb12e89bd82d29f688aa12e4993e208"
 },
 "app/vivo3.js": {
 "N": 797858,
@@ -7262,5 +7266,5 @@
 "S": "c8abc49e7be62dde8e12972af373959e0076a7b8dc8040eb45978e0608f8781e"
 }
 },
-"Version": "2.21.0"
+"Version": "2.22.0"
 }
