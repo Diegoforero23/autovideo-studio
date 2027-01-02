@@ -1,5 +1,5 @@
 {
-"Commit": "fe5a38fd214985af86d368e934fe47dc7a68c948",
+"Commit": "51b37b4be14893b1514e7f566ee319bb4d1e4cf2",
 "Files": {
 "LICENCIAS.txt": {
 "N": 2821,
@@ -7,7 +7,7 @@
 },
 "TelonStudio.exe": {
 "N": 11929600,
-"S": "a89d91cfef2db6d9282e22afae152a6e0244fa0162a3097bb1d75bd137fe9ebe"
+"S": "83972b247f800db0f5c16663aa8ec27010616da009b1af36870efddfcc23ac91"
 },
 "app/act/Business_Female_01/a.bin": {
 "N": 313520,
@@ -2710,8 +2710,8 @@
 "S": "0edeb33f70949430146a31a0410bae701fcf00e69480aaa7e99ab4ac17ae382b"
 },
 "app/app.js": {
-"N": 2747372,
-"S": "1321ae7f124589e2d53536b66fe217f97b15186b634d7b35b10c94cbe9781967"
+"N": 2781354,
+"S": "b71de8b67daa4efc70afa17755562b76f1eebd3319a428c3394807298e8ede05"
 },
 "app/env/apartment.exr": {
 "N": 100399,
@@ -6897,9 +6897,17 @@
 "N": 849,
 "S": "a6a23510cda7c32ac897cd5cf754ca941f1a583a99d75b3a8f14fe9f8c54c4d4"
 },
+"app/letra.woff2": {
+"N": 15224,
+"S": "e11a8df9d8434ba0580d627f8eee88b0769d1c8b5e9bd3acb5a798734673c5aa"
+},
 "app/libre.js": {
 "N": 131629,
 "S": "08e9f6344b59e0b46f6b5a0c98768bd3e3c436b87bd3527693abcc37d3e33483"
+},
+"app/monigotes.js": {
+"N": 649737,
+"S": "a6442a67fbc9e28a7e26e7acb2cb62f27c401b56b194c317f615ea57a0f75319"
 },
 "app/ui/act/Business_Female_01.webp": {
 "N": 4688,
@@ -7185,6 +7193,10 @@
 "N": 28858,
 "S": "013bc854a6d74d23fa891f6b5415d9bb5e8f151a3c58dd4764c54083d40d8e9b"
 },
+"app/ui/est/monipinta.webp": {
+"N": 21144,
+"S": "f2c1725e07459ffd7496b788d1024b020c7e12f80571104a9894c2f4a74b26b2"
+},
 "app/ui/est/novela.webp": {
 "N": 21734,
 "S": "c1a32f5d1ca5f222240b240e048fb053f925a2cde10355c310b4776887c8a71a"
@@ -7239,7 +7251,7 @@
 },
 "app/version.txt": {
 "N": 6,
-"S": "f96092ef633a05087ee111d6ac57eaccc847393afdb06394b1042842266042db"
+"S": "e70c972c90f3effb0f7cb427500c4b6c959a3b5d83e492853f7dce5f5fdeaa8f"
 },
 "app/vivo3.js": {
 "N": 797858,
@@ -7250,5 +7262,5 @@
 "S": "c8abc49e7be62dde8e12972af373959e0076a7b8dc8040eb45978e0608f8781e"
 }
 },
-"Version": "2.20.0"
+"Version": "2.21.0"
 }
