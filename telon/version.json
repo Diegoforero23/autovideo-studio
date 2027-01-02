@@ -1,5 +1,5 @@
 {
-"Commit": "56a0e745bb65d92efb00d14e1e42136c8c1f723d",
+"Commit": "a4068d81e2840595ac8143ce0e8447d3e270d294",
 "Files": {
 "LICENCIAS.txt": {
 "N": 2821,
@@ -7,7 +7,7 @@
 },
 "TelonStudio.exe": {
 "N": 11948544,
-"S": "2a2d025fc7aebc4e8bee6971597edf3fbb95e30b2199d31ad1078cbefff7bd78"
+"S": "da8d6f14a635dc3b884775815bd47b4faa648da0f2c98f8943f553aec7175f7f"
 },
 "app/act/Business_Female_01/a.bin": {
 "N": 313520,
@@ -6910,8 +6910,8 @@
 "S": "a6442a67fbc9e28a7e26e7acb2cb62f27c401b56b194c317f615ea57a0f75319"
 },
 "app/monimundo.js": {
-"N": 1107441,
-"S": "223bd634d4cd786c2747bd9626e04b493bccc5a0cd01bf8b20020a7ec9158985"
+"N": 1107686,
+"S": "823213d8f91af8c7f7c1f29afd0872e78a623930044bdb57a623d6e772f44127"
 },
 "app/ui/act/Business_Female_01.webp": {
 "N": 4688,
@@ -7255,7 +7255,7 @@
 },
 "app/version.txt": {
 "N": 6,
-"S": "893766312057d83f50914e5357f1520cd6dbc05c5fdf5146e2e37cd444eb72b9"
+"S": "37fb8e6c2af6b5554ae3fed2b443e52bb0f9e2aaeaca311e6cdd59f80c44b33a"
 },
 "app/vivo3.js": {
 "N": 797858,
@@ -7266,5 +7266,5 @@
 "S": "c8abc49e7be62dde8e12972af373959e0076a7b8dc8040eb45978e0608f8781e"
 }
 },
-"Version": "2.23.0"
+"Version": "2.23.1"
 }
