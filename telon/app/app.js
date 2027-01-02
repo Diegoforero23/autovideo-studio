@@ -19,7 +19,7 @@ function lugar_playa(s,op,toma,siempre){cielo(s,'amanecer',{lomas:'mar'});mar(s,
 function lugar_tormenta(s,op,toma,siempre){cielo(s,'tormenta',{lomas:'mar'});mar(s,{olas:toma==3?.95:.55,y:-.35,c:['#1c3a5a','#2f6284','#8fc0d8'],fo:'#5a6a8c'});
  const b=bote_(s,siempre,toma==3?.34:.16,toma==3?1.7:2.1);for(let i=0;i<3;i++)particulas(s,'salpicadura',{x:-1.6+i*1.5,y:-.1,z:1.0,k:1.3});foco(s,'#ffe0b0',9,0,3.2,3.5,9);
  const f=foco(s,'#cfe0ff',0,-3,7,2,40);siempre(t=>{f.intensity=(t%2.3<.10||t%2.3>.2&&t%2.3<.27)?60:0});
- if(toma==4)for(let i=0;i<9;i++){const p=pez(s,0,-9,0,['#5aa8d0','#f0a030','#e85a4a'][i%3],.40);siempre(t=>{const u=((t*1.1+i/9*2)%2)/1.0;p.visible=u<1;const d=i%2?1:-1;p.position.set(d*(.55+u*1.1)+.1,1.5+S(u*P)*.75-u*1.8,.5+u*.7);p.rotation.z=-d*u*3})}
+ if(toma==4)for(let i=0;i<9;i++){const p=pez(s,0,-9,0,['#5aa8d0','#f0a030','#e85a4a'][i%3],.40);siempre(t=>{const u=((t*1.1+i/9*2)%2)/1.0;p.visible=u<1;const d=i%2?1:-1;p.position.set(d*(.75+u*1.2)+.1,1.5+S(u*P)*.75-u*1.8,-.75-u*.5);p.rotation.z=-d*u*3})}
  if(toma==5){particulas(b.mo,'humo',{x:0,y:.5,z:0,k:.9});particulas(b.mo,'chispas',{x:0,y:.35,z:.1,k:.5})}
  return{en:n=>toma==5?b.en(-1.0+.15):n=='jose'?b.en(-.42):b.en(.62)}}
 function lugar_ocaso(s,op,toma,siempre){cielo(s,'atardecer',{lomas:'mar'});mar(s,{luz:'atardecer',olas:.06,y:-.2});const so=pieza(s,esf(2.1,30),brilla('#ffd070',1.5),toma==11?-1.2:2,2.4,-40,0);halo(s,'#ffb050',toma==11?-1.2:2,2.4,-38,6,.5);
